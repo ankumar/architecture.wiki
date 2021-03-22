@@ -43,8 +43,10 @@
         * Performance and cost optimization
 
     * Patterns - Ton of this on GitHub & other places
-        * https://github.com/senthilrch/awesome-cloud-native
-        * https://github.com/senthilrch/awesome-kubernetes
-        * https://github.com/senthilrch/awesome-serverless
+        * Cloud:
+          * https://github.com/senthilrch/awesome-cloud-native
+          * https://github.com/senthilrch/awesome-kubernetes
+          * https://github.com/senthilrch/awesome-serverless
+        * [Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md) 
 
 * ACM - www.acm.org/acm-focus
