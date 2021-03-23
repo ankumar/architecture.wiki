@@ -40,11 +40,12 @@ Technologies not recommended to be used for new projects. Technologies that we t
 
 ----
 
-* Public Tech Radars: 
+* Public Technology Radars: 
+  * https://radar.cncf.io/ - CNCF is home to over 70 of the fastest growing open source infrastructure projects, including Kubernetes, Prometheus and Envoy, as part of the Linux Foundation.
   * https://upmo.com/dev/radar/
   * https://github.com/zalando/tech-radar
   * https://storage.googleapis.com/wf-techradar-prod/index.html
-  * https://radar.cncf.io/
+  
 
 ## Data
 
