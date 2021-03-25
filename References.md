@@ -48,6 +48,7 @@
           * https://github.com/senthilrch/awesome-kubernetes
           * https://github.com/senthilrch/awesome-serverless
         * Systems:
+          * [Awesome Cold Showers](https://github.com/hwayne/awesome-cold-showers)
           * [Systems and failure reading list](https://github.com/lorin/systems-reading)
           * [Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md) 
 
