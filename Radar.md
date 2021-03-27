@@ -53,7 +53,15 @@ Technologies not recommended to be used for new projects. Technologies that we t
 Let's start w/ metadata ...
  
 * https://brickschema.org/
-* https://rise.cs.berkeley.edu/projects/xbos/ 
+* https://rise.cs.berkeley.edu/projects/xbos/     
+* Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
+  * https://techcommunity.microsoft.com/t5/internet-of-things/realestatecore-a-smart-building-ontology-for-digital-twins-is/ba-p/1914794
+  * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
+  * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
+* Google 
+  * https://github.com/google/digitalbuildings 
+  * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
+
 * https://anylog.co/ | http://dbmsmusings.blogspot.com/2019/12/its-time-to-rethink-how-we-share-data.html
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 * [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
@@ -64,15 +72,6 @@ Let's start w/ metadata ...
   * MODBUS - https://modbus.org/ 
   * MQTT - https://mqtt.org/
 * Sensors for Web - https://web.dev/generic-sensor/
-    
-* Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
-  * https://techcommunity.microsoft.com/t5/internet-of-things/realestatecore-a-smart-building-ontology-for-digital-twins-is/ba-p/1914794
-  * https://github.com/Azure/opendigitaltwins-dtdl/blob/master/DTDL/v2/dtdlv2.md 
-  * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
-
-* Google 
-  * https://github.com/google/digitalbuildings 
-  * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
 
 * Carnegie Mellon University (CMU) Software Engineering Institute (SEI) key emerging technologies 2020 https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=650822
 1. Advanced computing
