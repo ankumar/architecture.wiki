@@ -80,6 +80,8 @@ Let's start w/ metadata ...
 5. Extended reality
 6. Data privacy, trust, ethics
 
+* https://www.cloudflight.io/expert-views/learnings-from-the-digital-twins-data-architecture-of-tesla-40097/
+
 * Curated Digital Twin Knowledge Repository - https://digitaltwin.io/
 
 * https://anylog.co/ | http://dbmsmusings.blogspot.com/2019/12/its-time-to-rethink-how-we-share-data.html
