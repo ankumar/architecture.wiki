@@ -62,7 +62,6 @@ Let's start w/ metadata ...
   * https://github.com/google/digitalbuildings 
   * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
 
-* https://anylog.co/ | http://dbmsmusings.blogspot.com/2019/12/its-time-to-rethink-how-we-share-data.html
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 * [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
   * 5G - https://en.wikipedia.org/wiki/5G
@@ -82,6 +81,8 @@ Let's start w/ metadata ...
 6. Data privacy, trust, ethics
 
 * Curated Digital Twin Knowledge Repository - https://digitaltwin.io/
+
+* https://anylog.co/ | http://dbmsmusings.blogspot.com/2019/12/its-time-to-rethink-how-we-share-data.html
 
 ## Cloud & Edge
 
