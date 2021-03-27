@@ -52,6 +52,7 @@ Technologies not recommended to be used for new projects. Technologies that we t
 
 Let's start w/ metadata ...
  
+* https://www.cloudflight.io/expert-views/learnings-from-the-digital-twins-data-architecture-of-tesla-40097/
 * https://brickschema.org/
 * https://rise.cs.berkeley.edu/projects/xbos/     
 * Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
@@ -62,6 +63,18 @@ Let's start w/ metadata ...
   * https://github.com/google/digitalbuildings 
   * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
 
+* Carnegie Mellon University (CMU) Software Engineering Institute (SEI) key emerging technologies 2020 https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=650822
+1. Advanced computing
+2. The Smarter edge
+3. Digital twins
+4. AI
+5. Extended reality
+6. Data privacy, trust, ethics
+
+* Curated Digital Twin Knowledge Repository - https://digitaltwin.io/
+
+* https://anylog.co/ | http://dbmsmusings.blogspot.com/2019/12/its-time-to-rethink-how-we-share-data.html
+
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 * [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
   * 5G - https://en.wikipedia.org/wiki/5G
@@ -71,20 +84,6 @@ Let's start w/ metadata ...
   * MODBUS - https://modbus.org/ 
   * MQTT - https://mqtt.org/
 * Sensors for Web - https://web.dev/generic-sensor/
-
-* Carnegie Mellon University (CMU) Software Engineering Institute (SEI) key emerging technologies 2020 https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=650822
-1. Advanced computing
-2. The Smarter edge
-3. Digital twins
-4. AI
-5. Extended reality
-6. Data privacy, trust, ethics
-
-* https://www.cloudflight.io/expert-views/learnings-from-the-digital-twins-data-architecture-of-tesla-40097/
-
-* Curated Digital Twin Knowledge Repository - https://digitaltwin.io/
-
-* https://anylog.co/ | http://dbmsmusings.blogspot.com/2019/12/its-time-to-rethink-how-we-share-data.html
 
 ## Cloud & Edge
 
