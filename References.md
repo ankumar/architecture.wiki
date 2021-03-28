@@ -1,3 +1,7 @@
+> [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
+
+[![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
+
 * Decisions - Build In-house vs Buy/ use off-the-shelf vs outsource
   * https://www.susannekaiser.net/conferences/slides/yow-adaptive-systems-2020.pdf 
 
