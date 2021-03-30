@@ -78,11 +78,12 @@ Let's start w/ metadata ...
 ![Linux Foundation](https://www.edgexfoundry.org/cmsfiles/image/Platform/edgex-focused-at-the-iot-edge-2.jpg)
 * [Open Source EdgeX Foundry](https://docs.edgexfoundry.org/1.3/)
   * 5G - https://en.wikipedia.org/wiki/5G
+  * MQTT - https://mqtt.org/
+  * BACNET - http://www.bacnet.org/
+    * https://www.automatedbuildings.com/news/apr20/articles/S4group/200324105101s4.html
   * BLE - https://en.wikipedia.org/wiki/Bluetooth_Low_Energy
   * ZIGBEE - https://zigbeealliance.org/
-  * BACNET - http://www.bacnet.org/
   * MODBUS - https://modbus.org/ 
-  * MQTT - https://mqtt.org/
 * Sensors for Web - https://web.dev/generic-sensor/
 
 ## Cloud & Edge
