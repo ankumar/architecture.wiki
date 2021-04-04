@@ -11,7 +11,7 @@
 
 * Characterizing Architecturally Significant Requirements
   * https://ulir.ul.ie/bitstream/handle/10344/3061/Chen_2013_characterising.pdf;jsessionid=47B707698DAEE64A10746731ADEE08F9?sequence=2
-  * * https://twitter.com/ersiner/status/1376438100801503237
+  * https://twitter.com/ersiner/status/1376438100801503237
 
 * Open Source
 
