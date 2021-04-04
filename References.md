@@ -50,7 +50,7 @@
         * Systems:
           * [Systems and failure reading list](https://github.com/lorin/systems-reading)
           * [Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md) 
-       * Awesome Series:
+       * Awesome:
           * [awesome-ddd](https://github.com/heynickc/awesome-ddd)
           * [awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers)
           * [awesome-cloud-native](https://github.com/senthilrch/awesome-cloud-native)
