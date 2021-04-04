@@ -47,13 +47,14 @@
         * Performance and cost optimization
 
     * Patterns - Ton of this on GitHub & other places
-        * Cloud:
-          * https://github.com/senthilrch/awesome-cloud-native
-          * https://github.com/senthilrch/awesome-kubernetes
-          * https://github.com/senthilrch/awesome-serverless
         * Systems:
-          * [Awesome Cold Showers](https://github.com/hwayne/awesome-cold-showers)
           * [Systems and failure reading list](https://github.com/lorin/systems-reading)
           * [Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md) 
+       * Awesome Series:
+          * [awesome-ddd](https://github.com/heynickc/awesome-ddd)
+          * [awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers)
+          * [awesome-cloud-native](https://github.com/senthilrch/awesome-cloud-native)
+          * [awesome-kubernetes](https://github.com/senthilrch/awesome-kubernetes)
+          * [awesome-serverless](https://github.com/senthilrch/awesome-serverless)
 
 * ACM - www.acm.org/acm-focus
