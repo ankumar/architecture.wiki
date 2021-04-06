@@ -2,19 +2,23 @@
 
 [![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
 
+* Domain-Driven	Design
+  * https://github.com/ddd-crew/ddd-starter-modelling-process
+  * https://www.susannekaiser.net/conferences/slides/yow-adaptive-systems-2020.pdf 
+  * https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf
+
 * Decisions - Build In-house vs Buy/ use off-the-shelf vs outsource
   * https://www.susannekaiser.net/conferences/slides/yow-adaptive-systems-2020.pdf 
 
-* SPACE, a New Framework to Understand and Measure Developer Productivity - https://www.infoq.com/news/2021/03/space-developer-productivity/
-  * https://speakerdeck.com/charity/cd
-
 * Architecture-Qualities - https://github.com/mtnygard/architecture-qualities
   * Why microservices - https://chrisrichardson.net/post/microservices/2020/05/21/why-microservices-part-4.html
-  * 
-
+  
 * Characterizing Architecturally Significant Requirements
   * https://ulir.ul.ie/bitstream/handle/10344/3061/Chen_2013_characterising.pdf;jsessionid=47B707698DAEE64A10746731ADEE08F9?sequence=2
   * https://twitter.com/ersiner/status/1376438100801503237
+
+* SPACE, a New Framework to Understand and Measure Developer Productivity - https://www.infoq.com/news/2021/03/space-developer-productivity/
+  * https://speakerdeck.com/charity/cd
 
 * Open Source
 
