@@ -96,16 +96,8 @@ Ruby?
 Mapping:
 
 1. Application Development - Build an ecosystem, not a wilderness
-* https://github.com/gneisstech/bedrock/wiki/Dev
-
 2. Software Templates - Standards can set you free
-* https://github.com/gneisstech/bedrock/wiki/CICD
-* https://github.com/gneisstech/bedrock/wiki/Observability 
-
 3. Tech Docs - Easy to Write, Maintain, Find & Use
-* https://github.com/gneisstech/bedrock/wiki/Learn
-* https://github.com/gneisstech/bedrock/wiki/Radar
-
 4. Infrastructure - Manage your services, not clusters
 
 # 4. Environments
