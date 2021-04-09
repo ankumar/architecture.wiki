@@ -114,28 +114,6 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
   * https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/doc/architecture/architecture.md
   * https://charts.gitlab.io/ | https://docs.gitlab.com/charts/  
  
-## Charts
-
-- [umbrella](https://github.com/gneisstech/bedrock/tree/main/configuration/k8s/charts/br-deployment-umbrella)
-
-- [datadog](https://github.com/gneisstech/bedrock/tree/main/configuration/k8s/charts/datadog)
-
-- [neuvector](https://github.com/gneisstech/bedrock/tree/main/configuration/k8s/charts/neuvector-helm)
-
-**TODO:**
-
-- [Redis](https://github.com/gneisstech/bedrock/issues/25)
-
-- [Cassandra](https://github.com/gneisstech/bedrock/issues/6)
-
-- [PostgreSQL](https://github.com/gneisstech/bedrock/issues/7)
-
-- [Kafka](https://github.com/gneisstech/bedrock/issues/9)
-
-- [Elastic](https://github.com/gneisstech/bedrock/issues/24)
-
-- Time Series DB
-
 # 5. Observability
 
 “Observability is a measure of how well internal states of a system can be inferred from knowledge of its external outputs”. Kalman, 1960. Source: https://twitter.com/adrianco
