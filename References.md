@@ -37,6 +37,7 @@
     * Cloud Carbon Footprint - https://www.cloudcarbonfootprint.org/
     
     * New Directions in Cloud Programming - https://www.youtube.com/watch?v=FeRg-7Sr1L8 
+        * https://www.arnnet.com.au/article/687460/inside-decline-heroku/ 
    
     * "Well Architected" - Ideally need set of Abstractions, Crisp boundaries, Clear separation of concerns, and a balanced set of responsibilities...
 
