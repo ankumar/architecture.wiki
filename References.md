@@ -34,7 +34,8 @@
     * https://wikimediafoundation.org/about/values/
 
 * Cloud 
-
+    * Cloud Carbon Footprint - https://www.cloudcarbonfootprint.org/
+    
     * New Directions in Cloud Programming - https://www.youtube.com/watch?v=FeRg-7Sr1L8 
    
     * "Well Architected" - Ideally need set of Abstractions, Crisp boundaries, Clear separation of concerns, and a balanced set of responsibilities...
