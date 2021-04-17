@@ -34,6 +34,8 @@
     * https://wikimediafoundation.org/about/values/
   * Strategy
     * https://about.gitlab.com/company/strategy/
+  * Design
+    * https://upmo.com/dev/ 
 
 * Cloud 
     * Cloud Carbon Footprint - https://www.cloudcarbonfootprint.org/
