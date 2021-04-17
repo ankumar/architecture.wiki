@@ -32,6 +32,8 @@
     * https://www.mediawiki.org/wiki/Wikimedia_Architecture_Team#The_practice
     * https://techblog.wikimedia.org/2020/10/29/wikipedia-as-a-castle-in-the-wilderness-modernization-in-the-dynamic-world-of-the-internet/ 
     * https://wikimediafoundation.org/about/values/
+  * Strategy
+    * https://about.gitlab.com/company/strategy/
 
 * Cloud 
     * Cloud Carbon Footprint - https://www.cloudcarbonfootprint.org/
