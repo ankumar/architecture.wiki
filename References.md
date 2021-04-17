@@ -34,6 +34,7 @@
     * https://wikimediafoundation.org/about/values/
   * Strategy
     * https://about.gitlab.com/company/strategy/
+    * https://about.sourcegraph.com/about/
   * Design
     * https://upmo.com/dev/ 
 
