@@ -3,6 +3,7 @@
 [![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
 
 * SocioTechnical
+  * https://twitter.com/jessmartin/status/1383121887585312769
   * https://github.com/matthewskelton/sociotechnical-architecture
   * [DevOps, Observability, and the need to tear down organizational boundaries](https://medium.com/lightstephq/devops-observability-and-the-need-to-tear-down-organizational-boundaries-f5d25755ff3a)
 
