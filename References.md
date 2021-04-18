@@ -39,6 +39,8 @@
     * https://about.sourcegraph.com/about/
   * Design
     * https://upmo.com/dev/ 
+  * License
+    * https://martin.kleppmann.com/2021/04/14/goodbye-gpl.html
 
 * Platform 
   * https://leanpub.com/platformstrategy
