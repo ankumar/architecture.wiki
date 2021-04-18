@@ -41,6 +41,8 @@
     * https://upmo.com/dev/ 
   * License
     * https://martin.kleppmann.com/2021/04/14/goodbye-gpl.html
+  * Operate
+    * https://www.operate-first.cloud/
 
 * Platform 
   * https://leanpub.com/platformstrategy
