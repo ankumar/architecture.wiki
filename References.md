@@ -79,4 +79,6 @@
           * [awesome-kubernetes](https://github.com/senthilrch/awesome-kubernetes)
           * [awesome-serverless](https://github.com/senthilrch/awesome-serverless)
 
+* Every Amazon shareholder letter (1997 to 2017) - https://drive.google.com/file/d/1SpgDsIpC_cAS0O4cBz4Sb_GJcEIBhUtA/view 
+
 * ACM - www.acm.org/acm-focus
