@@ -40,6 +40,10 @@
   * Design
     * https://upmo.com/dev/ 
 
+* Platform 
+  * https://leanpub.com/platformstrategy
+  * https://stories.platformdesigntoolkit.com/design-apis-for-disobedience-7894f930e2cc
+
 * Cloud 
     * Cloud Carbon Footprint - https://www.cloudcarbonfootprint.org/
     
