@@ -79,6 +79,6 @@
           * [awesome-kubernetes](https://github.com/senthilrch/awesome-kubernetes)
           * [awesome-serverless](https://github.com/senthilrch/awesome-serverless)
 
-* Every Amazon shareholder letter (1997 to 2017) - https://bettertomorrowfinancial.com/2021/04/15/2020-update-all-of-jeff-bezos-amazon-letters-to-shareholders-together-in-one-pdf-through-fiscal-year-2019/
+* Every Amazon shareholder letter (1997 to 2017) - https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx
 
 * ACM - www.acm.org/acm-focus
