@@ -87,6 +87,9 @@
           * [awesome-kubernetes](https://github.com/senthilrch/awesome-kubernetes)
           * [awesome-serverless](https://github.com/senthilrch/awesome-serverless)
 
+* Compliance - Paperwork
+  * SOC2 - </>
+
 * Amazon shareholder letters, 1997 to 2021 - https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx
 
 * ACM - www.acm.org/acm-focus
