@@ -53,7 +53,10 @@ https://github.com/OAI/OpenAPI-Specification
   * https://leanpub.com/platformstrategy
   * https://stories.platformdesigntoolkit.com/design-apis-for-disobedience-7894f930e2cc
 
-* Cloud 
+* Cloud     
+    * Separation of Providers & Applications
+      * https://www.pulumi.com/cloud-engineering/
+ 
     * Cloud Carbon Footprint - https://www.cloudcarbonfootprint.org/
     
     * New Directions in Cloud Programming - https://www.youtube.com/watch?v=FeRg-7Sr1L8 
