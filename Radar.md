@@ -72,6 +72,7 @@ Let's start w/ metadata ...
 6. Data privacy, trust, ethics
 
 * Curated Digital Twin Knowledge Repository - https://digitaltwin.io/
+  * https://finance.yahoo.com/news/nvidia-building-giant-virtual-metaverse-115216046.html
 
 * https://anylog.co/ | http://dbmsmusings.blogspot.com/2019/12/its-time-to-rethink-how-we-share-data.html
 
