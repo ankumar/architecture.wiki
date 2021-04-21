@@ -1,10 +1,4 @@
-## Dataset
-
-1. Customer
-2. Pricing
-3. IoT
-  
-# 2. Open Standards
+# Open Standards
 
 https://twitter.com/ntcoding/status/1381249293315682307 
 
