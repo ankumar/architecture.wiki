@@ -15,6 +15,7 @@
 
 * Decisions - Build In-house vs Buy/ use off-the-shelf vs outsource
   * https://www.susannekaiser.net/conferences/slides/yow-adaptive-systems-2020.pdf 
+  * https://leadingedgeforum.com/insights/mapping-1-a-practical-guide-to-avoiding-outsourcing-problems/
 
 * Architecture-Qualities - https://github.com/mtnygard/architecture-qualities
   * Why microservices - https://chrisrichardson.net/post/microservices/2020/05/21/why-microservices-part-4.html
