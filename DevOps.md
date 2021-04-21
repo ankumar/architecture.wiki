@@ -5,12 +5,8 @@ https://twitter.com/ntcoding/status/1381249293315682307
 1. Energy: Lighting/Heating/Cooling - “efficiency”? 
 2. Location: Navigator/Assets/ - SDK
 3. Data: Mapping/Ontology/ - API, SDK & Analytics
-  
-## Supporting Domains
-
-1. Telemetry
- 
-# 3. Docs
+   
+# Docs
 
 ## Design 
 
