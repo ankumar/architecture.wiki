@@ -1,8 +1,6 @@
-# Open Standards
+## Core Domains
 
 https://twitter.com/ntcoding/status/1381249293315682307 
-
-## Core Domains
 
 1. Energy: Lighting/Heating/Cooling - “efficiency”? 
 2. Location: Navigator/Assets/ - SDK
