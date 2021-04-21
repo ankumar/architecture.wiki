@@ -1,8 +1,12 @@
-# 1. Catalog
-
-## APIs
-
-1. Auth
+## SAML Single Sign-on (SSO):
+1. Support Any Identity Provider(IdP)s supporting Security Assertion Markup Language (SAML) 2.0 specification
+2. SAML 2.0 Identity Providers
+    1. Azure Active Directory
+    2. Okta
+    3. G Suite (Google)
+    4. …
+3. Integrations
+    1. System for Cross-domain Identity Management (SCIM) 2.0 - Manage users and groups centrally in your IdP and setup synchronization between Acuity and your SAML 2.0 identity providers
 
 ## Dataset
 
