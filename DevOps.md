@@ -1,4 +1,4 @@
-## Core Domains
+## DDD
 
 https://twitter.com/ntcoding/status/1381249293315682307 
 
