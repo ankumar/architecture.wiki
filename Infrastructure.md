@@ -34,7 +34,8 @@ References:
     4. https://clutch.sh/docs/advanced/auth 
 5. Kubernetes
     1. https://kubernetes.io/docs/reference/access-authn-authz/authentication/  
-## Dataset
+
+## Data Catalog
 
 1. Customer
 2. Pricing
