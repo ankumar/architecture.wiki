@@ -85,7 +85,7 @@ https://github.com/OAI/OpenAPI-Specification
         * Reliability
         * Performance and cost optimization
 
-    * Patterns - Ton of this on GitHub & other places
+    * GitHub
         * Systems:
           * [Systems and failure reading list](https://github.com/lorin/systems-reading)
           * [Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md) 
