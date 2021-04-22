@@ -97,7 +97,7 @@ https://github.com/OAI/OpenAPI-Specification
           * [awesome-kubernetes](https://github.com/senthilrch/awesome-kubernetes)
           * [awesome-serverless](https://github.com/senthilrch/awesome-serverless)
 
-* Compliance - Paperwork
+* Compliance Paperwork
   * SOC2 - </>
   * GDPR/CCPA/ - </>
 
