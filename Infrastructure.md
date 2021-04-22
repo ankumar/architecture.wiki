@@ -1,4 +1,4 @@
-## Single Sign-on (SSO)
+## Auth
 1. OIDC - OpenID Connect
 2. SAML - Support Any Identity Provider(IdP)s supporting Security Assertion Markup Language (SAML) 2.0 specification
     1. System for Cross-domain Identity Management (SCIM) 2.0 - Manage users and groups centrally in your IdP and setup synchronization between Acuity and your SAML 2.0 identity providers 
