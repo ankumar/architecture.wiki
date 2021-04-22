@@ -90,6 +90,7 @@ https://github.com/OAI/OpenAPI-Specification
           * [Systems and failure reading list](https://github.com/lorin/systems-reading)
           * [Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md) 
        * Awesome:
+          * [awesome-cto](https://github.com/kuchin/awesome-cto)
           * [awesome-ddd](https://github.com/heynickc/awesome-ddd)
           * [awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers)
           * [awesome-cloud-native](https://github.com/senthilrch/awesome-cloud-native)
