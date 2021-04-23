@@ -100,6 +100,7 @@ https://github.com/OAI/OpenAPI-Specification
 * Compliance Paperwork
   * SOC2 - </>
   * GDPR/CCPA/ - </>
+  * HIPAA - </>
 
 * Amazon shareholder letters, 1997 to 2021 - https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx
 
