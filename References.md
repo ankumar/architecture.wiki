@@ -94,6 +94,7 @@ https://github.com/OAI/OpenAPI-Specification
        * Awesome:
           * [awesome-cto](https://github.com/kuchin/awesome-cto)
           * [awesome-ddd](https://github.com/heynickc/awesome-ddd)
+          * [awesome-safety-critical](https://github.com/stanislaw/awesome-safety-critical)
           * [awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers)
           * [awesome-cloud-native](https://github.com/senthilrch/awesome-cloud-native)
           * [awesome-kubernetes](https://github.com/senthilrch/awesome-kubernetes)
