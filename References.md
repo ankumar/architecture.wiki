@@ -62,7 +62,9 @@ https://github.com/OAI/OpenAPI-Specification
     
     * New Directions in Cloud Programming - https://www.youtube.com/watch?v=FeRg-7Sr1L8 
         * https://www.arnnet.com.au/article/687460/inside-decline-heroku/ 
-   
+    
+    * https://www.container-solutions.com/wtf-is-cloud-native/resources
+  
     * "Well Architected" - Ideally need set of Abstractions, Crisp boundaries, Clear separation of concerns, and a balanced set of responsibilities...
 
       1.[AWS](https://aws.amazon.com/architecture/) - 5 pillars
