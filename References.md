@@ -24,6 +24,9 @@
   * https://ulir.ul.ie/bitstream/handle/10344/3061/Chen_2013_characterising.pdf;jsessionid=47B707698DAEE64A10746731ADEE08F9?sequence=2
   * https://twitter.com/ersiner/status/1376438100801503237
 
+* Heuristics
+  * https://github.com/stanislaw/SoftwareDesignHeuristics
+
 * OpenAPI https://www.openapis.org/
 
 https://github.com/OAI/OpenAPI-Specification
