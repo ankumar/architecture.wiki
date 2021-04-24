@@ -103,5 +103,6 @@ https://github.com/OAI/OpenAPI-Specification
   * HIPAA - </>
 
 * Amazon shareholder letters, 1997 to 2021 - https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx
+  * https://www.oreilly.com/radar/checking-jeff-bezoss-math/
 
 * ACM - www.acm.org/acm-focus
