@@ -27,6 +27,7 @@
 * Heuristics
   * [Software Design Heuristics](https://github.com/stanislaw/SoftwareDesignHeuristics)
   * [Hints and Principles for Computer System Design](https://www.microsoft.com/en-us/research/uploads/prod/2019/09/Hints-137-short.pdf)
+  * [Domain-Driven Design Heuristics](https://www.dddheuristics.com/)
 
 * OpenAPI https://www.openapis.org/
 
