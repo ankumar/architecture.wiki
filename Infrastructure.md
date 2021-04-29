@@ -22,6 +22,7 @@
 
 References:
 1. IAM - https://auth0.com/intro-to-iam/ 
+    1. [Zanzibar: Google’s Consistent, Global Authorization System](https://news.ycombinator.com/item?id=26980254)
 2. OpenID - https://openid.net/connect/
     1. AuthN/AuthZ OIDC Service - https://github.com/uc-cdis/fence   
 3. OAuth 2.0 Flows (Simplified) - https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a  
