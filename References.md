@@ -19,7 +19,9 @@
   * https://leadingedgeforum.com/insights/mapping-1-a-practical-guide-to-avoiding-outsourcing-problems/
 
 * Architecture-Qualities - https://github.com/mtnygard/architecture-qualities
-  * Why microservices - https://chrisrichardson.net/post/microservices/2020/05/21/why-microservices-part-4.html
+  * Why microservices?
+    * https://martinfowler.com/tags/microservices.html
+    * https://chrisrichardson.net/post/microservices/2020/05/21/why-microservices-part-4.html
   
 * Characterizing Architecturally Significant Requirements
   * https://ulir.ul.ie/bitstream/handle/10344/3061/Chen_2013_characterising.pdf;jsessionid=47B707698DAEE64A10746731ADEE08F9?sequence=2
