@@ -1,6 +1,4 @@
-## Cloud Applications
-
-### IoT
+## IoT
 
 Digital twins represent **connected devices** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way.
 
