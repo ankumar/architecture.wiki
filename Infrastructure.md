@@ -1,6 +1,7 @@
-## Observability
+## Applications
 
-1. [Explore assets and their relationships across your technical infrastructure.](https://github.com/lyft/cartography)
+1. https://martinfowler.com/tags/application%20architecture.html
+2. [Explore assets and their relationships across your technical infrastructure.](https://github.com/lyft/cartography)
 
 ## Auth
 1. OIDC - OpenID Connect
