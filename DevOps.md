@@ -84,7 +84,7 @@ Mapping:
 3. Tech Docs - Easy to Write, Maintain, Find & Use
 4. Infrastructure - Manage your services, not clusters
 
-# 4. Environments
+# Environments
 
 Dev Like https://dev.to/jgoux/preview-environments-per-pull-request-using-aws-cdk-and-github-actions-bfi | https://www.gitpod.io/ ?
 
@@ -98,7 +98,7 @@ With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [cha
   * https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/doc/architecture/architecture.md
   * https://charts.gitlab.io/ | https://docs.gitlab.com/charts/  
  
-# 5. Observability
+# Observability
 
 “Observability is a measure of how well internal states of a system can be inferred from knowledge of its external outputs”. Kalman, 1960. Source: https://twitter.com/adrianco
 
