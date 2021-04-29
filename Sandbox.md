@@ -4,6 +4,12 @@
 
 Digital twins represent **connected devices** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way.
 
+This clip prepared for education and learning purposes - https://www.youtube.com/watch?v=aVLexf_dyCM
+
+Neo: This...this isn't real?
+
+Morpheus: What is real. How do you define real? If you're talking about what you can feel, what you can smell, what you can taste and see, then real is simply electrical signals interpreted by your brain. This is the world that you know. The world as it was at the end of the twentieth century. It exists now only as part of a neural-interactive simulation that we call the Matrix. You've been living in a dream world, Neo. This is the world as it exists today....
+
 * "Personal"
 
   * [IoT devices, cloud platforms, Machine Learning & Office API's](https://www.youtube.com/watch?v=u5oTz1e5qqE) 
