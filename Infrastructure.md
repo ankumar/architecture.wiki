@@ -1,3 +1,7 @@
+## Observability
+
+1. https://github.com/lyft/cartography
+
 ## Auth
 1. OIDC - OpenID Connect
 2. SAML - Support Any Identity Provider(IdP)s supporting Security Assertion Markup Language (SAML) 2.0 specification
@@ -43,7 +47,11 @@ References:
 
 ## Compute, Storage & Network
 
+1. 
 
+## Workflows
+
+1. https://www.moment.dev/
   
 ---
 
