@@ -35,11 +35,15 @@ References:
 5. Kubernetes
     1. https://kubernetes.io/docs/reference/access-authn-authz/authentication/  
 
-## Data Catalog
+## Data
 
 1. Customer
 2. Pricing
 3. IoT
+
+## Compute, Storage & Network
+
+
   
 ---
 
