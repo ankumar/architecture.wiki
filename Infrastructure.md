@@ -45,11 +45,6 @@ References:
 2. Pricing
 3. IoT
 
-## Compute, Storage & Network
-
-1. https://nivenly.com/lib/2021-04-02-operating-system-interface/
-2. https://docs.google.com/document/d/1OuwTSsSsIPefDViheK-nzaF9xSOg1Mn62mwR2FmGPu8/edit#heading=h.1grxkjflkt7d
-
 ## Workflows
 
 1. https://www.moment.dev/ - Open Source [Clutch?](https://clutch.sh/docs/about/what-is-clutch?)
