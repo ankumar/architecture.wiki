@@ -1,3 +1,7 @@
+# Applications
+
+1. https://martinfowler.com/tags/application%20architecture.html
+
 # DDD
 
 https://twitter.com/ntcoding/status/1381249293315682307 
