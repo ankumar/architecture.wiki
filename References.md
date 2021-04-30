@@ -41,7 +41,7 @@ https://github.com/OAI/OpenAPI-Specification
 
 * Open Source
 
-  * "Vendor Neutral"
+  * Sustainable ecosystems 
     * Case Study Presto vs Facebook - https://trino.io/blog/2020/12/27/announcing-trino.html
   * List of system quality attributes - https://en.wikipedia.org/wiki/List_of_system_quality_attributes
   * Emerging Reference Architectural Patterns - https://github.com/wso2/reference-architecture
