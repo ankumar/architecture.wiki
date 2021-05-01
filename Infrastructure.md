@@ -1,12 +1,3 @@
-1. Workflows
-
-* Infra
-  * https://www.moment.dev/, Any relation to Open Source [Clutch?](https://clutch.sh/docs/about/what-is-clutch?)
-* APIs 
-  * Protocol Buffers - https://buf.build/
-
-2. [Explore assets and their relationships across your technical infrastructure.](https://github.com/lyft/cartography)
-
 ## Auth
 1. OIDC - OpenID Connect
 2. SAML - Support Any Identity Provider(IdP)s supporting Security Assertion Markup Language (SAML) 2.0 specification
@@ -48,6 +39,15 @@ References:
 1. Customer
 2. Pricing
 3. IoT
+
+## Workflows
+
+* Infra
+  * https://www.moment.dev/, Any relation to Open Source [Clutch?](https://clutch.sh/docs/about/what-is-clutch?)
+* APIs 
+  * Protocol Buffers - https://buf.build/
+
+2. [Explore assets and their relationships across your technical infrastructure.](https://github.com/lyft/cartography)
   
 ---
 
