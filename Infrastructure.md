@@ -47,7 +47,9 @@ References:
 * APIs 
   * Protocol Buffers - https://buf.build/
 
-2. [Explore assets and their relationships across your technical infrastructure.](https://github.com/lyft/cartography)
+## Views
+
+* [Explore assets and their relationships across your technical infrastructure.](https://github.com/lyft/cartography)
   
 ---
 
