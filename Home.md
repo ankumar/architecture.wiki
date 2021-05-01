@@ -1,1 +1,121 @@
-Welcome to the Architecture wiki!
+> [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
+
+[![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
+
+* SocioTechnical
+  * https://twitter.com/jessmartin/status/1383121887585312769
+  * https://github.com/matthewskelton/sociotechnical-architecture
+  * [DevOps, Observability, and the need to tear down organizational boundaries](https://medium.com/lightstephq/devops-observability-and-the-need-to-tear-down-organizational-boundaries-f5d25755ff3a)
+  * [System Thinking: Approaches and Methodologies](https://www.burgehugheswalsh.co.uk/Uploaded/1/Documents/Soft-Systems-Methodology.pdf)
+
+* Domain-Driven	Design - My Favorite Tripe D:stuck_out_tongue_winking_eye: https://en.wikipedia.org/wiki/Diners,_Drive-Ins_and_Dives
+  * https://github.com/ddd-crew/ddd-starter-modelling-process
+  * https://www.susannekaiser.net/conferences/slides/yow-adaptive-systems-2020.pdf 
+  * https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf
+
+* Decisions - Build In-house vs Buy/ use off-the-shelf vs outsource
+  * https://www.susannekaiser.net/conferences/slides/yow-adaptive-systems-2020.pdf 
+  * https://leadingedgeforum.com/insights/mapping-1-a-practical-guide-to-avoiding-outsourcing-problems/
+
+* Architecture-Qualities - https://github.com/mtnygard/architecture-qualities
+  * Why microservices?
+    * https://martinfowler.com/tags/microservices.html
+    * https://chrisrichardson.net/post/microservices/2020/05/21/why-microservices-part-4.html
+  
+* Characterizing Architecturally Significant Requirements
+  * https://ulir.ul.ie/bitstream/handle/10344/3061/Chen_2013_characterising.pdf;jsessionid=47B707698DAEE64A10746731ADEE08F9?sequence=2
+  * https://twitter.com/ersiner/status/1376438100801503237
+
+* Heuristics
+  * [Software Design Heuristics](https://github.com/stanislaw/SoftwareDesignHeuristics)
+  * [Hints and Principles for Computer System Design](https://www.microsoft.com/en-us/research/uploads/prod/2019/09/Hints-137-short.pdf)
+  * [Domain-Driven Design Heuristics](https://www.dddheuristics.com/)
+
+* OpenAPI https://www.openapis.org/
+
+https://github.com/OAI/OpenAPI-Specification
+> The OpenAPI Specification (OAS) defines a standard, programming language-agnostic interface description for HTTP APIs, which allows both humans and computers to discover and understand the capabilities of a service without requiring access to source code, additional documentation, or inspection of network traffic. When properly defined via OpenAPI, a consumer can understand and interact with the remote service with a minimal amount of implementation logic. Similar to what interface descriptions have done for lower-level programming, the OpenAPI Specification removes guesswork in calling a service.
+
+* SPACE, a New Framework to Understand and Measure Developer Productivity - https://www.infoq.com/news/2021/03/space-developer-productivity/
+  * https://speakerdeck.com/charity/cd
+
+* Open Source
+
+  * Sustainable ecosystems 
+    * Case Study Presto vs Facebook - https://trino.io/blog/2020/12/27/announcing-trino.html
+  * List of system quality attributes - https://en.wikipedia.org/wiki/List_of_system_quality_attributes
+  * Emerging Reference Architectural Patterns - https://github.com/wso2/reference-architecture
+  * https://boards.greenhouse.io/wikimedia/jobs/2976623
+    * https://www.mediawiki.org/wiki/Wikimedia_Architecture_Team#The_practice
+    * https://techblog.wikimedia.org/2020/10/29/wikipedia-as-a-castle-in-the-wilderness-modernization-in-the-dynamic-world-of-the-internet/ 
+    * https://wikimediafoundation.org/about/values/
+  * Strategy
+    * https://about.gitlab.com/company/strategy/
+    * https://about.sourcegraph.com/about/
+  * Design
+    * https://upmo.com/dev/ 
+  * License
+    * https://martin.kleppmann.com/2021/04/14/goodbye-gpl.html
+  * Operate
+    * https://www.operate-first.cloud/
+
+* Platform 
+  * https://leanpub.com/platformstrategy
+  * https://stories.platformdesigntoolkit.com/design-apis-for-disobedience-7894f930e2cc
+
+* Cloud     
+    * Separation of Providers & Applications
+      * https://www.pulumi.com/cloud-engineering/
+ 
+    * Cloud Carbon Footprint - https://www.cloudcarbonfootprint.org/
+    
+    * New Directions in Cloud Programming - https://www.youtube.com/watch?v=FeRg-7Sr1L8 
+        * https://www.arnnet.com.au/article/687460/inside-decline-heroku/ 
+    
+    * https://www.container-solutions.com/wtf-is-cloud-native/resources
+  
+    * "Well Architected" - Ideally need set of Abstractions, Crisp boundaries, Clear separation of concerns, and a balanced set of responsibilities...
+
+      1.[AWS](https://aws.amazon.com/architecture/) - 5 pillars
+        * Operational Excellence
+        * Security
+        * Reliability
+        * Performance Efficiency
+        * Cost Optimization
+
+      2.[Azure](https://azure.microsoft.com/en-us/blog/introducing-the-microsoft-azure-wellarchitected-framework/) - Five pillars
+        * Cost Optimization	- Managing costs to maximize the value delivered.
+        * Operational Excellence	- Operations processes that keep a system running in production.
+        * Performance Efficiency	- The ability of a system to adapt to changes in load.
+        * Reliability	- The ability of a system to recover from failures and continue to function.
+        * Security	- Protecting applications and data from threats.
+
+      3.[GCP](https://cloud.google.com/architecture/framework) - 4 principles
+        * Operational excellence
+        * Security, privacy, and compliance
+        * Reliability
+        * Performance and cost optimization
+
+    * On GitHub
+        * Systems:
+          * [Systems and failure reading list](https://github.com/lorin/systems-reading)
+          * [Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md) 
+       * Awesome:
+          * [awesome-cto](https://github.com/kuchin/awesome-cto)
+          * [awesome-ddd](https://github.com/heynickc/awesome-ddd)
+          * [awesome-safety-critical](https://github.com/stanislaw/awesome-safety-critical)
+          * [awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers)
+          * [awesome-cloud-native](https://github.com/senthilrch/awesome-cloud-native)
+          * [awesome-kubernetes](https://github.com/senthilrch/awesome-kubernetes)
+          * [awesome-serverless](https://github.com/senthilrch/awesome-serverless)
+
+* Compliance Paperwork
+  * SOC2 - </>
+  * GDPR/CCPA/ - </>
+  * HIPAA - </>
+
+* Amazon shareholder letters, 1997 to 2021 - https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx
+  * https://www.oreilly.com/radar/checking-jeff-bezoss-math/
+
+* ACM - www.acm.org/acm-focus
+
