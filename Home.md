@@ -9,7 +9,7 @@
   * [DevOps, Observability, and the need to tear down organizational boundaries](https://medium.com/lightstephq/devops-observability-and-the-need-to-tear-down-organizational-boundaries-f5d25755ff3a)
   * [System Thinking: Approaches and Methodologies](https://www.burgehugheswalsh.co.uk/Uploaded/1/Documents/Soft-Systems-Methodology.pdf)
 
-* Domain-Driven	Design - My Favorite Tripe D:stuck_out_tongue_winking_eye: https://en.wikipedia.org/wiki/Diners,_Drive-Ins_and_Dives
+* Domain-Driven	Design - My Favorite TripleD :stuck_out_tongue_winking_eye: https://en.wikipedia.org/wiki/Diners,_Drive-Ins_and_Dives
   * https://github.com/ddd-crew/ddd-starter-modelling-process
   * https://www.susannekaiser.net/conferences/slides/yow-adaptive-systems-2020.pdf 
   * https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf
