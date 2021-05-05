@@ -120,3 +120,5 @@ https://github.com/OAI/OpenAPI-Specification
 
 * ACM - www.acm.org/acm-focus
 
+* InfoQ - https://www.infoq.com/
+
