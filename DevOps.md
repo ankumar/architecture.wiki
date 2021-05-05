@@ -1,7 +1,7 @@
 # Applications
 
 1. https://martinfowler.com/tags/application%20architecture.html
-2. API Styles - https://www.postman.com/postman/workspace/postman-open-technologies-specifications/overview
+2. https://www.postman.com/postman/workspace/postman-open-technologies-specifications/overview
 
 # DDD
 
