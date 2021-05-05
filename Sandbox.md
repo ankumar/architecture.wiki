@@ -1,6 +1,6 @@
 ## Edge
 
-Let's start with a movie clip prepared for education and learning purposes, [**The Matrix**](https://www.youtube.com/watch?v=aVLexf_dyCM)
+Let's start with a movie clip [**The Matrix**](https://www.youtube.com/watch?v=aVLexf_dyCM) prepared for education and learning purposes.
 
 >Neo: This...this isn't real?
 
