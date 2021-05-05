@@ -32,4 +32,6 @@ Digital twins represent **connected things** like tools, cars, machines, sensors
 
 https://notes.ceilfors.com/Cloud_sandbox.html
 
+* https://www.cncf.io/sandbox-projects/
+
 
