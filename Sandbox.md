@@ -8,7 +8,7 @@ Let's start with a movie clip prepared for education and learning purposes, [**T
 
 Nvidia is building a giant virtual ‘metaverse’ of the world, with ‘digital twins’ of cars, cities, and people - https://finance.yahoo.com/news/nvidia-building-giant-virtual-metaverse-115216046.html
 
-Digital twins represent **connected things** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way.
+Digital Twins represent **connected things** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way.
 
 * Open Glossary of Edge Computing - https://github.com/State-of-the-Edge/glossary
 
