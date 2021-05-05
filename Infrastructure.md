@@ -36,9 +36,13 @@ References:
 
 ## Data
 
-1. Customer
-2. Pricing
-3. IoT
+* Processing
+* Warehouse
+* Vizualization
+* Orchestration
+  * Scheduler
+  * Workflows
+  * Pub/Sub
 
 ## Workflows
 
