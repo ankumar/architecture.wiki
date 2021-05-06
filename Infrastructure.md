@@ -28,10 +28,11 @@ References:
     1. OAuth 2.0 - https://oauth.net/2/ 
 4. Open Source
     1. https://www.authorizon.com/ 
-    2. https://github.com/yahoo/k8s-athenz-istio-auth / https://www.athenz.io/comparison.html#general
-    3. https://www.keycloak.org/ 
-    3. https://backstage.io/docs/auth/ 
-    4. https://clutch.sh/docs/advanced/auth 
+    2. https://www.haproxy.com/blog/haproxy-enterprise-offers-saml-based-single-sign-on/
+    3. https://github.com/yahoo/k8s-athenz-istio-auth / https://www.athenz.io/comparison.html#general
+    4. https://www.keycloak.org/ 
+    5. https://backstage.io/docs/auth/ 
+    6. https://clutch.sh/docs/advanced/auth 
 5. Kubernetes
     1. https://kubernetes.io/docs/reference/access-authn-authz/authentication/  
 
