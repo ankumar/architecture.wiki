@@ -28,7 +28,8 @@ References:
     1. OAuth 2.0 - https://oauth.net/2/ 
 4. Open Source
     1. https://www.authorizon.com/ 
-    2. https://www.keycloak.org/ 
+    2. https://github.com/yahoo/k8s-athenz-istio-auth / https://www.athenz.io/comparison.html#general
+    3. https://www.keycloak.org/ 
     3. https://backstage.io/docs/auth/ 
     4. https://clutch.sh/docs/advanced/auth 
 5. Kubernetes
