@@ -52,6 +52,8 @@ References:
   * https://www.moment.dev/, Any relation to Open Source [Clutch?](https://clutch.sh/docs/about/what-is-clutch?)
 * APIs 
   * Protocol Buffers - https://buf.build/
+  * Docs & Changes - https://useoptic.com/
+  * Viz - https://www.akitasoftware.com/
 
 ## Views
 
