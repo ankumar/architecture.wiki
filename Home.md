@@ -104,6 +104,7 @@ https://github.com/OAI/OpenAPI-Specification
           * [Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md) 
        * Awesome:
           * [awesome-cto](https://github.com/kuchin/awesome-cto)
+          * [awesome-leading-and-managing](https://github.com/LappleApple/awesome-leading-and-managing)
           * [awesome-ddd](https://github.com/heynickc/awesome-ddd)
           * [awesome-safety-critical](https://github.com/stanislaw/awesome-safety-critical)
           * [awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers)
