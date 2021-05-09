@@ -28,7 +28,7 @@
 5. https://www.keycloak.org/ 
 6. https://backstage.io/docs/auth/ 
 7. https://clutch.sh/docs/advanced/auth 
-*. Kubernetes
+* Kubernetes
 1. https://kubernetes.io/docs/reference/access-authn-authz/authentication/  
 
 ## Data
