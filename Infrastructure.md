@@ -3,8 +3,8 @@
 * Single Sign-on (SSO) Experience
   * IAM - https://auth0.com/intro-to-iam/
 * Identity Providers (IdPs)
-1. Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/external-identities/ 
-2. Okta / Auth0
+  1. Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/external-identities/ 
+  2. Okta / Auth0
 3. G Suite 
 4. Cognito - https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html 
 5. PingIdentity
