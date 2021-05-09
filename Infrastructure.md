@@ -13,29 +13,23 @@
 7. OpenID
 8. GitHub
 9. GitLab - https://docs.gitlab.com/ee/administration/auth/README.html 
-* SAML 2.0 Identity Providers
+* SAML 2.0 Identity Providers ( System for Cross-domain Identity Management (SCIM) 2.0 - Manage users and groups centrally in your IdP and setup synchronization between Acuity and your SAML 2.0 identity providers )
 1. Azure AD
 2. Okta
 3. G Suite (Google)
-
-2. SAML - Support Any Identity Provider(IdP)s supporting Security Assertion Markup Language (SAML) 2.0 specification
-    1. System for Cross-domain Identity Management (SCIM) 2.0 - Manage users and groups centrally in your IdP and setup synchronization between Acuity and your SAML 2.0 identity providers 
-
-
-    3. AuthZ Services - https://docs.authzed.com/  
-
-    1. AuthN/AuthZ OIDC Service - https://github.com/uc-cdis/fence   
-3. OAuth 2.0 Flows (Simplified) - https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a  
-    1. OAuth 2.0 - https://oauth.net/2/ 
-4. Open Source
-    1. https://www.authorizon.com/ 
-    2. https://www.haproxy.com/blog/haproxy-enterprise-offers-saml-based-single-sign-on/
-    3. https://github.com/yahoo/k8s-athenz-istio-auth / https://www.athenz.io/comparison.html#general
-    4. https://www.keycloak.org/ 
-    5. https://backstage.io/docs/auth/ 
-    6. https://clutch.sh/docs/advanced/auth 
-5. Kubernetes
-    1. https://kubernetes.io/docs/reference/access-authn-authz/authentication/  
+* AuthZ Services - https://docs.authzed.com/  
+* OAuth 2.0 Flows (Simplified) - https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a  
+1. OAuth 2.0 - https://oauth.net/2/ 
+* Open Source
+1. AuthN/AuthZ OIDC Service - https://github.com/uc-cdis/fence   
+2. https://www.authorizon.com/ 
+3. https://www.haproxy.com/blog/haproxy-enterprise-offers-saml-based-single-sign-on/
+4. https://github.com/yahoo/k8s-athenz-istio-auth / https://www.athenz.io/comparison.html#general
+5. https://www.keycloak.org/ 
+6. https://backstage.io/docs/auth/ 
+7. https://clutch.sh/docs/advanced/auth 
+*. Kubernetes
+1. https://kubernetes.io/docs/reference/access-authn-authz/authentication/  
 
 ## Data
 
