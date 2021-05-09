@@ -1,7 +1,6 @@
 ## Auth
 
-1. Single Sign-on (SSO) Experience 
-
+* Single Sign-on (SSO) Experience
 * IAM - https://auth0.com/intro-to-iam/
 * Identity Providers (IdPs)
 1. Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/external-identities/ 
