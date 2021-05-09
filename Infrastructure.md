@@ -1,28 +1,29 @@
 ## Auth
-1. OIDC - OpenID Connect
+
+1. Single Sign-on (SSO) Experience 
+
+* IAM - https://auth0.com/intro-to-iam/
+* Identity Providers (IdPs)
+1. Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/external-identities/ 
+2. Okta / Auth0
+3. G Suite 
+4. Cognito - https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html 
+5. PingIdentity
+6. OneLogin
+7. OpenID
+8. GitHub
+9. GitLab - https://docs.gitlab.com/ee/administration/auth/README.html 
+* SAML 2.0 Identity Providers
+1. Azure AD
+2. Okta
+3. G Suite (Google)
+
 2. SAML - Support Any Identity Provider(IdP)s supporting Security Assertion Markup Language (SAML) 2.0 specification
     1. System for Cross-domain Identity Management (SCIM) 2.0 - Manage users and groups centrally in your IdP and setup synchronization between Acuity and your SAML 2.0 identity providers 
-3. Integrations
-    1. IdPs
-        1. Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/external-identities/ 
-        2. Okta / Auth0
-        3. G Suite 
-        4. Cognito - https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html 
-        5. PingIdentity
-        6. OneLogin
-        7. OpenID
-        8. GitHub
-        9. GitLab - https://docs.gitlab.com/ee/administration/auth/README.html 
-    2. SAML 2.0 Identity Providers
-        1. Azure AD
-        2. Okta
-        3. G Suite (Google)
-        4. …
+
+
     3. AuthZ Services - https://docs.authzed.com/  
 
-References:
-1. IAM - https://auth0.com/intro-to-iam/ 
-2. OpenID - https://openid.net/connect/
     1. AuthN/AuthZ OIDC Service - https://github.com/uc-cdis/fence   
 3. OAuth 2.0 Flows (Simplified) - https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a  
     1. OAuth 2.0 - https://oauth.net/2/ 
