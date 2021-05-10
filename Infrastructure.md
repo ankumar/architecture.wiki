@@ -11,10 +11,10 @@
   * OpenID
   * GitHub
   * GitLab - https://docs.gitlab.com/ee/administration/auth/README.html 
-* SAML 2.0 Identity Providers ( System for Cross-domain Identity Management (SCIM) 2.0 - Manage users and groups centrally in your IdP and setup synchronization between Acuity and your SAML 2.0 identity providers )
-  * Azure AD
-  * Okta
-  * Google Workspace (Formerly G Suite)
+  * SAML 2.0 Identity Providers ( System for Cross-domain Identity Management (SCIM) 2.0 - Manage users and groups centrally in your IdP and setup synchronization between Acuity and your SAML 2.0 identity providers )
+    * Azure AD
+    * Okta
+    * Google Workspace (Formerly G Suite)
 * AuthZ Services - https://docs.authzed.com/  
 * OAuth 2.0 Flows (Simplified) - https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a  
   * OAuth 2.0 - https://oauth.net/2/ 
