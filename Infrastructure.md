@@ -1,11 +1,6 @@
 ## Auth
 
 * Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
-* Identity Platforms
-  * AWS Cognito - https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html 
-  * Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/ 
-  * Google Cloud - https://cloud.google.com/identity-platform
-  * Okta / Auth0 - https://auth0.com/intro-to-iam/
 * Identity Providers (IdPs)
   * Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/external-identities/ 
   * Google Workspace (Formerly G Suite) - https://cloud.google.com/architecture/identity
@@ -18,6 +13,11 @@
     * Azure AD
     * Okta
     * Google Workspace (Formerly G Suite)
+* Identity Platforms
+  * AWS Cognito - https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html 
+  * Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/ 
+  * Google Cloud - https://cloud.google.com/identity-platform
+  * Okta / Auth0 - https://auth0.com/intro-to-iam/
 * AuthZ Services - https://docs.authzed.com/  
 * OAuth 2.0 Flows (Simplified) - https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a  
   * OAuth 2.0 - https://oauth.net/2/ 
