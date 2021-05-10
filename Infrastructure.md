@@ -5,7 +5,7 @@
 * Identity Providers (IdPs)
   * Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/external-identities/ 
   * Okta / Auth0
-  * G Suite 
+  * Google Workspace (Formerly G Suite)
   * Cognito - https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html 
   * PingIdentity
   * OneLogin
@@ -15,7 +15,7 @@
 * SAML 2.0 Identity Providers ( System for Cross-domain Identity Management (SCIM) 2.0 - Manage users and groups centrally in your IdP and setup synchronization between Acuity and your SAML 2.0 identity providers )
   * Azure AD
   * Okta
-  * G Suite (Google)
+  * Google Workspace (Formerly G Suite)
 * AuthZ Services - https://docs.authzed.com/  
 * OAuth 2.0 Flows (Simplified) - https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a  
   * OAuth 2.0 - https://oauth.net/2/ 
