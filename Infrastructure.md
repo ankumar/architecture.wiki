@@ -5,9 +5,9 @@
   * AWS Cognito - https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html 
   * Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/ 
   * Google Cloud - https://cloud.google.com/identity-platform
+  * Okta / Auth0 - https://auth0.com/intro-to-iam/
 * Identity Providers (IdPs)
   * Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/external-identities/ 
-  * Okta / Auth0 - https://auth0.com/intro-to-iam/
   * Google Workspace (Formerly G Suite) - https://cloud.google.com/architecture/identity
   * PingIdentity
   * OneLogin
