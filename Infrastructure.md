@@ -24,10 +24,10 @@
   * https://www.haproxy.com/blog/haproxy-enterprise-offers-saml-based-single-sign-on/
   * https://github.com/yahoo/k8s-athenz-istio-auth / https://www.athenz.io/comparison.html#general
   * https://www.keycloak.org/ 
-  * https://backstage.io/docs/auth/ 
-  * https://clutch.sh/docs/advanced/auth 
   * Kubernetes
     * https://kubernetes.io/docs/reference/access-authn-authz/authentication/  
+    * https://backstage.io/docs/auth/ 
+    * https://clutch.sh/docs/advanced/auth 
 
 ## Data
 
