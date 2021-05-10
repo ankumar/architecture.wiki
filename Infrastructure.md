@@ -19,7 +19,7 @@
 * OAuth 2.0 Flows (Simplified) - https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a  
   * OAuth 2.0 - https://oauth.net/2/ 
 * Open Source
-  * AuthN/AuthZ OIDC Service - https://github.com/uc-cdis/fence   
+  * https://github.com/uc-cdis/fence   
   * https://www.authorizon.com/ 
   * https://www.haproxy.com/blog/haproxy-enterprise-offers-saml-based-single-sign-on/
   * https://github.com/yahoo/k8s-athenz-istio-auth / https://www.athenz.io/comparison.html#general
