@@ -47,7 +47,6 @@ Technologies not recommended to be used for new projects. Technologies that we t
   * https://github.com/zalando/tech-radar
   * https://storage.googleapis.com/wf-techradar-prod/index.html
   
-
 ## Data
 
 Let's start w/ metadata ...
@@ -87,6 +86,11 @@ Let's start w/ metadata ...
 * Sensors for Web - https://web.dev/generic-sensor/
 
 ## Cloud & Edge
+
+* Nvidia is building a giant virtual ‘metaverse’ of the world, with ‘digital twins’ of cars, cities, and people - https://finance.yahoo.com/news/nvidia-building-giant-virtual-metaverse-115216046.html
+
+> "distinction between physical and digital will disappear" 
+> https://www.admcloudtech.com/2021/04/06/amazon-cto-aws-will-erase-the-line-between-physical-and-digital/ 
 
 - https://www.cncf.io/blog/
 
