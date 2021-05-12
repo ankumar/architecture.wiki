@@ -8,7 +8,6 @@
   * Okta / Auth0 - https://auth0.com/intro-to-iam/
 * AuthZ Services - https://docs.authzed.com/  
 * OAuth 2.0 Flows (Simplified) - https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a  
-  * OAuth 2.0 - https://oauth.net/2/ 
 * Identity Providers (IdPs)
   * Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/external-identities/ 
   * Google Workspace (Formerly G Suite) - https://cloud.google.com/architecture/identity
