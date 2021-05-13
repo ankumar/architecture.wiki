@@ -1,7 +1,3 @@
-## Definitions
-
-* https://github.com/cncf/glossary/tree/main/definitions
-
 ## Auth
 
 * Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
