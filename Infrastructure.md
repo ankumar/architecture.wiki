@@ -44,21 +44,19 @@
 
 ## Workflows
 
-* APIs 
-  * Postman Public workspaces:
-
-1. Products API Blueprint - https://www.postman.com/api-evangelist/workspace/products-api-blueprint/overview 
-2. AWS Workspace - https://www.postman.com/api-evangelist/workspace/amazon-web-services-aws/overview 
-3. SOAP APIs - https://www.postman.com/cs-demo/workspace/public-soap-apis/overview 
-4. REST APIs - https://www.postman.com/cs-demo/workspace/public-rest-apis/overview 
-5. GraphQL APIs - https://www.postman.com/cs-demo/workspace/public-graphql-apis/overview 
-
-Ex: https://www.postman.com/salesforce-developers 
-
+* APIs
+  * Postman Public workspaces, Ex: https://www.postman.com/salesforce-developers 
+    * Products API Blueprint - https://www.postman.com/api-evangelist/workspace/products-api-blueprint/overview 
+    * AWS Workspace - https://www.postman.com/api-evangelist/workspace/amazon-web-services-aws/overview 
+    * SOAP APIs - https://www.postman.com/cs-demo/workspace/public-soap-apis/overview 
+    * REST APIs - https://www.postman.com/cs-demo/workspace/public-rest-apis/overview 
+    * GraphQL APIs - https://www.postman.com/cs-demo/workspace/public-graphql-apis/overview 
   * Protocol Buffers - https://buf.build/
   * Docs & Changes - https://useoptic.com/
   * Viz - https://www.akitasoftware.com/
+
 * Microservices - https://temporal.io/
+
 * Automation
   * https://www.moment.dev/, Any relation to Open Source [Clutch?](https://clutch.sh/docs/about/what-is-clutch?)
 
