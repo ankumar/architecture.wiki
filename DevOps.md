@@ -1,6 +1,6 @@
 # Architecture Decision Records (ADRs)
 
-### 1. RFC - Languages, SDK's, Libraries & Frameworks
+## 1. RFC - Languages, SDK's, Libraries & Frameworks
 
 * [Programming Language Rankings: June 2020](https://redmonk.com/sogrady/2020/07/27/language-rankings-6-20/)
 1 JavaScript
@@ -48,7 +48,7 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 
 Ruby?
 
-### 2. RFC - Infrastructure/Platform
+## 2. RFC - Infrastructure/Platform
 
 * RFC - Domain Registrar vendors and policies
 
