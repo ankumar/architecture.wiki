@@ -1,8 +1,4 @@
-# Docs
-
-## Design 
-
-### Architecture Decision Records (ADRs)
+# Architecture Decision Records (ADRs)
 
 ### 1. RFC - Languages, SDK's, Libraries & Frameworks
 
