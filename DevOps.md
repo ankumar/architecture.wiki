@@ -1,8 +1,3 @@
-# Applications
-
-1. https://martinfowler.com/tags/application%20architecture.html
-2. https://www.postman.com/postman/workspace/postman-open-technologies-specifications/overview
-
 # DDD
 
 https://twitter.com/ntcoding/status/1381249293315682307 
