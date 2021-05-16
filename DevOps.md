@@ -1,7 +1,3 @@
-# DDD
-
-https://twitter.com/ntcoding/status/1381249293315682307 
-
 # Docs
 
 ## Design 
