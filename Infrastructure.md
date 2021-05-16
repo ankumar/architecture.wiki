@@ -3,13 +3,13 @@
 * Identity - https://www.okta.com/identity-101/
 * Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
 * Identity Providers (IdPs)
-  * Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/external-identities/ 
-  * Google Workspace (Formerly G Suite) - https://cloud.google.com/architecture/identity
+  * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/)
+  * [Google Workspace (Formerly G Suite)](https://cloud.google.com/architecture/identity)
   * PingIdentity
   * OneLogin
   * OpenID
   * GitHub
-  * GitLab - https://docs.gitlab.com/ee/administration/auth/README.html 
+  * [GitLab](https://docs.gitlab.com/ee/administration/auth/README.html)
   * SAML 2.0 Identity Providers ( System for Cross-domain Identity Management (SCIM) 2.0 - Manage users and groups centrally in your IdP and setup synchronization between Acuity and your SAML 2.0 identity providers )
     * Azure AD
     * Okta
@@ -20,11 +20,11 @@
   * [OAuth 2.0 Flows (Simplified)](https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a)
 
 * Identity Platforms
-  * AWS Cognito - https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html 
-  * Azure AD - https://docs.microsoft.com/en-us/azure/active-directory/ 
-  * Google Cloud - https://cloud.google.com/identity-platform
-  * Okta / Auth0 - https://auth0.com/intro-to-iam/
-  * AuthZ Services - https://docs.authzed.com/  
+  * [AWS Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html)
+  * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/)
+  * [Google Cloud](https://cloud.google.com/identity-platform)
+  * [Okta / Auth0](https://auth0.com/intro-to-iam/)
+  * [AuthZ Services](https://docs.authzed.com/) 
 
 * Open Source
   * https://github.com/uc-cdis/fence   
