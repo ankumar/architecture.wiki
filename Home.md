@@ -125,4 +125,5 @@ https://github.com/OAI/OpenAPI-Specification
 * InfoQ - https://www.infoq.com/
 
 * Glossary - https://github.com/cncf/glossary
+* Open Glossary of Edge Computing - https://github.com/State-of-the-Edge/glossary 
 
