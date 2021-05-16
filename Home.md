@@ -15,6 +15,10 @@
   * https://www.susannekaiser.net/conferences/slides/yow-adaptive-systems-2020.pdf 
   * https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf
 
+* Applications
+  * https://martinfowler.com/tags/application%20architecture.html
+  * https://www.postman.com/postman/workspace/postman-open-technologies-specifications/overview
+
 * Decisions - Build In-house vs Buy/ use off-the-shelf vs outsource
   * https://www.susannekaiser.net/conferences/slides/yow-adaptive-systems-2020.pdf 
   * https://leadingedgeforum.com/insights/mapping-1-a-practical-guide-to-avoiding-outsourcing-problems/
