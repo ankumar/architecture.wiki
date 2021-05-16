@@ -14,6 +14,7 @@
   * https://github.com/ddd-crew/ddd-starter-modelling-process
   * https://www.susannekaiser.net/conferences/slides/yow-adaptive-systems-2020.pdf 
   * https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf
+  * https://twitter.com/ntcoding/status/1381249293315682307 
 
 * Applications
   * https://martinfowler.com/tags/application%20architecture.html
