@@ -77,13 +77,6 @@
 
 ### Noise:
 
-**Dev** 
-
-- https://kubevela.io/#/ 
-- https://backstage.io/ 
-
-- https://gtoolkit.com/
-
 iOS & Android for IaC Frameworks - https://devops.com/iac-frameworks-vendor-specific-or-multi-cloud/ 
 - https://aws.amazon.com/proton/  
 - https://github.com/Azure/bicep 
