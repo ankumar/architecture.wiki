@@ -110,6 +110,7 @@ https://github.com/OAI/OpenAPI-Specification
        * Awesome:
           * [awesome-cto](https://github.com/kuchin/awesome-cto)
           * [awesome-leading-and-managing](https://github.com/LappleApple/awesome-leading-and-managing)
+          * [awesome-bug-bounty](https://github.com/djadmin/awesome-bug-bounty)
           * [awesome-ddd](https://github.com/heynickc/awesome-ddd)
           * [awesome-safety-critical](https://github.com/stanislaw/awesome-safety-critical)
           * [awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers)
