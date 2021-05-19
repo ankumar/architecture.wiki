@@ -50,8 +50,9 @@
 ## Container
 
 * Container Platforms
-  * https://cloud.google.com/run/
-    * https://github.com/ahmetb/cloud-run-faq 
+  * Cloud Run - https://cloud.google.com/run/
+    * FAQ - https://github.com/ahmetb/cloud-run-faq 
+    * Anthos - https://cloud.google.com/anthos/docs/setup/public-cloud
   * Introducing AWS App Runner - https://aws.amazon.com/blogs/containers/introducing-aws-app-runner/
 
 ## APIs
