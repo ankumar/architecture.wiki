@@ -53,7 +53,7 @@
   * https://cloud.google.com/run/
 
 ## APIs
-  * API360, **“your data model is not your object model is not your resource model is not your message model”**
+  * API 360 - **“your data model is not your object model is not your resource model is not your message model”**
     * [API design 101](https://cloud.google.com/blog/products/api-management/api-design-101-links-our-most-popular-posts)
   * Postman Public workspaces, Ex: https://www.postman.com/salesforce-developers 
     * Products API Blueprint - https://www.postman.com/api-evangelist/workspace/products-api-blueprint/overview 
