@@ -129,3 +129,122 @@ Let's start w/ metadata ...
 * GitHub - https://githubuniverse.com/ & https://github.com/features
 * GitLab - https://about.gitlab.com/company/#about-us
 * Sourcegraph, universal **code search** - https://about.sourcegraph.com/about/
+
+---
+
+### Signal:
+
+- https://backstage.io/ 
+- https://kubevela.io/#/ 
+
+### Noise:
+
+iOS & Android for IaC Frameworks - https://devops.com/iac-frameworks-vendor-specific-or-multi-cloud/ 
+- https://aws.amazon.com/proton/  
+- https://github.com/Azure/bicep 
+
+Microsoft Bedrock
+1. https://github.com/microsoft/bedrock
+2. https://github.com/microsoft/spektate
+3. https://github.com/microsoft/bedrock-cli
+- https://github.com/magicaks
+
+- https://clutch.sh/ 
+  * https://www.moment.dev/, Any relation to Open Source [Clutch?](https://clutch.sh/docs/about/what-is-clutch?)
+
+- https://hub.tekton.dev/ 
+- https://gitlab.comwork.io/oss/tekton-task-images 
+ 
+**Security Policy** 
+
+**Database** 
+
+1. https://schemahero.io/ 
+
+**Cloud IAM / AuthN / AuthZ / RBAC / ABAC** 
+
+https://www.youtube.com/watch?v=K65e5QRQ1tc 
+
+**1. Applications** 
+
+API - I love this definition, **API is a promise**  from video series **What is an API** 
+
+1. It’s a Promise! - https://www.youtube.com/watch?v=gFu7CQKmBeQ 
+2. The Fundamentals - https://www.youtube.com/watch?v=_nAfNxhzJy0 
+3. APIs & Products - https://www.youtube.com/watch?v=VNwAYyfQ8Bw 
+4. It’s a Language! - https://www.youtube.com/watch?v=wDYeU2T4v2o 
+
+* Protocol Buffers - https://buf.build/
+* Docs & Changes - https://useoptic.com/
+* Viz - https://www.akitasoftware.com/
+
+**GraphQL:** 
+
+- A Thread about coupling concerns around GraphQL implementations https://twitter.com/samnewman/status/1346749556583780352 
+
+**Protobuf:** 
+
+https://docs.buf.build/ 
+ 
+**Database:** 
+
+- https://www.liquibase.org/ 
+- https://medium.com/google-cloud/liquibase-spanner-extension-6df18d3829f3 
+
+**Cassandra:** 
+
+- https://stargate.io/ 
+
+**Containers:** 
+
+[Buildpacks](https://buildpacks.io/)
+- [Azure](https://docs.microsoft.com/en-us/cli/azure/acr/pack?view=azure-cli-latest)
+- [GCP](https://github.com/GoogleCloudPlatform/buildpacks)
+- [Comparing containerization methods: Buildpacks, Jib, and Dockerfile](https://cloud.google.com/blog/topics/developers-practitioners/comparing-containerization-methods-buildpacks-jib-and-dockerfile)
+
+Security
+- https://github.com/aquasecurity/trivy#table-of-contents 
+- https://github.com/aquasecurity/starboard 
+
+**2. Kubernetes** 
+
+- https://www.platformer.com/products/platformer-console/overview
+- https://github.com/kubernetes-sigs  
+- https://github.com/Azure/azure-service-operator 
+- https://techcommunity.microsoft.com/t5/azure-arc/azure-arc-enabled-kubernetes-is-now-generally-available/ba-p/2174859  
+- https://github.com/aws-controllers-k8s/community  
+- https://cloud.google.com/config-connector/docs/overview 
+- https://twitter.com/embano1/status/1346437160031969282 
+- https://cdk8s.io/ 
+- https://about.gitlab.com/direction/package/helm_chart_registry/ 
+- https://danielmangum.com/posts/crossplane-infrastructure-llvm/
+- https://github.com/crossplane/crossplane/tree/master/design 
+- https://www.jetstack.io/ 
+- https://www.powertools.dev/ 
+- https://tilt.dev/ 
+- https://github.com/fluxcd/helm-operator-get-started 
+- https://www.gitpod.io/docs/ 
+- https://www.forbes.com/sites/janakirammsv/2021/02/20/microsoft-aims-to-simplify-cloud-native-development-with-the-dapr-project 
+- https://github.com/deislabs/akri
+- https://keptn.sh/ 
+- https://www.shipa.io/
+- https://draft.sh/
+
+**3. DevOps / SRE** 
+
+- https://statusfy.co/ 
+- https://optimyze.cloud/about/  
+> Full-system lightweight continuous profiling for Linux Kernel, C/C++, Rust, Golang, Python, JVM, PHP (with Ruby and Node planned for the future) 
+- https://cuelang.org/ 
+- https://github.com/GoogleCloudPlatform/fourkeys 
+- https://gtoolkit.com/
+ 
+**4. Low-Code & No-Code** 
+
+- https://cloudmaker.ai/ 
+- https://tufan.io/  
+- https://steampipe.io/
+
+**5. Views** 
+
+* [Explore assets and their relationships across your technical infrastructure.](https://github.com/lyft/cartography)
