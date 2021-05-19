@@ -64,11 +64,11 @@
     * REST APIs - https://www.postman.com/cs-demo/workspace/public-rest-apis/overview 
     * GraphQL APIs - https://www.postman.com/cs-demo/workspace/public-graphql-apis/overview 
 
-## Workflows
+## Applications
 
-  * Protocol Buffers - https://buf.build/
-  * Docs & Changes - https://useoptic.com/
-  * Viz - https://www.akitasoftware.com/
+* Protocol Buffers - https://buf.build/
+* Docs & Changes - https://useoptic.com/
+* Viz - https://www.akitasoftware.com/
 
 * Microservices - https://temporal.io/
 
