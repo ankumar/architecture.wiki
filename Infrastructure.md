@@ -52,9 +52,7 @@
 * Container Platforms
   * https://cloud.google.com/run/
 
-## Workflows
-
-* APIs
+## APIs
   * API360, **“your data model is not your object model is not your resource model is not your message model”**
   * [API design 101](https://cloud.google.com/blog/products/api-management/api-design-101-links-our-most-popular-posts)
   * Postman Public workspaces, Ex: https://www.postman.com/salesforce-developers 
@@ -63,6 +61,9 @@
     * SOAP APIs - https://www.postman.com/cs-demo/workspace/public-soap-apis/overview 
     * REST APIs - https://www.postman.com/cs-demo/workspace/public-rest-apis/overview 
     * GraphQL APIs - https://www.postman.com/cs-demo/workspace/public-graphql-apis/overview 
+
+## Workflows
+
   * Protocol Buffers - https://buf.build/
   * Docs & Changes - https://useoptic.com/
   * Viz - https://www.akitasoftware.com/
