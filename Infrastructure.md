@@ -68,10 +68,6 @@
 ## Applications
 
 * Microservices - https://temporal.io/
-
-## Views
-
-* [Explore assets and their relationships across your technical infrastructure.](https://github.com/lyft/cartography)
   
 ---
 
@@ -187,3 +183,7 @@ Security
 - https://cloudmaker.ai/ 
 - https://tufan.io/  
 - https://steampipe.io/
+
+**5. Views** 
+
+* [Explore assets and their relationships across your technical infrastructure.](https://github.com/lyft/cartography)
