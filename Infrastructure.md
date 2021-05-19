@@ -1,7 +1,7 @@
 ## Auth
 
 * Identity - https://www.okta.com/identity-101/
-* Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
+  * Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
 * Identity Providers (IdPs)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/)
   * [Google Workspace (Formerly G Suite)](https://cloud.google.com/architecture/identity)
