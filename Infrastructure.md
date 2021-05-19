@@ -1,3 +1,17 @@
+## Applications
+
+* APIs
+  * API 360 - **“your data model is not your object model is not your resource model is not your message model”**
+    * [API design 101](https://cloud.google.com/blog/products/api-management/api-design-101-links-our-most-popular-posts)
+  * Postman Public workspaces, Ex: https://www.postman.com/salesforce-developers 
+    * Products API Blueprint - https://www.postman.com/api-evangelist/workspace/products-api-blueprint/overview 
+    * AWS Workspace - https://www.postman.com/api-evangelist/workspace/amazon-web-services-aws/overview 
+    * SOAP APIs - https://www.postman.com/cs-demo/workspace/public-soap-apis/overview 
+    * REST APIs - https://www.postman.com/cs-demo/workspace/public-rest-apis/overview 
+    * GraphQL APIs - https://www.postman.com/cs-demo/workspace/public-graphql-apis/overview 
+
+* Microservices - https://temporal.io/
+
 ## Auth
 
 * Identity - https://www.okta.com/identity-101/
@@ -37,6 +51,14 @@
     * https://backstage.io/docs/auth/ 
     * https://clutch.sh/docs/advanced/auth 
 
+## Container
+
+* Container Platforms
+  * Cloud Run - https://cloud.google.com/run/
+    * FAQ - https://github.com/ahmetb/cloud-run-faq 
+    * Anthos - https://cloud.google.com/anthos/docs/setup/public-cloud
+  * Introducing AWS App Runner - https://aws.amazon.com/blogs/containers/introducing-aws-app-runner/
+  
 ## Data
 
 * Processing
@@ -46,26 +68,3 @@
   * Scheduler
   * Workflows
   * Pub/Sub
-
-## Container
-
-* Container Platforms
-  * Cloud Run - https://cloud.google.com/run/
-    * FAQ - https://github.com/ahmetb/cloud-run-faq 
-    * Anthos - https://cloud.google.com/anthos/docs/setup/public-cloud
-  * Introducing AWS App Runner - https://aws.amazon.com/blogs/containers/introducing-aws-app-runner/
-
-## APIs
-  * API 360 - **“your data model is not your object model is not your resource model is not your message model”**
-    * [API design 101](https://cloud.google.com/blog/products/api-management/api-design-101-links-our-most-popular-posts)
-  * Postman Public workspaces, Ex: https://www.postman.com/salesforce-developers 
-    * Products API Blueprint - https://www.postman.com/api-evangelist/workspace/products-api-blueprint/overview 
-    * AWS Workspace - https://www.postman.com/api-evangelist/workspace/amazon-web-services-aws/overview 
-    * SOAP APIs - https://www.postman.com/cs-demo/workspace/public-soap-apis/overview 
-    * REST APIs - https://www.postman.com/cs-demo/workspace/public-rest-apis/overview 
-    * GraphQL APIs - https://www.postman.com/cs-demo/workspace/public-graphql-apis/overview 
-
-## Applications
-
-* Microservices - https://temporal.io/
-  
