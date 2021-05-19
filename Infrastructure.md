@@ -51,8 +51,6 @@
 
 * Container Platforms
   * https://cloud.google.com/run/
-  * https://www.shipa.io/
-  * https://draft.sh/
 
 ## Workflows
 
@@ -168,9 +166,10 @@ Security
 - https://github.com/fluxcd/helm-operator-get-started 
 - https://www.gitpod.io/docs/ 
 - https://www.forbes.com/sites/janakirammsv/2021/02/20/microsoft-aims-to-simplify-cloud-native-development-with-the-dapr-project 
-- https://github.com/deislabs/akri 
 - https://github.com/deislabs/akri
-
+- https://keptn.sh/ 
+- https://www.shipa.io/
+- https://draft.sh/
 
 **3. DevOps / SRE** 
 
