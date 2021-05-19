@@ -52,7 +52,6 @@
 * Container Platforms
   * https://cloud.google.com/run/
   * https://www.shipa.io/
-  * https://keptn.sh/ 
   * https://draft.sh/
 
 ## Workflows
