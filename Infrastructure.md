@@ -92,7 +92,6 @@ Microsoft Bedrock
 3. https://github.com/microsoft/bedrock-cli
 - https://github.com/magicaks
 
-* Automation
 - https://clutch.sh/ 
   * https://www.moment.dev/, Any relation to Open Source [Clutch?](https://clutch.sh/docs/about/what-is-clutch?)
 
