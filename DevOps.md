@@ -72,20 +72,6 @@ Mapping:
 3. Tech Docs - Easy to Write, Maintain, Find & Use
 4. Infrastructure - Manage your services, not clusters
 
-# Environments
-
-Dev Like https://dev.to/jgoux/preview-environments-per-pull-request-using-aws-cdk-and-github-actions-bfi | https://www.gitpod.io/ ?
-
-## Registry
-
-With [Helm 3](https://helm.sh/blog/helm-3-released/) the storage backend is [changing](https://helm.sh/blog/helm-3-preview-pt3/) to container registries. 
-
-- [Artifact Hub](https://artifacthub.io/) is the official Helm charts repository.
-- [Azure container registry](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-helm-repos) can be used as a host for Helm chart repositories.
-- GitHub has added beta support for storing and managing public and private Helm Charts in the GitHub Container Registry to their roadmap for [Q2 2021](https://github.com/github/roadmap/projects/1).
-  * https://gitlab.com/gitlab-org/charts/gitlab/-/blob/master/doc/architecture/architecture.md
-  * https://charts.gitlab.io/ | https://docs.gitlab.com/charts/  
- 
 # Observability
 
 “Observability is a measure of how well internal states of a system can be inferred from knowledge of its external outputs”. Kalman, 1960. Source: https://twitter.com/adrianco
