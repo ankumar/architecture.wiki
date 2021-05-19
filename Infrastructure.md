@@ -51,6 +51,8 @@
 
 * Container Platforms
   * https://cloud.google.com/run/
+    * https://github.com/ahmetb/cloud-run-faq 
+  * Introducing AWS App Runner - https://aws.amazon.com/blogs/containers/introducing-aws-app-runner/
 
 ## APIs
   * API 360 - **“your data model is not your object model is not your resource model is not your message model”**
