@@ -67,14 +67,7 @@
 
 ## Applications
 
-* Protocol Buffers - https://buf.build/
-* Docs & Changes - https://useoptic.com/
-* Viz - https://www.akitasoftware.com/
-
 * Microservices - https://temporal.io/
-
-* Automation
-  * https://www.moment.dev/, Any relation to Open Source [Clutch?](https://clutch.sh/docs/about/what-is-clutch?)
 
 ## Views
 
@@ -99,7 +92,9 @@ Microsoft Bedrock
 3. https://github.com/microsoft/bedrock-cli
 - https://github.com/magicaks
 
+* Automation
 - https://clutch.sh/ 
+  * https://www.moment.dev/, Any relation to Open Source [Clutch?](https://clutch.sh/docs/about/what-is-clutch?)
 
 - https://hub.tekton.dev/ 
 - https://gitlab.comwork.io/oss/tekton-task-images 
@@ -122,6 +117,10 @@ API - I love this definition, **API is a promise**  from video series **Wh
 2. The Fundamentals - https://www.youtube.com/watch?v=_nAfNxhzJy0 
 3. APIs & Products - https://www.youtube.com/watch?v=VNwAYyfQ8Bw 
 4. It’s a Language! - https://www.youtube.com/watch?v=wDYeU2T4v2o 
+
+* Protocol Buffers - https://buf.build/
+* Docs & Changes - https://useoptic.com/
+* Viz - https://www.akitasoftware.com/
 
 **GraphQL:** 
 
