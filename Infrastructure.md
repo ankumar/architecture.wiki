@@ -71,3 +71,9 @@
     * Okta
     * Google Workspace (Formerly G Suite)
 
+* Database
+  * MySQL
+  * PostgreSQL
+  * Cassandra
+
+
