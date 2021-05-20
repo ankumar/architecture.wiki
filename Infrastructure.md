@@ -76,4 +76,6 @@
   * PostgreSQL
   * Cassandra
 
+* Queues
+
 
