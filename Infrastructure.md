@@ -38,7 +38,7 @@
     * https://backstage.io/docs/auth/ 
     * https://clutch.sh/docs/advanced/auth 
 
-## Container
+## Containers
 
 * Deploy the Easy Way?
   * GCP Cloud Run - https://cloud.google.com/run/
