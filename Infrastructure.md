@@ -9,6 +9,8 @@
     * SOAP APIs - https://www.postman.com/cs-demo/workspace/public-soap-apis/overview 
     * REST APIs - https://www.postman.com/cs-demo/workspace/public-rest-apis/overview 
     * GraphQL APIs - https://www.postman.com/cs-demo/workspace/public-graphql-apis/overview 
+  * GraphQL
+    * https://thegraph.com/ 
 
 * Microservices - https://temporal.io/
 
