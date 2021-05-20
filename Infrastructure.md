@@ -56,7 +56,7 @@
   * Workflows
   * Pub/Sub
 
-## Infrastructure as Code
+## Providers
 
 * Identity Providers (IdPs)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/)
