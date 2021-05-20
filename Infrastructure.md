@@ -43,7 +43,7 @@
 
 ## Containers
 
-* Deploy the Easy Way?
+* Easy Way?
   * GCP Cloud Run - https://cloud.google.com/run/
     * FAQ - https://github.com/ahmetb/cloud-run-faq 
     * Anthos - https://cloud.google.com/anthos/docs/setup/public-cloud
