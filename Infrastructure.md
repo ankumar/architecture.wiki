@@ -16,19 +16,6 @@
 
 * Identity - https://www.okta.com/identity-101/
   * Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
-* Identity Providers (IdPs)
-  * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/)
-  * [Google Workspace (Formerly G Suite)](https://cloud.google.com/architecture/identity)
-  * PingIdentity
-  * OneLogin
-  * OpenID
-  * GitHub
-  * [GitLab](https://docs.gitlab.com/ee/administration/auth/README.html)
-  * SAML 2.0 Identity Providers ( System for Cross-domain Identity Management (SCIM) 2.0 - Manage users and groups centrally in your IdP and setup synchronization between Acuity and your SAML 2.0 identity providers )
-    * Azure AD
-    * Okta
-    * Google Workspace (Formerly G Suite)
-
 * Standards
   * [Difference Between OAuth, OpenID Connect, and SAML](https://www.okta.com/identity-101/whats-the-difference-between-oauth-openid-connect-and-saml/)
   * [OAuth 2.0 Flows (Simplified)](https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a)
@@ -70,3 +57,17 @@
   * Pub/Sub
 
 ## Infrastructure as Code
+
+* Identity Providers (IdPs)
+  * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/)
+  * [Google Workspace (Formerly G Suite)](https://cloud.google.com/architecture/identity)
+  * PingIdentity
+  * OneLogin
+  * OpenID
+  * GitHub
+  * [GitLab](https://docs.gitlab.com/ee/administration/auth/README.html)
+  * SAML 2.0 Identity Providers ( System for Cross-domain Identity Management (SCIM) 2.0 - Manage users and groups centrally in your IdP and setup synchronization between Acuity and your SAML 2.0 identity providers )
+    * Azure AD
+    * Okta
+    * Google Workspace (Formerly G Suite)
+
