@@ -126,6 +126,13 @@ Let's start w/ metadata ...
 -> Suggest reading [full thread from Upmo CTO](https://twitter.com/ceilfors/status/1313783840029192193)
 * **Data**, a lot of going on - https://www.amundsen.io/ ; https://dagster.io/ ; </>
 * Backstage, An open platform for building **developer portals** - https://engineering.atspotify.com/2020/09/24/cloud-native-computing-foundation-accepts-backstage-as-a-sandbox-project/ 
+Backstage, needs TypeScript
+  * 1 yr. Anniversary https://engineering.atspotify.com/2021/03/16/happy-birthday-backstage-spotifys-biggest-open-source-project-grows-up-fast/
+  * Adopting -> https://backstage.io/blog/2021/05/20/adopting-backstage
+  * Adoption -> https://github.com/backstage/backstage/blob/master/ADOPTERS.md
+  * Plugins -> https://backstage.io/plugins
+  * SaaS Platform -> https://roadie.io/
+
 * GitHub - https://githubuniverse.com/ & https://github.com/features
 * GitLab - https://about.gitlab.com/company/#about-us
 * Sourcegraph, universal **code search** - https://about.sourcegraph.com/about/
