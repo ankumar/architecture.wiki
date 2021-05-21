@@ -11,6 +11,8 @@
   * [DevOps, Observability, and the need to tear down organizational boundaries](https://medium.com/lightstephq/devops-observability-and-the-need-to-tear-down-organizational-boundaries-f5d25755ff3a)
   * [System Thinking: Approaches and Methodologies](https://www.burgehugheswalsh.co.uk/Uploaded/1/Documents/Soft-Systems-Methodology.pdf)
   * https://itrevolution.com/the-idealcast-podcast/ / https://itrevolution.com/westrums-organizational-model-in-tech-orgs/ /  
+  * [Staff-plus](https://staffeng.com/guides)
+  * [Sample of Career ladders](https://github.com/sdras/career-ladders)
 
 * Domain-Driven	Design - My Favorite TripleD :stuck_out_tongue_winking_eye: https://en.wikipedia.org/wiki/Diners,_Drive-Ins_and_Dives
   * https://github.com/ddd-crew/ddd-starter-modelling-process
@@ -135,6 +137,4 @@ https://github.com/OAI/OpenAPI-Specification
 * Glossary - https://github.com/cncf/glossary
 * Open Glossary of Edge Computing - https://github.com/State-of-the-Edge/glossary 
 
-* [Staff-plus](https://staffeng.com/guides)
-* [Sample of Career ladders](https://github.com/sdras/career-ladders)
 
