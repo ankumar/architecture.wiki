@@ -78,8 +78,10 @@
   * MySQL
   * PostgreSQL
   * Cassandra
+  * Redis/Memcached
 
 * Queues
+  * Kafka
 
 * Monitoring
   * DATADOG
