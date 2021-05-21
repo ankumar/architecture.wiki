@@ -78,7 +78,7 @@
   * MySQL
   * PostgreSQL
   * Cassandra
-  * Redis/Memcached
+  * Redis
 
 * Queues
   * Kafka
