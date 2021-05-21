@@ -1,5 +1,7 @@
 > [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
 
+* [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
+
 [![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
 
 * SocioTechnical
@@ -133,7 +135,6 @@ https://github.com/OAI/OpenAPI-Specification
 * Glossary - https://github.com/cncf/glossary
 * Open Glossary of Edge Computing - https://github.com/State-of-the-Edge/glossary 
 
-* [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
 * [Staff-plus](https://staffeng.com/guides)
 * [Sample of Career ladders](https://github.com/sdras/career-ladders)
 
