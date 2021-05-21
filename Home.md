@@ -25,6 +25,8 @@
   * https://www.postman.com/postman/workspace/postman-open-technologies-specifications/overview
 
 * Decisions - Build In-house vs Buy/ use off-the-shelf vs outsource
+> "Getting people to record decisions takes commitment, practice...and support in doing so. This isn't magic. It's technical leadership." https://www.agilealliance.org/resources/experience-reports/distribute-design-authority-with-architecture-decision-records/
+
   * https://www.susannekaiser.net/conferences/slides/yow-adaptive-systems-2020.pdf 
   * https://leadingedgeforum.com/insights/mapping-1-a-practical-guide-to-avoiding-outsourcing-problems/
 
