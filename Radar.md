@@ -193,6 +193,7 @@ API - I love this definition, **API is a promise**  from video series **Wh
 
 - A Thread about coupling concerns around GraphQL implementations https://twitter.com/samnewman/status/1346749556583780352 
 - https://the-guild.dev/
+- https://thegraph.com/ 
 
 **Protobuf:** 
 
