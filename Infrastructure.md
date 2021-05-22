@@ -12,7 +12,7 @@
   * GraphQL
     * https://thegraph.com/ 
 
-* Microservices - https://temporal.io/
+* Orchestration - https://temporal.io/
 
 ## Auth
 
