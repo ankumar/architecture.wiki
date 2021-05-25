@@ -61,6 +61,8 @@ Let's start w/ metadata ...
 * Google 
   * https://github.com/google/digitalbuildings 
   * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
+* AWS
+  * https://docs.aws.amazon.com/thingsgraph/latest/ug/iot-tg-whatis.html
 
 * Carnegie Mellon University (CMU) Software Engineering Institute (SEI) key emerging technologies 2020 https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=650822
 1. Advanced computing
