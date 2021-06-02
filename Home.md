@@ -14,7 +14,7 @@
   * [Staff-plus](https://staffeng.com/guides)
   * [Sample of Career ladders](https://github.com/sdras/career-ladders)
 
-* Domain-Driven	Design - My Favorite TripleD :stuck_out_tongue_winking_eye: https://en.wikipedia.org/wiki/Diners,_Drive-Ins_and_Dives
+* Domain-Driven	Design (TripleD :stuck_out_tongue_winking_eye: https://en.wikipedia.org/wiki/Diners,_Drive-Ins_and_Dives)
   * https://github.com/ddd-crew/ddd-starter-modelling-process
   * https://www.susannekaiser.net/conferences/slides/yow-adaptive-systems-2020.pdf 
   * https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf
