@@ -51,6 +51,7 @@ Technologies not recommended to be used for new projects. Technologies that we t
 
 ### IoT 
 * https://brickschema.org/
+* https://project-haystack.org/
 * https://rise.cs.berkeley.edu/projects/xbos/     
 * https://github.com/Azure/opendigitaltwins-dtdl
 * https://docs.aws.amazon.com/thingsgraph/latest/ug/iot-tg-whatis.html
