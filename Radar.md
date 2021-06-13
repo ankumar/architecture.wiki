@@ -53,19 +53,17 @@ Technologies not recommended to be used for new projects. Technologies that we t
 * https://brickschema.org/
 * https://rise.cs.berkeley.edu/projects/xbos/     
 * https://github.com/Azure/opendigitaltwins-dtdl
+* https://docs.aws.amazon.com/thingsgraph/latest/ug/iot-tg-whatis.html
 
-* Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
+* Buildings
+  * Google - https://cloud.google.com/iot-core 
+    * https://github.com/google/digitalbuildings 
+    * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
+  * Azure - https://docs.microsoft.com/en-us/azure/digital-twins/
     * https://techcommunity.microsoft.com/t5/internet-of-things/realestatecore-a-smart-building-ontology-for-digital-twins-is/ba-p/1914794
     * https://azure.microsoft.com/en-us/blog/azure-digital-twins-now-generally-available-create-iot-solutions-that-model-the-real-world/ 
     * https://github.com/Azure?q=digital&type=&language=&sort=
-
-* Google 
-  * https://github.com/google/digitalbuildings 
-  * https://linkedbuildingdata.net/ldac2020/files/presentations/LDAC2020_IND6_CharbelKaed.pdf
-
-* AWS
-  * https://docs.aws.amazon.com/thingsgraph/latest/ug/iot-tg-whatis.html
-
+ 
 * Carnegie Mellon University (CMU) Software Engineering Institute (SEI) key emerging technologies 2020 https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=650822
 1. Advanced computing
 2. The Smarter edge
