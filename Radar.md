@@ -48,8 +48,6 @@ Technologies not recommended to be used for new projects. Technologies that we t
   * https://storage.googleapis.com/wf-techradar-prod/index.html
   
 ## Data
-
-Let's start w/ metadata ...
  
 * https://www.cloudflight.io/expert-views/learnings-from-the-digital-twins-data-architecture-of-tesla-40097/
 * https://brickschema.org/
