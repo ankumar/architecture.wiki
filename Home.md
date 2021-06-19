@@ -136,6 +136,10 @@ https://github.com/OAI/OpenAPI-Specification
 
 * InfoQ - https://www.infoq.com/
 
+> Software is eating the world. But progress in software technology itself largely stalled around 1996.
+> [The Great Software Stagnation](https://alarmingdevelopment.org/?p=1475)
+>
+
 * Glossary - https://github.com/cncf/glossary
 * Open Glossary of Edge Computing - https://github.com/State-of-the-Edge/glossary 
 
