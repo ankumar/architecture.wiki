@@ -23,6 +23,7 @@
 * Applications
   * https://martinfowler.com/tags/application%20architecture.html
   * https://www.postman.com/postman/workspace/postman-open-technologies-specifications/overview
+  * https://codersociety.com/blog/articles/twelve-factor-app-methodology
 
 * Decisions - Build In-house vs Buy/ use off-the-shelf vs outsource
 > "Getting people to record decisions takes commitment, practice...and support in doing so. This isn't magic. It's technical leadership." https://www.agilealliance.org/resources/experience-reports/distribute-design-authority-with-architecture-decision-records/
