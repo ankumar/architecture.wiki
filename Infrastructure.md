@@ -59,7 +59,7 @@
   * Workflows
   * Pub/Sub
 
-## As a Service
+## As a service
 
 * Identity Providers (IdPs)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/)
