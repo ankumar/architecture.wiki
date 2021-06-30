@@ -13,6 +13,7 @@
   * https://itrevolution.com/the-idealcast-podcast/ / https://itrevolution.com/westrums-organizational-model-in-tech-orgs/ /  
   * [Staff-plus](https://staffeng.com/guides)
   * [Sample of Career ladders](https://github.com/sdras/career-ladders)
+  * [Shades of Conway's Law](https://thinkinglabs.io/articles/2021/05/07/shades-of-conways-law.html)
 
 * Domain-Driven	Design (TripleD :stuck_out_tongue_winking_eye: https://en.wikipedia.org/wiki/Diners,_Drive-Ins_and_Dives)
   * https://github.com/ddd-crew/ddd-starter-modelling-process
