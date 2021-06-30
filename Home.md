@@ -78,6 +78,8 @@ https://github.com/OAI/OpenAPI-Specification
   * https://stories.platformdesigntoolkit.com/design-apis-for-disobedience-7894f930e2cc
 
 * Cloud     
+    * The NIST Definition of Cloud Computing - https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf
+
     * Separation of Providers & Applications
       * https://www.pulumi.com/cloud-engineering/
  
