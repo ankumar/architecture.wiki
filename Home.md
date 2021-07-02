@@ -54,6 +54,7 @@ https://github.com/OAI/OpenAPI-Specification
 * Remote development, collaboration, & productivity, SPACE Framework - https://www.infoq.com/news/2021/03/space-developer-productivity/
   * https://github.blog/2021-05-25-octoverse-spotlight-good-day-project/
   * https://speakerdeck.com/charity/cd
+  * https://future.a16z.com/on-workplace-productivity/
 
 * Open Source
 
