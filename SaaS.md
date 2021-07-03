@@ -34,6 +34,20 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 
 # Open Source
 
+## Databases 
+https://cloudwars.co/
+
+Databricks 
+Redis Labs
+Neo4j
+Cockroach Labs
+Couchbase
+DataStax
+Firebolt
+MariaDB
+Imply
+PlanetScale
+
 # Sprawl
 - Communications - https://www.twilio.com/iot
 - Payments - 
