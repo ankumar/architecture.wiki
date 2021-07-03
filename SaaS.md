@@ -25,7 +25,6 @@ http://hl7.org/fhir/
 
 ## IoT
 
-"Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. Twilio for communications, Stripe for payments, Plaid for financial records, Segment for customer records, and now Mapped for IoT."
+"Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. Twilio for communications, Stripe for payments, Plaid for financial records, Segment for customer records, and now Mapped for IoT." -- https://blog.mapped.com/
 
-https://blog.mapped.com/
-https://www.zensors.com/apis
+- https://www.zensors.com/apis
