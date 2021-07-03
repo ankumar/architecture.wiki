@@ -3,11 +3,13 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 1. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
 2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
 
-"Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. Twilio for communications, Stripe for payments, Plaid for financial records, Segment for customer records, and now Mapped for IoT." -- https://blog.mapped.com/
+
+
+Few more 
 
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.onegraph.com/
-- https://www.zensors.com/apis
+
 
 # Open Standards
 
@@ -31,7 +33,8 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 
 ## IoT
 
-Twilio:
-https://www.twilio.com/iot
+"Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. Twilio for communications, Stripe for payments, Plaid for financial records, Segment for customer records, and now Mapped for IoT." -- https://blog.mapped.com/
 
+- https://www.twilio.com/iot
+- https://www.zensors.com/apis
 
