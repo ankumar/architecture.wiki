@@ -1,6 +1,6 @@
-## Applications
+# Applications
 
-* APIs
+## APIs
   * API 360 - **“your data model is not your object model is not your resource model is not your message model”**
     * [API design 101](https://cloud.google.com/blog/products/api-management/api-design-101-links-our-most-popular-posts)
     * [API Design Systems](https://apidesign.systems/)
@@ -11,29 +11,30 @@
     * REST APIs - https://www.postman.com/cs-demo/workspace/public-rest-apis/overview 
     * GraphQL APIs - https://www.postman.com/cs-demo/workspace/public-graphql-apis/overview 
  
-* Orchestration - https://temporal.io/
+## Orchestration
+  * https://temporal.io/
 
-## Auth
+# Auth
 
-### Concepts
+## Concepts
 
 * [OpenID Connect](https://developer.yahoo.com/oauth2/guide/openid_connect/#key-concepts)
 * [Okta Identity 101](https://www.okta.com/identity-101/)
   * Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
 
-### Standards
+## Standards
   * [Difference Between OAuth, OpenID Connect, and SAML](https://www.okta.com/identity-101/whats-the-difference-between-oauth-openid-connect-and-saml/)
   * [OAuth 2 Simplified](https://aaronparecki.com/oauth-2-simplified/)
   * [OAuth 2.0 Flows (Simplified)](https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a)
 
-### Identity Platforms
+## Identity Platforms
   * [AWS Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/)
   * [Google Cloud](https://cloud.google.com/identity-platform)
   * [Okta / Auth0](https://auth0.com/intro-to-iam/)
   * [AuthZ Services](https://docs.authzed.com/) 
 
-### Open Source
+## Open Source
   * https://github.com/uc-cdis/fence   
   * https://www.authorizon.com/ 
   * https://www.haproxy.com/blog/haproxy-enterprise-offers-saml-based-single-sign-on/
