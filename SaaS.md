@@ -39,5 +39,5 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 - Payments - 
 - Finance - 
 - IoT - https://www.zensors.com/apis
-- IoT - https://blog.mapped.com/ "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. Twilio for communications, Stripe for payments, Plaid for financial records, Segment for customer records, and now Mapped for IoT." 
+- IoT - https://blog.mapped.com/ "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. **Twilio** for communications, Stripe for payments, **Plaid** for financial records, Segment for customer records, and now Mapped for IoT." 
 
