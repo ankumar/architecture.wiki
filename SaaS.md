@@ -3,12 +3,11 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 1. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
 2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
 
-
-
-Few more 
+Few development models are emerging ... 
 
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.onegraph.com/
+- https://www.hofstadter.io/
 
 
 # Open Standards
