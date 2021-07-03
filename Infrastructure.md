@@ -21,6 +21,7 @@
 * [OpenID Connect](https://developer.yahoo.com/oauth2/guide/openid_connect/#key-concepts)
 * [Okta Identity 101](https://www.okta.com/identity-101/)
   * Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
+* [OpenID Connect - id_token, what they are, how they work](https://www.youtube.com/watch?v=3u1el6f6mdE)
 
 ## Standards
   * [Difference Between OAuth, OpenID Connect, and SAML](https://www.okta.com/identity-101/whats-the-difference-between-oauth-openid-connect-and-saml/)
