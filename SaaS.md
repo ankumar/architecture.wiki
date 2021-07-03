@@ -5,9 +5,9 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 
 Few development models are emerging ... 
 
-- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.onegraph.com/
 - https://temporal.io/
+- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.hofstadter.io/
 
 # Open Standards
