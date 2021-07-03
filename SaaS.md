@@ -7,8 +7,8 @@ Few development models are emerging ...
 
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.onegraph.com/
+- https://temporal.io/
 - https://www.hofstadter.io/
-
 
 # Open Standards
 
