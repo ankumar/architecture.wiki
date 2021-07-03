@@ -5,9 +5,13 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 
 # Open Standards:
 
-Identity - https://openid.net/  
+## Identity
 
-Health - http://hl7.org/fhir/ 
+https://openid.net/  
+
+## Health
+
+http://hl7.org/fhir/ 
 
 	Azure:
 		https://github.com/microsoft/fhir-server 
@@ -17,4 +21,4 @@ Health - http://hl7.org/fhir/
 		https://github.com/google/fhir 
 		https://cloud.google.com/healthcare/docs/concepts/fhir 
 
-IoT:
+## IoT
