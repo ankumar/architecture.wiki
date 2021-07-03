@@ -1,0 +1,20 @@
+Circa 2008 on Open Source vs Open Standards [1] & lack of portability between SaaS [2]
+
+1. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
+2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
+
+Open Standards:
+
+Identity - https://openid.net/  
+
+Health - http://hl7.org/fhir/ 
+
+	Azure:
+		https://github.com/microsoft/fhir-server 
+		https://azure.microsoft.com/en-us/services/azure-api-for-fhir/ 
+
+	GCP:
+		https://github.com/google/fhir 
+		https://cloud.google.com/healthcare/docs/concepts/fhir 
+
+IoT:
