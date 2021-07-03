@@ -3,7 +3,7 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 1. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
 2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
 
-# Open Standards:
+# Open Standards
 
 ## Identity
 
