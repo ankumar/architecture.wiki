@@ -48,7 +48,7 @@
     * https://backstage.io/docs/auth/ 
     * https://clutch.sh/docs/advanced/auth 
 
-## Containers
+# Containers
 
 * Easy Way?
   * GCP Cloud Run - https://cloud.google.com/run/
@@ -56,7 +56,7 @@
     * Anthos - https://cloud.google.com/anthos/docs/setup/public-cloud
   * Introducing AWS App Runner - https://aws.amazon.com/blogs/containers/introducing-aws-app-runner/
   
-## Data
+# Data
 
 * Processing
 * Warehouse
@@ -66,9 +66,9 @@
   * Workflows
   * Pub/Sub
 
-## As a service
+# As a service
 
-* Identity Providers (IdPs)
+## Identity Providers (IdPs)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/)
   * [Google Workspace (Formerly G Suite)](https://cloud.google.com/architecture/identity)
   * PingIdentity
@@ -81,19 +81,19 @@
     * Okta
     * Google Workspace (Formerly G Suite)
 
-* Database
+## Database
   * MySQL
   * PostgreSQL
   * Cassandra
   * Redis
 
-* Queues
+## Queues
   * Kafka
 
-* Monitoring
+## Monitoring
   * DATADOG
 
-* Security
+## Security
   
 
 
