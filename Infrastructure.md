@@ -33,7 +33,7 @@
   * [Okta / Auth0](https://auth0.com/intro-to-iam/)
   * [AuthZ Services](https://docs.authzed.com/) 
 
-* Open Source
+### Open Source
   * https://github.com/uc-cdis/fence   
   * https://www.authorizon.com/ 
   * https://www.haproxy.com/blog/haproxy-enterprise-offers-saml-based-single-sign-on/
