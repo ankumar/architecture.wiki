@@ -19,11 +19,11 @@ https://openid.net/
 
 http://hl7.org/fhir/ 
 
-	Azure:
+Azure:
 		https://github.com/microsoft/fhir-server 
 		https://azure.microsoft.com/en-us/services/azure-api-for-fhir/ 
 
-	GCP:
+GCP:
 		https://github.com/google/fhir 
 		https://cloud.google.com/healthcare/docs/concepts/fhir 
 
