@@ -5,9 +5,9 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 
 "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. Twilio for communications, Stripe for payments, Plaid for financial records, Segment for customer records, and now Mapped for IoT." -- https://blog.mapped.com/
 
+- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.onegraph.com/
 - https://www.zensors.com/apis
-- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 
 # Open Standards
 
