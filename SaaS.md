@@ -1,8 +1,3 @@
-Circa 2008 on Open Source vs Open Standards [1] & lack of portability between SaaS [2]
-
-1. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
-2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
-
 Few orchestration & development models are emerging ... 
 
 - https://www.onegraph.com/
@@ -11,6 +6,11 @@ Few orchestration & development models are emerging ...
 - https://www.hofstadter.io/
 
 # Open Standards
+
+Circa 2008 on Open Source vs Open Standards [1] & lack of portability between SaaS [2]
+
+1. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
+2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
 
 ## Identity
 
