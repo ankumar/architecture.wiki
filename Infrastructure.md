@@ -20,12 +20,13 @@
 * [OpenID Connect](https://developer.yahoo.com/oauth2/guide/openid_connect/#key-concepts)
 * [Okta Identity 101](https://www.okta.com/identity-101/)
   * Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
-* Standards
+
+### Standards
   * [Difference Between OAuth, OpenID Connect, and SAML](https://www.okta.com/identity-101/whats-the-difference-between-oauth-openid-connect-and-saml/)
   * [OAuth 2 Simplified](https://aaronparecki.com/oauth-2-simplified/)
   * [OAuth 2.0 Flows (Simplified)](https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a)
 
-* Identity Platforms
+### Identity Platforms
   * [AWS Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/)
   * [Google Cloud](https://cloud.google.com/identity-platform)
