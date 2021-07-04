@@ -4,7 +4,7 @@ A typical list of Services https://github.com/AfterShip/SaaS
 
 Directory - https://stackshare.io/categories
 
-- Customer - https://www.sap.com/products/customer-identity.html
+- Customers - https://www.sap.com/products/customer-identity.html
 https://www.loginradius.com/
 https://www.okta.com/
 https://heap.io/
@@ -14,7 +14,7 @@ https://workos.com/
 - Communications - https://www.twilio.com/iot
 - Payments - https://stripe.com/use-cases/saas
 
-- IoT - "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. **Twilio** for communications, **Stripe** for payments, **Plaid** for financial records, **Segment** for customer records, and now Mapped for IoT." https://blog.mapped.com/ / https://www.zensors.com/apis
+- Things - "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. **Twilio** for communications, **Stripe** for payments, **Plaid** for financial records, **Segment** for customer records, and now Mapped for IoT." https://blog.mapped.com/ / https://www.zensors.com/apis
 
 # Open Standards
 
