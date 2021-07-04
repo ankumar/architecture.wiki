@@ -1,5 +1,18 @@
 > We’re going through something that looks very much like an Industrial Revolution (in some ways delivering on the promise of the one that happened between 70s and 2000), and it is indeed a good place to be. -- https://twitter.com/patio11/status/1408604447354228738
 
+Services - https://github.com/AfterShip/SaaS
+
+- Customer - https://www.sap.com/products/customer-identity.html
+https://www.loginradius.com/
+https://www.okta.com/
+https://heap.io/
+https://www.rocketlane.com/
+
+- Communications - https://www.twilio.com/iot
+- Payments - https://stripe.com/use-cases/saas
+- IoT - https://www.zensors.com/apis
+- IoT - https://blog.mapped.com/ "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. **Twilio** for communications, **Stripe** for payments, **Plaid** for financial records, **Segment** for customer records, and now Mapped for IoT." 
+
 Few orchestration & development models are emerging ... 
 
 - https://www.onegraph.com/
@@ -53,18 +66,5 @@ MariaDB
 Imply
 PlanetScale
 
-# Services
 
-https://github.com/AfterShip/SaaS
-
-- Customer - https://www.sap.com/products/customer-identity.html
-https://www.loginradius.com/
-https://www.okta.com/
-https://heap.io/
-https://www.rocketlane.com/
-
-- Communications - https://www.twilio.com/iot
-- Payments - https://stripe.com/use-cases/saas
-- IoT - https://www.zensors.com/apis
-- IoT - https://blog.mapped.com/ "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. **Twilio** for communications, **Stripe** for payments, **Plaid** for financial records, **Segment** for customer records, and now Mapped for IoT." 
 
