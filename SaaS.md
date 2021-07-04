@@ -52,6 +52,7 @@ https://smartdatamodels.org/index.php/new-incubated-data-models/
 
 Few orchestration & development models are emerging ... 
 
+- https://workos.com/
 - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
 - https://github.com/saasform/saasform
 - https://www.onegraph.com/
