@@ -15,7 +15,7 @@ https://workos.com/
 
 - **Payments** - https://stripe.com/use-cases/saas
 
-- **Infrastructure** - [Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/Identity/Concepts/overview.htm#Overview_of_Oracle_Cloud_Infrastructure_Identity_and_Access_Management)
+- **Infrastructure** - [Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/home.htm)
 
 # Open Standards
 
