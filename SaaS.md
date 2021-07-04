@@ -74,7 +74,8 @@ Few orchestration & development models are emerging ...
 - https://www.hofstadter.io/
 
 ## Databases 
-https://cloudwars.co/
+
+- https://cloudwars.co/cloud-database-report/cloud-database-top-20/
 
 Databricks 
 Redis Labs
