@@ -46,6 +46,7 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 
 Few orchestration & development models are emerging ... 
 
+- https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
 - https://github.com/saasform/saasform
 - https://www.onegraph.com/
 - https://temporal.io/
