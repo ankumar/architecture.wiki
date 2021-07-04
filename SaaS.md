@@ -1,5 +1,3 @@
-> We’re going through something that looks very much like an Industrial Revolution (in some ways delivering on the promise of the one that happened between 70s and 2000), and it is indeed a good place to be. -- https://twitter.com/patio11/status/1408604447354228738
-
 A typical list of Services https://github.com/AfterShip/SaaS
 
 Directory - https://stackshare.io/categories
