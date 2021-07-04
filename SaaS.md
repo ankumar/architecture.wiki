@@ -2,7 +2,7 @@ A typical list of Services https://github.com/AfterShip/SaaS
 
 Directory - https://stackshare.io/categories
 
-- **Things** - "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. **Twilio** for communications, **Stripe** for payments, **Plaid** for financial records, **Segment** for customer records, and now Mapped for IoT." https://blog.mapped.com/ / https://www.zensors.com/apis
+- **Things** - map / https://www.zensors.com/apis
 
 - **Customers** - https://www.sap.com/products/customer-identity.html
 https://www.loginradius.com/
@@ -80,6 +80,8 @@ Imply
 PlanetScale
 
 # Perspectives
+
+> "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. **Twilio** for communications, **Stripe** for payments, **Plaid** for financial records, **Segment** for customer records, and now Mapped for IoT." https://blog.mapped.com/ 
 
 > We’re going through something that looks very much like an Industrial Revolution (in some ways delivering on the promise of the one that happened between 70s and 2000), and it is indeed a good place to be. -- https://twitter.com/patio11/status/1408604447354228738
 
