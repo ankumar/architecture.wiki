@@ -41,7 +41,7 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 ## Finance
 
 ## IoT
-https://smartdatamodels.org/
+https://smartdatamodels.org/index.php/new-incubated-data-models/
 
 # Open Source
 
