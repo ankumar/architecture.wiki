@@ -77,8 +77,6 @@ PlanetScale
 
 > We’re going through something that looks very much like an Industrial Revolution (in some ways delivering on the promise of the one that happened between 70s and 2000), and it is indeed a good place to be. -- https://twitter.com/patio11/status/1408604447354228738
 
-> History only rhymes, and unlike productivity software, SaaS is not a single horizontal market. But there are some big clusters that seem ripe for consolidation, as well as across verticals. ERP in fact was an early example of functional consolidation, one that started in manufacturing and spread to other industries.
-
-The question for SaaS Universe™ inhabitants is are you a consolidator or the consolidated? -- https://www.platformonomics.com/2021/05/saas-sprawl-and-the-potential-for-market-consolidation/
+> History only rhymes, and unlike productivity software, SaaS is not a single horizontal market. But there are some big clusters that seem ripe for consolidation, as well as across verticals. ERP in fact was an early example of functional consolidation, one that started in manufacturing and spread to other industries. The question for SaaS Universe™ inhabitants is are you a consolidator or the consolidated? -- https://www.platformonomics.com/2021/05/saas-sprawl-and-the-potential-for-market-consolidation/
 
 
