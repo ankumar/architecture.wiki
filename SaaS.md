@@ -23,13 +23,13 @@ https://workos.com/
 - **Payments** - https://stripe.com/use-cases/saas ...
 
 - **Things** - https://www.mapped.com/
-https://www.zensors.com/apis / ...
+https://www.zensors.com/apis ...
 
 - **Infrastructure** - [Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/home.htm)
 AWS
 Azure
 Google Cloud
-
+...
 
 # Open Standards
 
