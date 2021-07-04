@@ -16,6 +16,10 @@ https://workos.com/
 - **Payments** - https://stripe.com/use-cases/saas
 
 - **Infrastructure** - [Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/home.htm)
+AWS
+Azure
+Google Cloud
+
 
 # Open Standards
 
