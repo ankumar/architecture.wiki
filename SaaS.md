@@ -9,6 +9,7 @@ https://www.loginradius.com/
 https://www.okta.com/
 https://heap.io/
 https://www.rocketlane.com/
+https://workos.com/
 
 - Communications - https://www.twilio.com/iot
 - Payments - https://stripe.com/use-cases/saas
