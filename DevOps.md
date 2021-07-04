@@ -65,7 +65,7 @@ Ruby?
 
 :heart: https://backstage.io/ Developer Templates
 
-Mapping:
+Map:
 
 1. Application Development - Build an ecosystem, not a wilderness
 2. Software Templates - Standards can set you free
