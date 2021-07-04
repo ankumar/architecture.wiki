@@ -13,7 +13,7 @@ https://www.rocketlane.com/
 - Communications - https://www.twilio.com/iot
 - Payments - https://stripe.com/use-cases/saas
 
-- IoT - https://blog.mapped.com/ "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. **Twilio** for communications, **Stripe** for payments, **Plaid** for financial records, **Segment** for customer records, and now Mapped for IoT." / https://www.zensors.com/apis
+- IoT - "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. **Twilio** for communications, **Stripe** for payments, **Plaid** for financial records, **Segment** for customer records, and now Mapped for IoT." https://blog.mapped.com/ / https://www.zensors.com/apis
 
 # Open Standards
 
