@@ -31,7 +31,7 @@ Azure
 Google Cloud
 ...
 
-# Open Standards
+# Open Standards & Interoperability
 
 Circa 2008 on Open Source vs Open Standards [1] & lack of portability between SaaS [2]
 
