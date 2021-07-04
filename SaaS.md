@@ -15,6 +15,8 @@ https://workos.com/
 
 - **Payments** - https://stripe.com/use-cases/saas
 
+- *Infrastructure* - [Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/Identity/Concepts/overview.htm#Overview_of_Oracle_Cloud_Infrastructure_Identity_and_Access_Management)
+
 # Open Standards
 
 Circa 2008 on Open Source vs Open Standards [1] & lack of portability between SaaS [2]
