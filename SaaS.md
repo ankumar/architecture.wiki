@@ -1,6 +1,6 @@
 > We’re going through something that looks very much like an Industrial Revolution (in some ways delivering on the promise of the one that happened between 70s and 2000), and it is indeed a good place to be. -- https://twitter.com/patio11/status/1408604447354228738
 
-Services - https://github.com/AfterShip/SaaS
+A typical list of Services https://github.com/AfterShip/SaaS
 
 - Customer - https://www.sap.com/products/customer-identity.html
 https://www.loginradius.com/
