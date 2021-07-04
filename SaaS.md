@@ -2,6 +2,8 @@
 
 A typical list of Services https://github.com/AfterShip/SaaS
 
+Directory - https://stackshare.io/categories
+
 - Customer - https://www.sap.com/products/customer-identity.html
 https://www.loginradius.com/
 https://www.okta.com/
