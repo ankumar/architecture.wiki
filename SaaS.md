@@ -11,8 +11,6 @@ A typical list of Services https://github.com/AfterShip/SaaS
 
 Directory - https://stackshare.io/categories
 
-- **Things** - https://www.mapped.com/ / https://www.zensors.com/apis
-
 - **Customers** - https://www.sap.com/products/customer-identity.html
 https://www.loginradius.com/
 https://www.okta.com/
@@ -23,6 +21,8 @@ https://workos.com/
 - **Communications** - https://www.twilio.com/iot
 
 - **Payments** - https://stripe.com/use-cases/saas
+
+- **Things** - https://www.mapped.com/ / https://www.zensors.com/apis
 
 - **Infrastructure** - [Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/home.htm)
 AWS
