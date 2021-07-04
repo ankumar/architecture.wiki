@@ -36,6 +36,8 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 
 # Open Source
 
+https://stackshare.io/categories
+
 ## Databases 
 https://cloudwars.co/
 
