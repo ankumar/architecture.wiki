@@ -13,19 +13,19 @@ https://www.rocketlane.com/
 - IoT - https://www.zensors.com/apis
 - IoT - https://blog.mapped.com/ "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. **Twilio** for communications, **Stripe** for payments, **Plaid** for financial records, **Segment** for customer records, and now Mapped for IoT." 
 
-Few orchestration & development models are emerging ... 
-
-- https://www.onegraph.com/
-- https://temporal.io/
-- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
-- https://www.hofstadter.io/
-
 # Open Standards
 
 Circa 2008 on Open Source vs Open Standards [1] & lack of portability between SaaS [2]
 
 1. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
 2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
+
+Few orchestration & development models are emerging ... 
+
+- https://www.onegraph.com/
+- https://temporal.io/
+- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
+- https://www.hofstadter.io/
 
 ## Identity
 
