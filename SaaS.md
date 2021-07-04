@@ -53,7 +53,7 @@ MariaDB
 Imply
 PlanetScale
 
-# Companies
+# Services
 
 https://github.com/AfterShip/SaaS
 
