@@ -49,7 +49,6 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 
 # Open Source
 
-https://stackshare.io/categories
 https://github.com/saasform/saasform
 
 ## Databases 
