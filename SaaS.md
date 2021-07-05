@@ -64,21 +64,6 @@ Few orchestration & development models are emerging ...
 
 - https://upmo.com/dev/radar/
 
-## Databases 
-
-- https://cloudwars.co/cloud-database-report/
-
-Databricks 
-Redis Labs
-Neo4j
-Cockroach Labs
-Couchbase
-DataStax
-Firebolt
-MariaDB
-Imply
-PlanetScale
-
 ## Quadrants
 
 - **Customers** - https://www.sap.com/products/customer-identity.html
@@ -103,3 +88,16 @@ AWS
 Azure
 Google Cloud
 ...
+
+- Databases - https://cloudwars.co/cloud-database-report/
+
+Databricks 
+Redis Labs
+Neo4j
+Cockroach Labs
+Couchbase
+DataStax
+Firebolt
+MariaDB
+Imply
+PlanetScale
