@@ -75,3 +75,26 @@ Firebolt
 MariaDB
 Imply
 PlanetScale
+
+## Horizontal / Vertical:
+
+- **Customers** - https://www.sap.com/products/customer-identity.html
+https://www.loginradius.com/
+https://www.okta.com/
+https://heap.io/
+https://www.rocketlane.com/
+https://workos.com/
+...
+
+- **Communications** - https://www.twilio.com/iot ...
+
+- **Payments** - https://stripe.com/use-cases/saas ...
+
+- **Things** - https://www.mapped.com/
+https://www.zensors.com/apis ...
+
+- **Infrastructure** - [Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/home.htm)
+AWS
+Azure
+Google Cloud
+...
