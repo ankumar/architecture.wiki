@@ -1,6 +1,6 @@
 # Perspectives
 
-- [The SaaS that AfterShip is using](https://github.com/AfterShip/SaaS)
+- [The SaaS that AfterShip is using](https://github.com/AfterShip/SaaS) - By searching SaaS keyword on GitHub
 - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c)
 - ...
 
