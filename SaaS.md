@@ -26,7 +26,7 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 
 https://smartdatamodels.org/index.php/new-incubated-data-models/
 
-https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/#declarative-apis
+https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
 - https://github.com/kcp-dev/kcp
 
 ## Horizontal / Vertical
