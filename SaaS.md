@@ -1,9 +1,5 @@
 # Perspectives
 
-- By searching SaaS keyword on GitHub - [The SaaS that AfterShip is using](https://github.com/AfterShip/SaaS)
-- [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c)
-- ...
-
 > "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. **Twilio** for communications, **Stripe** for payments, **Plaid** for financial records, **Segment** for customer records, and now Mapped for IoT." -- https://blog.mapped.com/ 
 
 > History only rhymes, and unlike productivity software, SaaS is not a single horizontal market. But there are some big clusters that seem ripe for consolidation, as well as across verticals. **ERP** in fact was an early example of functional consolidation, one that started in manufacturing and spread to other industries. The question for SaaS Universe™ inhabitants is are you a consolidator or the consolidated? -- https://www.platformonomics.com/2021/05/saas-sprawl-and-the-potential-for-market-consolidation/
@@ -15,6 +11,9 @@
 - **Products** - https://stackshare.io/categories / https://www.producthunt.com/
 
 - **Decisions** - https://upmo.com/dev/decisions/
+  - By searching SaaS keyword on GitHub - [The SaaS that AfterShip is using](https://github.com/AfterShip/SaaS)
+  - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c)
+  - ...
 
 # Open Standards & Interoperability
 
