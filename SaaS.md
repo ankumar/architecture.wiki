@@ -10,6 +10,8 @@
 
 - **Directory** - https://github.com/saas-community/saas-links / https://stackshare.io/categories
 
+- **Decisions** - https://upmo.com/dev/decisions/
+
 Horizontal / Vertical:
 
 - **Customers** - https://www.sap.com/products/customer-identity.html
