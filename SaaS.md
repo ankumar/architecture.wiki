@@ -6,7 +6,7 @@
 
 **A typical list of Services** - https://github.com/AfterShip/SaaS / [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c)
 
-- **Directory** - https://stackshare.io/categories
+- **Directory** - https://github.com/saas-community/saas-links / https://stackshare.io/categories
 
 - **Customers** - https://www.sap.com/products/customer-identity.html
 https://www.loginradius.com/
