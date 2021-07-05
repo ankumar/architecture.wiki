@@ -92,8 +92,7 @@ Azure
 Google Cloud
 ...
  
-https://cloudwars.co/cloud-database-report/
-Databricks 
+https://cloudwars.co/cloud-database-report/ - Databricks 
 Redis Labs
 Neo4j
 Cockroach Labs
