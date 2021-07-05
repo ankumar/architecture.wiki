@@ -26,7 +26,7 @@ https://smartdatamodels.org/index.php/new-incubated-data-models/
 
 ## Horizontal / Vertical
 
-- Identity - https://openid.net/connect/ / https://openid.net/2016/09/27/the-foundation-of-internet-identity/
+- Identity - https://openid.net/2016/09/27/the-foundation-of-internet-identity/ | https://openid.net/connect/ 
 
 - Health - http://hl7.org/fhir/ 
 
