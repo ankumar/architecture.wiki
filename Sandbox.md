@@ -1,6 +1,6 @@
 ## Edge
 
-Digital Twins represent **connected things** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way.
+Smart Data Models - Digital Twins represent **connected things** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way.
 
 * "Personal"
 
