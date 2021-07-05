@@ -83,9 +83,10 @@ https://workos.com/
 - **Things** - https://www.mapped.com/
 https://www.zensors.com/apis ...
 
-- **Compute, Containers, Storage & Database** - https://www.pulumi.com/docs/intro/concepts/
-[
-Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/home.htm)
+- **Cloud** - https://www.pulumi.com/docs/intro/concepts/
+  - Compute, Containers, Storage & Database
+
+[Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/home.htm)
 AWS
 Azure
 Google Cloud
