@@ -82,7 +82,7 @@ Few orchestration & development models are emerging ...
 
 # Radar
 
-https://upmo.com/dev/radar/
+- https://upmo.com/dev/radar/
 
 ## Databases 
 
