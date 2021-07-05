@@ -76,7 +76,7 @@ MariaDB
 Imply
 PlanetScale
 
-## Horizontal / Vertical
+## Quadrants
 
 - **Customers** - https://www.sap.com/products/customer-identity.html
 https://www.loginradius.com/
