@@ -84,7 +84,7 @@ https://workos.com/
 https://www.zensors.com/apis ...
 
 - **Cloud** - https://www.pulumi.com/docs/intro/concepts/
-  - Compute, Containers, Storage & Database
+  - Compute, Containers, Storage & 
 
 [Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/home.htm)
 AWS
@@ -92,7 +92,7 @@ Azure
 Google Cloud
 ...
  
-  - https://cloudwars.co/cloud-database-report/
+  - Database - https://cloudwars.co/cloud-database-report/
 
 Databricks 
 Redis Labs
