@@ -84,7 +84,8 @@ https://workos.com/
 https://www.zensors.com/apis ...
 
 - **Compute, Containers, Storage & Database** - https://www.pulumi.com/docs/intro/concepts/
-[Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/home.htm)
+[
+Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/home.htm)
 AWS
 Azure
 Google Cloud
