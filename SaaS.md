@@ -83,7 +83,7 @@ https://workos.com/
 - **Things** - https://www.mapped.com/
 https://www.zensors.com/apis ...
 
-- **Infrastructure** - [Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/home.htm)
+- **Compute, Containers, Storage & Database** - [Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/home.htm)
 AWS
 Azure
 Google Cloud
