@@ -6,7 +6,7 @@
 
 > One slide which says it all. Before anyone goes "serverless is the future" ... no, "serverless is the norm" - it's just that so many are yet to realise this. Give it time, another five years or so -- https://twitter.com/swardley/status/1412001525191356418
 
-**A typical list of Services** - https://github.com/AfterShip/SaaS / [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c)
+- **Companies list of Services** - https://github.com/AfterShip/SaaS / [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c)
 
 - **Directory** - https://github.com/saas-community/saas-links / https://stackshare.io/categories
 
