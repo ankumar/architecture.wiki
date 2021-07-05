@@ -89,7 +89,8 @@ Azure
 Google Cloud
 ...
 
-  - **Databases** - https://cloudwars.co/cloud-database-report/
+  - **Databases** 
+    - https://cloudwars.co/cloud-database-report/
 
 Databricks 
 Redis Labs
