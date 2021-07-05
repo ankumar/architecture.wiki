@@ -42,6 +42,10 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 1. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
 2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
 
+## Data Models
+
+https://smartdatamodels.org/index.php/new-incubated-data-models/
+
 ## Identity
 
 https://openid.net/  
@@ -63,10 +67,6 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 
 ## IoT
 </>
-
-## Data Models
-
-https://smartdatamodels.org/index.php/new-incubated-data-models/
 
 # Open Source
 
