@@ -23,6 +23,7 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 
 https://smartdatamodels.org/index.php/new-incubated-data-models/
 
+
 ## Horizontal / Vertical
 
 - Identity - https://openid.net/  
@@ -37,7 +38,7 @@ GCP:
 https://github.com/google/fhir 
 https://cloud.google.com/healthcare/docs/concepts/fhir 
 
-- Finance - </>
+- Finance - https://fapi.openid.net/
 
 - IoT - </>
 
