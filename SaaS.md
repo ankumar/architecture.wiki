@@ -80,6 +80,8 @@ Few orchestration & development models are emerging ...
 - https://www.hofstadter.io/
 - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
 
+# Radar
+
 ## Databases 
 
 - https://cloudwars.co/cloud-database-report/
@@ -94,5 +96,3 @@ Firebolt
 MariaDB
 Imply
 PlanetScale
-
-# Radar
