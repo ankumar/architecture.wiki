@@ -72,7 +72,7 @@ Few orchestration & development models are emerging ...
 - https://temporal.io/
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.hofstadter.io/
-- [Well Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
+- [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
 
 ## Databases 
 
