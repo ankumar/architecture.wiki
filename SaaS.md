@@ -8,7 +8,7 @@
 
 - **List of Services** - https://github.com/AfterShip/SaaS / [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c)
 
-- **Commnunity** - https://github.com/saas-community/saas-links
+- **Community** - https://github.com/saas-community/saas-links
 
 - **Products** - https://stackshare.io/categories / https://www.producthunt.com/
 
