@@ -60,13 +60,15 @@ Few orchestration & development models are emerging ...
 - https://github.com/saasform/saasform
 - https://github.com/saasify-sh/saasify
 - https://www.onegraph.com/
+
 - https://temporal.io/
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
-- https://www.hofstadter.io/
-- [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
+
 - https://www.pulumi.com/docs/intro/concepts/
+- [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
 - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
   - https://github.com/kcp-dev/kcp
+- https://www.hofstadter.io/
 
 # Radar
 
