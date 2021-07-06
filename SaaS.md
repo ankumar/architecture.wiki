@@ -86,7 +86,7 @@ https://www.zensors.com/apis ...
 
 - **Cloud** - https://www.pulumi.com/product/
 
-  - Applications - [https://docs.oracle.com/en/cloud/saas/index.html](Oracle Cloud Applications)
+  - Cloud Applications - (Oracle Cloud Applications)[https://docs.oracle.com/en/cloud/saas/index.html]
   
   - Compute, Containers, Storage & Database - [Oracle Cloud Infrastructure](https://docs.oracle.com/en-us/iaas/Content/home.htm)
 AWS
