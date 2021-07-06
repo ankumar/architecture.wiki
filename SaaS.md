@@ -31,6 +31,7 @@ Domain Models:
 - https://smartdatamodels.org/index.php/new-incubated-data-models/
 
 Service Models:
+- </>
 
 
 ## Horizontal / Vertical
