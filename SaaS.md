@@ -59,7 +59,7 @@ Few orchestration & development models are emerging ...
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.hofstadter.io/
 - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
-- https://www.pulumi.com/product/
+- https://www.pulumi.com/docs/intro/concepts/
 
 # Radar
 
@@ -84,7 +84,7 @@ https://workos.com/
 - **Things** - https://www.mapped.com/
 https://www.zensors.com/apis ...
 
-- **Cloud** - https://www.pulumi.com/docs/intro/concepts/
+- **Cloud** - https://www.pulumi.com/product/
   
   - Compute, Containers, Storage & Database - [Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/home.htm)
 AWS
