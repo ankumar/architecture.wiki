@@ -24,10 +24,12 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 
 ## Data Models
 
-Modeling Domains - https://smartdatamodels.org/index.php/new-incubated-data-models/
+Modeling Domains:
+- https://smartdatamodels.org/index.php/new-incubated-data-models/
 
-Modeling Services - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
-- https://github.com/kcp-dev/kcp
+Modeling Services:
+- https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
+  - https://github.com/kcp-dev/kcp
 
 ## Horizontal / Vertical
 
