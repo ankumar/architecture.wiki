@@ -31,8 +31,7 @@ Domain Models:
 - https://smartdatamodels.org/index.php/new-incubated-data-models/
 
 Service Models:
-- https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
-  - https://github.com/kcp-dev/kcp
+
 
 ## Horizontal / Vertical
 
@@ -65,6 +64,8 @@ Few orchestration & development models are emerging ...
 - https://www.hofstadter.io/
 - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
 - https://www.pulumi.com/docs/intro/concepts/
+- https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
+  - https://github.com/kcp-dev/kcp
 
 # Radar
 
