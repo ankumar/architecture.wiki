@@ -11,7 +11,7 @@
 - **Products** - https://stackshare.io/categories / https://www.producthunt.com/
 
 - **Decisions** - https://upmo.com/dev/decisions/
-  - By searching SaaS keyword on GitHub - [The SaaS that AfterShip is using](https://github.com/AfterShip/SaaS)
+  - By searching SaaS keyword on GitHub - [AfterShip - List of SaaS that we are using](https://github.com/AfterShip/SaaS)
   - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c)
   - ...
 
