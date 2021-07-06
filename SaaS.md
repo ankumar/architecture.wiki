@@ -54,6 +54,7 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 # Radar
 
 - https://upmo.com/dev/radar/
+- https://opensource.zalando.com/tech-radar/
 
 ## Quadrants
 
@@ -100,8 +101,6 @@ PlanetScale
     - https://www.pulumi.com/docs/intro/cloud-providers/
 
 ## Open Source
-
-- https://opensource.zalando.com/tech-radar/
 
 Few orchestration & development models are emerging ... 
 
