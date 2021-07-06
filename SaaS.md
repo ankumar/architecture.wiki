@@ -33,7 +33,6 @@ Domain Models:
 Service Models:
 - </>
 
-
 ## Horizontal / Vertical
 
 - Identity - https://openid.net/2016/09/27/the-foundation-of-internet-identity/ | https://openid.net/connect/ 
@@ -51,24 +50,6 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 - Finance - https://fapi.openid.net/
 
 - IoT - </>
-
-# Open Source
-
-Few orchestration & development models are emerging ... 
-
-- https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
-- https://github.com/saasform/saasform
-- https://github.com/saasify-sh/saasify
-- https://www.onegraph.com/
-
-- https://temporal.io/
-- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
-
-- https://www.pulumi.com/docs/intro/concepts/
-- [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
-- https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
-  - https://github.com/kcp-dev/kcp
-- https://www.hofstadter.io/
 
 # Radar
 
@@ -117,3 +98,21 @@ PlanetScale
 
   - Providers
     - https://www.pulumi.com/docs/intro/cloud-providers/
+
+## Open Source
+
+Few orchestration & development models are emerging ... 
+
+- https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
+- https://github.com/saasform/saasform
+- https://github.com/saasify-sh/saasify
+- https://www.onegraph.com/
+
+- https://temporal.io/
+- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
+
+- https://www.pulumi.com/docs/intro/concepts/
+- [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
+- https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
+  - https://github.com/kcp-dev/kcp
+- https://www.hofstadter.io/
