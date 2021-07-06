@@ -21,13 +21,14 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 
 1. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
 2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
+3. https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf
 
 ## Data Models
 
-Modeling Domains:
+Domain Models:
 - https://smartdatamodels.org/index.php/new-incubated-data-models/
 
-Modeling Services:
+Service Models:
 - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
   - https://github.com/kcp-dev/kcp
 
