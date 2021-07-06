@@ -8,7 +8,7 @@
 
 - **Community** - https://github.com/saas-community/saas-links
 
-- **Products** - https://stackshare.io/categories / https://www.producthunt.com/
+- **Products** - https://stackshare.io/categories | https://www.producthunt.com/
 
 - **Decisions** - https://upmo.com/dev/decisions/
   - [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS)
