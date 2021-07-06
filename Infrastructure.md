@@ -18,9 +18,9 @@
 
 ## Concepts
 
-* [OpenID Connect](https://developer.yahoo.com/oauth2/guide/openid_connect/#key-concepts)
 * [Okta Identity 101](https://www.okta.com/identity-101/)
   * Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
+* [OpenID Connect](https://developer.yahoo.com/oauth2/guide/openid_connect/#key-concepts)
 * [OpenID Connect - id_token, what they are, how they work](https://www.youtube.com/watch?v=3u1el6f6mdE)
 * [Implementing OpenID Connect and OAuth 2.0 – Tips from the Trenches - Dominick Baier](https://www.youtube.com/watch?v=QpkVnB-N20c)
 
