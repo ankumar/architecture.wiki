@@ -29,6 +29,7 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 
 Domain Models:
 - https://smartdatamodels.org/index.php/new-incubated-data-models/
+- Kubernetes resource model!
 
 Service Models:
 - </>
