@@ -16,14 +16,6 @@
 
 # Auth
 
-## Concepts
-
-* [Okta Identity 101](https://www.okta.com/identity-101/)
-  * Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
-* [OpenID Connect](https://developer.yahoo.com/oauth2/guide/openid_connect/#key-concepts)
-* [OpenID Connect - id_token, what they are, how they work](https://www.youtube.com/watch?v=3u1el6f6mdE)
-* [Implementing OpenID Connect and OAuth 2.0 – Tips from the Trenches - Dominick Baier](https://www.youtube.com/watch?v=QpkVnB-N20c)
-
 ## Standards
   * [Difference Between OAuth, OpenID Connect, and SAML](https://www.okta.com/identity-101/whats-the-difference-between-oauth-openid-connect-and-saml/)
   * [OAuth 2 Simplified](https://aaronparecki.com/oauth-2-simplified/)
@@ -98,4 +90,9 @@
 ## Concepts
 
 - [What is SaaS?](https://www.oracle.com/applications/what-is-saas/)
+- [Okta Identity 101](https://www.okta.com/identity-101/)
+  - Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
+- [OpenID Connect](https://developer.yahoo.com/oauth2/guide/openid_connect/#key-concepts)
+- [OpenID Connect - id_token, what they are, how they work](https://www.youtube.com/watch?v=3u1el6f6mdE)
+- [Implementing OpenID Connect and OAuth 2.0 – Tips from the Trenches - Dominick Baier](https://www.youtube.com/watch?v=QpkVnB-N20c)
 
