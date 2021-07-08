@@ -46,8 +46,6 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 5. Shell:
 6. Go:
 
-Ruby?
-
 ## 2. RFC - Infrastructure/Platform
 
 * RFC - Domain Registrar vendors and policies
