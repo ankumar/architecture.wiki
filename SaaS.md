@@ -116,6 +116,7 @@ Back-end:
 - https://temporal.io/
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 
+Infrastructure:
 - https://www.pulumi.com/docs/intro/concepts/
 - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
 - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
