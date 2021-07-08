@@ -120,5 +120,5 @@ Back-end:
 Infrastructure:
 - As software - https://www.pulumi.com/docs/intro/concepts/
 - Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
-- Containers - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
+- Platform - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
   - https://github.com/kcp-dev/kcp
