@@ -118,7 +118,7 @@ Few orchestration & development models are emerging ...
 - https://www.hofstadter.io/
 
 **Infrastructure:**
-- As software - https://www.pulumi.com/docs/intro/concepts/
+- As Software - https://www.pulumi.com/docs/intro/concepts/
 - As Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
 - As Platform - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
   - https://github.com/kcp-dev/kcp
