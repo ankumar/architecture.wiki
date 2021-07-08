@@ -40,11 +40,11 @@ Service Models:
 
 - Health - http://hl7.org/fhir/ 
 
-1 Azure:
+1. Azure:
 https://github.com/microsoft/fhir-server 
 https://azure.microsoft.com/en-us/services/azure-api-for-fhir/ 
 
-1 GCP:
+2. GCP:
 https://github.com/google/fhir 
 https://cloud.google.com/healthcare/docs/concepts/fhir 
 
