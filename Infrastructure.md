@@ -72,10 +72,8 @@
     * Google Workspace (Formerly G Suite)
 
 ## Database
-  * MySQL
-  * PostgreSQL
-  * Cassandra
-  * Redis
+  * MySQL / PostgreSQL
+  * Cassandra / Redis
 
 ## Queues
   * Kafka
