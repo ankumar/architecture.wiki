@@ -106,18 +106,18 @@ PlanetScale
 
 Few orchestration & development models are emerging ... 
 
-Frontend:
+**Frontend:**
 - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
 - https://github.com/saasform/saasform
 - https://github.com/saasify-sh/saasify
 - https://www.onegraph.com/
  
-Backend:
+**Backend:**
 - https://temporal.io/
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.hofstadter.io/
 
-Infrastructure:
+**Infrastructure:**
 - As software - https://www.pulumi.com/docs/intro/concepts/
 - Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
 - Platform - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
