@@ -106,13 +106,13 @@ PlanetScale
 
 Few orchestration & development models are emerging ... 
 
-Front-end:
+Frontend:
 - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
 - https://github.com/saasform/saasform
 - https://github.com/saasify-sh/saasify
 - https://www.onegraph.com/
  
-Back-end:
+Backend:
 - https://temporal.io/
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.hofstadter.io/
