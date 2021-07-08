@@ -12,9 +12,6 @@
     * REST APIs - https://www.postman.com/cs-demo/workspace/public-rest-apis/overview 
     * GraphQL APIs - https://www.postman.com/cs-demo/workspace/public-graphql-apis/overview 
  
-## Orchestration
-  * https://temporal.io/
-
 # Auth
 
 ## Standards
