@@ -104,7 +104,7 @@ PlanetScale
 
 ## Open Source
 
-Few orchestration & development models are emerging ... 
+More declarative programming, orchestration, integration & development models are emerging ... 
 
 **Frontend:**
 - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
@@ -112,7 +112,7 @@ Few orchestration & development models are emerging ...
 - https://github.com/saasify-sh/saasify
 - https://www.onegraph.com/
  
-**Backend: more Declarative**
+**Backend:**
 - https://www.prisma.io/
 - https://temporal.io/
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
