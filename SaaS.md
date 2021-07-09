@@ -112,7 +112,7 @@ Few orchestration & development models are emerging ...
 - https://github.com/saasify-sh/saasify
 - https://www.onegraph.com/
  
-**Backend:**
+**Backend: more Declarative**
 - https://www.prisma.io/
 - https://temporal.io/
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
