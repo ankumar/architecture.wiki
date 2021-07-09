@@ -113,6 +113,7 @@ Few orchestration & development models are emerging ...
 - https://www.onegraph.com/
  
 **Backend:**
+- https://www.prisma.io/
 - https://temporal.io/
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.hofstadter.io/
