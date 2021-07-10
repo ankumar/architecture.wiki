@@ -47,21 +47,19 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 
 - IoT - </>
 
-# Radar
+# Decisions
 
-## Decisions
-
-[Visualizing technology choices](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
+[Tech Radar - Visualizing technology choices](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
   - https://upmo.com/dev/radar/
   - https://opensource.zalando.com/tech-radar/
   - https://radar.cncf.io/
 
-[Process](https://upmo.com/dev/decisions/)
+[Decision Records - Process](https://upmo.com/dev/decisions/)
   - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c)
   - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
   - [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS)
 
-## Services
+# Services
 
 - **Customers** - https://www.sap.com/products/customer-identity.html
 https://www.loginradius.com/
@@ -105,7 +103,7 @@ PlanetScale
   - Providers
     - https://www.pulumi.com/docs/intro/cloud-providers/
 
-## Open Source
+# Open Source
 
 **Frontend:**
 - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
