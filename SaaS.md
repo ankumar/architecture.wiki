@@ -38,7 +38,7 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 
 ## Data Models
 
-- Things - https://smartdatamodels.org/index.php/new-incubated-data-models/ https://aws.amazon.com/iot-things-graph/
+- Things - https://smartdatamodels.org/index.php/new-incubated-data-models/ https://aws.amazon.com/iot-things-graph/ https://azure.microsoft.com/en-us/services/digital-twins/
 - Kubernetes resource model! - https://github.com/askmeegs/learn-krm
 
 # Decisions
