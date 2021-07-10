@@ -51,15 +51,15 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 
 ## Decisions
 
-https://upmo.com/dev/decisions/
-  - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c)
-  - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
-  - [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS)
-
 [Visualizing technology choices](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
   - https://upmo.com/dev/radar/
   - https://opensource.zalando.com/tech-radar/
   - https://radar.cncf.io/
+
+[Process](https://upmo.com/dev/decisions/)
+  - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c)
+  - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
+  - [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS)
 
 ## Services
 
