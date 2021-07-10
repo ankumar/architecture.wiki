@@ -37,6 +37,8 @@ https://github.com/google/fhir
 https://cloud.google.com/healthcare/docs/concepts/fhir 
 
 - IoT - </>
+  - AWS:
+https://aws.amazon.com/iot-things-graph/
 
 ## Data Models
 
