@@ -21,7 +21,7 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 ---
 1. [The NIST Definition of Cloud Computing](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf)
 
-## Horizontal / Vertical
+## Domains
 
 - Identity - https://openid.net/2016/09/27/the-foundation-of-internet-identity/ | https://openid.net/connect/ 
   - Finance - https://fapi.openid.net/
