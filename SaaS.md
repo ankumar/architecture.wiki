@@ -110,6 +110,7 @@ PlanetScale
 - https://temporal.io/
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.hofstadter.io/
+- https://www.eclipse.org/ditto/index.html 
 
 **Infrastructure:**
 - As Software - https://www.pulumi.com/docs/intro/concepts/
