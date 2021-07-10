@@ -108,8 +108,8 @@ PlanetScale
 **Backend:**
 - https://www.prisma.io/
 - https://temporal.io/
-- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.hofstadter.io/
+- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.eclipse.org/ditto/index.html 
 
 **Infrastructure:**
