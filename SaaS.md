@@ -107,8 +107,6 @@ PlanetScale
 
 ## Open Source
 
-More declarative programming, orchestration, integration models are emerging ... 
-
 **Frontend:**
 - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
 - https://github.com/saasform/saasform
