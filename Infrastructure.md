@@ -14,6 +14,9 @@
  
 # Auth
 
+## APIs
+  * [RBAC](https://puppet.com/docs/pe/2021.2/rbac-api.html)
+
 ## Standards
   * [Difference Between OAuth, OpenID Connect, and SAML](https://www.okta.com/identity-101/whats-the-difference-between-oauth-openid-connect-and-saml/)
   * [OAuth 2 Simplified](https://aaronparecki.com/oauth-2-simplified/)
