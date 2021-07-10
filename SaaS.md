@@ -61,7 +61,7 @@ https://upmo.com/dev/decisions/
   - https://opensource.zalando.com/tech-radar/
   - https://radar.cncf.io/
 
-## Quadrants
+## Services
 
 - **Customers** - https://www.sap.com/products/customer-identity.html
 https://www.loginradius.com/
