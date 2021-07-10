@@ -10,6 +10,24 @@
 
 - **Products** - https://stackshare.io/categories | https://www.producthunt.com/
 
+## Horizontal / Vertical
+
+- Identity - https://openid.net/2016/09/27/the-foundation-of-internet-identity/ | https://openid.net/connect/ 
+
+- Health - http://hl7.org/fhir/ 
+
+1. Azure:
+https://github.com/microsoft/fhir-server 
+https://azure.microsoft.com/en-us/services/azure-api-for-fhir/ 
+
+2. GCP:
+https://github.com/google/fhir 
+https://cloud.google.com/healthcare/docs/concepts/fhir 
+
+- Finance - https://fapi.openid.net/
+
+- IoT - </>
+
 # Open Standards
 
 Circa 2008 on Open Source vs Open Standards [1] & lack of portability between SaaS [2]
@@ -28,24 +46,6 @@ Domain Models:
 
 Service Models:
 - </>
-
-## Horizontal / Vertical
-
-- Identity - https://openid.net/2016/09/27/the-foundation-of-internet-identity/ | https://openid.net/connect/ 
-
-- Health - http://hl7.org/fhir/ 
-
-1. Azure:
-https://github.com/microsoft/fhir-server 
-https://azure.microsoft.com/en-us/services/azure-api-for-fhir/ 
-
-2. GCP:
-https://github.com/google/fhir 
-https://cloud.google.com/healthcare/docs/concepts/fhir 
-
-- Finance - https://fapi.openid.net/
-
-- IoT - </>
 
 # Decisions
 
