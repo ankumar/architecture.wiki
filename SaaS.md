@@ -36,13 +36,9 @@ https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
 https://github.com/google/fhir 
 https://cloud.google.com/healthcare/docs/concepts/fhir 
 
-- IoT - </>
-  - AWS:
-https://aws.amazon.com/iot-things-graph/
-
 ## Data Models
 
-- Things - https://smartdatamodels.org/index.php/new-incubated-data-models/
+- Things - https://smartdatamodels.org/index.php/new-incubated-data-models/ https://aws.amazon.com/iot-things-graph/
 - Kubernetes resource model! - https://github.com/askmeegs/learn-krm
 
 # Decisions
