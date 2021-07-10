@@ -99,7 +99,7 @@ PlanetScale
 
 # Open Source
 
-**Frontend:**
+**"Frontend":**
 - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
 - https://github.com/saasform/saasform
 - https://github.com/saasify-sh/saasify
