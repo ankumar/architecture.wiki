@@ -41,12 +41,8 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 
 ## Data Models
 
-Domain Models:
 - Things - https://smartdatamodels.org/index.php/new-incubated-data-models/
 - Kubernetes resource model! - https://github.com/askmeegs/learn-krm
-
-Service Models:
-- </>
 
 # Decisions
 
