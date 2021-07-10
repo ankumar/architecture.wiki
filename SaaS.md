@@ -15,7 +15,7 @@
   - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
   - [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS)
 
-# Open Standards & Interoperability
+# Open Standards
 
 Circa 2008 on Open Source vs Open Standards [1] & lack of portability between SaaS [2]
 
