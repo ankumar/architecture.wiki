@@ -24,6 +24,7 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 ## Horizontal / Vertical
 
 - Identity - https://openid.net/2016/09/27/the-foundation-of-internet-identity/ | https://openid.net/connect/ 
+  - Finance - https://fapi.openid.net/
 
 - Health - http://hl7.org/fhir/ 
 
@@ -34,8 +35,6 @@ https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
 2. GCP:
 https://github.com/google/fhir 
 https://cloud.google.com/healthcare/docs/concepts/fhir 
-
-- Finance - https://fapi.openid.net/
 
 - IoT - </>
 
