@@ -38,11 +38,11 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 
 - Finance - </>
 
-- Things - </>
+- Things - **there aren't any widely adopted standard**, https://www.fiware.org/about-us/
 
 ## Models
 
-- Things - **there aren't any widely adopted standard**, https://smartdatamodels.org/index.php/new-incubated-data-models/ https://aws.amazon.com/iot-things-graph/ https://azure.microsoft.com/en-us/services/digital-twins/
+- Things - https://smartdatamodels.org/index.php/new-incubated-data-models/ https://aws.amazon.com/iot-things-graph/ https://azure.microsoft.com/en-us/services/digital-twins/
 - Platform - **Kubernetes resource model!**, https://github.com/askmeegs/learn-krm
 
 # Decisions
