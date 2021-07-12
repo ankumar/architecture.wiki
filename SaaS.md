@@ -38,13 +38,14 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 
 - Finance - </>
 
-- Things - **there aren't any widely adopted standard**, https://www.fiware.org/about-us/
+- Things - **there aren't any widely adopted standard**, 
+- https://www.fiware.org/about-us/
+- [Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/)
+- [AWS Things Graph](https://aws.amazon.com/iot-things-graph/)
 
 ## Models
 
-- Things - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) https://aws.amazon.com/iot-things-graph/ 
-
-- [Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/)
+- Things - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
 - Platform - **Kubernetes resource model!**, https://github.com/askmeegs/learn-krm
 
 # Decisions
