@@ -103,6 +103,7 @@ Firebolt
 MariaDB
 Imply
 PlanetScale
+Timescale
 
   - Providers
     - https://www.pulumi.com/docs/intro/cloud-providers/
