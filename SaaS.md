@@ -77,7 +77,8 @@ https://workos.com/
 
 - **Payments** - https://stripe.com/use-cases/saas ...
 
-- **Things** - https://www.mapped.com/
+- **Things** - https://eagle.io/
+https://www.mapped.com/
 https://www.zensors.com/apis ...
 
 - **Cloud** - https://www.pulumi.com/product/
