@@ -39,7 +39,8 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 - Finance - </>
 
 - Things - **there aren't any widely adopted standard**
-  - [SMART SOLUTIONS](https://www.fiware.org/about-us/)
+  - [Digital Twin](https://www.digitaltwinconsortium.org/initiatives/the-definition-of-a-digital-twin.htm)
+  - [Smart Solutions](https://www.fiware.org/about-us/)
   - [Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/)
   - [AWS Things Graph](https://aws.amazon.com/iot-things-graph/)
 
