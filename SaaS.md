@@ -125,4 +125,4 @@ PlanetScale
 - As Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
 - As Platform - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
   - https://github.com/kcp-dev/kcp
-- As "Edge" - https://github.com/FIWARE  
+- As "Edge" - 
