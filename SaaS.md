@@ -38,10 +38,10 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 
 - Finance - </>
 
-- Things - **there aren't any widely adopted standard**, 
-- https://www.fiware.org/about-us/
-- [Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/)
-- [AWS Things Graph](https://aws.amazon.com/iot-things-graph/)
+- Things - **there aren't any widely adopted standard**
+  - [SMART SOLUTIONS](https://www.fiware.org/about-us/)
+  - [Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/)
+  - [AWS Things Graph](https://aws.amazon.com/iot-things-graph/)
 
 ## Models
 
