@@ -41,8 +41,6 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 - Things - **there aren't any widely adopted standard**
   - [Digital Twin](https://www.digitaltwinconsortium.org/initiatives/the-definition-of-a-digital-twin.htm)
   - [Smart Solutions](https://github.com/FIWARE)
-  - [Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/)
-  - [AWS Things Graph](https://aws.amazon.com/iot-things-graph/)
 
 ## Models
 
