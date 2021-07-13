@@ -72,6 +72,13 @@ https://sendgrid.com/ ...
 
 - **Payments** - https://stripe.com/use-cases/saas ...
 
+- **Health** - https://github.com/microsoft/fhir-server 
+https://azure.microsoft.com/en-us/services/azure-api-for-fhir/ ...
+
+  - GCP:
+https://github.com/google/fhir 
+https://cloud.google.com/healthcare/docs/concepts/fhir 
+
 - **Things** - https://eagle.io/
 https://www.mapped.com/
 https://www.zensors.com/
