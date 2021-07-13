@@ -39,7 +39,7 @@ https://cloud.google.com/healthcare/docs/concepts/fhir
 - Finance - </>
 
 - Things - **there aren't any widely adopted standard**
-  - [A uniform metadata schema for buildings](https://brickschema.org/)
+  - [A uniform metadata schema for Buildings](https://brickschema.org/)
   - [Digital Twin](https://www.digitaltwinconsortium.org/initiatives/the-definition-of-a-digital-twin.htm)
   - [Smart Solutions](https://github.com/FIWARE)
 
