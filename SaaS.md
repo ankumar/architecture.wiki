@@ -13,13 +13,15 @@
 
 # Open Standards
 
+1. [The NIST Definition of Cloud Computing](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf)
+
+---
+
 Circa 2008 on Open Source vs Open Standards [1] & lack of portability between SaaS [2]
 
 1. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
 2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
 
----
-1. [The NIST Definition of Cloud Computing](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf)
 
 ## Domains
 
