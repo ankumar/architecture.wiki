@@ -30,14 +30,6 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 
 - Health - http://hl7.org/fhir/ 
 
-  - Azure:
-https://github.com/microsoft/fhir-server 
-https://azure.microsoft.com/en-us/services/azure-api-for-fhir/ 
-
-  - GCP:
-https://github.com/google/fhir 
-https://cloud.google.com/healthcare/docs/concepts/fhir 
-
 - Finance - </>
 
 - Things - **there aren't any widely adopted standard**
