@@ -79,7 +79,7 @@ https://sendgrid.com/ ...
 
 - **Things** - https://eagle.io/
 https://www.mapped.com/
-https://www.zensors.com/apis
+https://www.zensors.com/
 [Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/)
 [AWS Things Graph](https://aws.amazon.com/iot-things-graph/) ...
 
