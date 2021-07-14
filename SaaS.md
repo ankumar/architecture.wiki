@@ -41,7 +41,7 @@ Software as a Service (SaaS)** - The capability provided to the consumer is to u
 ## Models
 
 - Things - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
-- Platform - **Kubernetes resource model!**, https://github.com/askmeegs/learn-krm
+- Platform - **Kubernetes resource model!**
 
 # Open Source
 
@@ -65,8 +65,10 @@ Software as a Service (SaaS)** - The capability provided to the consumer is to u
 **Infrastructure:**
 - As Software - https://www.pulumi.com/docs/intro/concepts/
 - As Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
-- As Platform - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
-  - https://github.com/kcp-dev/kcp
+- As Platform
+  - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
+    - https://github.com/kcp-dev/kcp
+  - https://github.com/askmeegs/learn-krm
 - As "Edge" - 
 
 # Products
