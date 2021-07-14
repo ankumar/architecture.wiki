@@ -58,6 +58,8 @@ Software as a Service (SaaS)** - The capability provided to the consumer is to u
 - https://www.hofstadter.io/
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 - https://www.eclipse.org/ditto/index.html 
+- https://github.com/microsoft/fhir-server
+- https://github.com/google/fhir
 
 **Infrastructure:**
 - As Software - https://www.pulumi.com/docs/intro/concepts/
@@ -83,8 +85,8 @@ https://sendgrid.com/ ...
 
 - **Payments** - https://stripe.com/use-cases/saas ...
 
-- **Health** - https://azure.microsoft.com/en-us/services/azure-api-for-fhir/ (https://github.com/microsoft/fhir-server)
-https://cloud.google.com/healthcare/docs/concepts/fhir (https://github.com/google/fhir) ...
+- **Health** - https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
+https://cloud.google.com/healthcare/docs/concepts/fhir ...
 
 - **Things** - https://eagle.io/
 https://www.mapped.com/
