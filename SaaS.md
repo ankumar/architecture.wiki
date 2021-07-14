@@ -36,7 +36,7 @@ Software as a Service (SaaS)** - The capability provided to the consumer is to u
 
 - Things - **there aren't any widely adopted standard**
   - [Digital Twin](https://www.digitaltwinconsortium.org/initiatives/the-definition-of-a-digital-twin.htm)
-  - Smart Buildings - - [A uniform metadata schema for Buildings](https://brickschema.org/) https://github.com/Azure/opendigitaltwins-building
+  - Smart Buildings - [A uniform metadata schema for Buildings](https://brickschema.org/) | https://github.com/Azure/opendigitaltwins-building
   - [Smart Solutions](https://github.com/FIWARE)
 
 ## Models
