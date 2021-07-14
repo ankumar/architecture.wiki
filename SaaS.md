@@ -44,6 +44,28 @@ Software as a Service (SaaS)** - The capability provided to the consumer is to u
 - Things - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
 - Platform - **Kubernetes resource model!**, https://github.com/askmeegs/learn-krm
 
+# Open Source
+
+**"Frontend":**
+- https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
+- https://github.com/saasform/saasform
+- https://github.com/saasify-sh/saasify
+- https://www.onegraph.com/
+ 
+**Backend:**
+- https://www.prisma.io/
+- https://temporal.io/
+- https://www.hofstadter.io/
+- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
+- https://www.eclipse.org/ditto/index.html 
+
+**Infrastructure:**
+- As Software - https://www.pulumi.com/docs/intro/concepts/
+- As Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
+- As Platform - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
+  - https://github.com/kcp-dev/kcp
+- As "Edge" - 
+
 # Services
 
 - **Customers** - https://www.sap.com/products/customer-identity.html
@@ -108,25 +130,3 @@ Timescale
   - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c)
   - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
   - [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS)
-
-# Open Source
-
-**"Frontend":**
-- https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
-- https://github.com/saasform/saasform
-- https://github.com/saasify-sh/saasify
-- https://www.onegraph.com/
- 
-**Backend:**
-- https://www.prisma.io/
-- https://temporal.io/
-- https://www.hofstadter.io/
-- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
-- https://www.eclipse.org/ditto/index.html 
-
-**Infrastructure:**
-- As Software - https://www.pulumi.com/docs/intro/concepts/
-- As Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
-- As Platform - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
-  - https://github.com/kcp-dev/kcp
-- As "Edge" - 
