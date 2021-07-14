@@ -18,14 +18,6 @@ Software as a Service (SaaS) - The capability provided to the consumer is to use
 
 1. [The NIST Definition of Cloud Computing](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf)
 
----
-
-Circa 2008 on Open Source vs Open Standards [1] & lack of portability between SaaS [2]
-
-1. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
-2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
-
-
 ## Domains
 
 - Identity - [When the internet was built it, wasn’t built with essential piece of plumbing, that’s identity](https://openid.net/2016/09/27/the-foundation-of-internet-identity/) -> https://openid.net/connect/ 
