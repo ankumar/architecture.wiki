@@ -36,8 +36,7 @@ Software as a Service (SaaS)** - The capability provided to the consumer is to u
 
 - Things - **there aren't any widely adopted standard**
   - [Digital Twin](https://www.digitaltwinconsortium.org/initiatives/the-definition-of-a-digital-twin.htm)
-  - Smart Buildings - [A uniform metadata schema for Buildings](https://brickschema.org/) | https://github.com/Azure/opendigitaltwins-building
-  - [Smart Solutions](https://github.com/FIWARE)
+  - Smart Buildings - [A uniform metadata schema for Buildings](https://brickschema.org/) 
 
 ## Models
 
@@ -60,6 +59,8 @@ Software as a Service (SaaS)** - The capability provided to the consumer is to u
 - https://www.eclipse.org/ditto/index.html 
 - https://github.com/microsoft/fhir-server
 - https://github.com/google/fhir
+- https://github.com/Azure/opendigitaltwins-building
+- https://github.com/FIWARE
 
 **Infrastructure:**
 - As Software - https://www.pulumi.com/docs/intro/concepts/
