@@ -66,7 +66,7 @@ Software as a Service (SaaS)** - The capability provided to the consumer is to u
   - https://github.com/kcp-dev/kcp
 - As "Edge" - 
 
-# Services
+# Products
 
 - **Customers** - https://www.sap.com/products/customer-identity.html
 https://www.loginradius.com/
