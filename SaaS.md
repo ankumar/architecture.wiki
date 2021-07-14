@@ -39,7 +39,7 @@ Software as a Service (SaaS)** - The capability provided to the consumer is to u
   - [A uniform metadata schema for Buildings](https://brickschema.org/) 
   - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
 
-- Platforms - **Kubernetes resource model!**
+- Platform - **Kubernetes resource model!**
 
 # Open Source
 
