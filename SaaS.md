@@ -33,9 +33,8 @@ Circa 2008 on Open Source vs Open Standards [1] & lack of portability between S
 - Finance - </>
 
 - Things - **there aren't any widely adopted standard**
-  - [A uniform metadata schema for Buildings](https://brickschema.org/) 
+  - [A uniform metadata schema for Buildings](https://brickschema.org/) https://github.com/Azure/opendigitaltwins-building
   - [Digital Twin](https://www.digitaltwinconsortium.org/initiatives/the-definition-of-a-digital-twin.htm)
-    - https://github.com/Azure/opendigitaltwins-building
   - [Smart Solutions](https://github.com/FIWARE)
 
 ## Models
