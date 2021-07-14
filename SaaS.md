@@ -1,10 +1,8 @@
 # Perspectives
 
 > Open Source vs Open Standards - Which one is more important open source or open standards? According to Opera Software's CEO Jon S. von Tetzchner it's open standards. A lot of people seem to agree:
-
-"open standards ARE more important than the licensing of an individual piece of software. Who cares what license the software someone uses is, as long as its always possible to replace it, and freely compete, which a free and open standard ensures."
-
-I disagree and I'm starting to feel like a lone voice here, maybe I'm wrong? Well let's go through my reasoning. I happen to agree with Bob Suter that "the easy availability of software can accelerate the adoption of a standard" and that adoption makes something a standard or not. For me, the fastest way of achieving such adoption is through providing an operational means of implementing an open standard - which means open source. So in my view, if you want portability you will need BOTH open standards AND open source. BOTH are important.
+> "open standards ARE more important than the licensing of an individual piece of software. Who cares what license the software someone uses is, as long as its always possible to replace it, and freely compete, which a free and open standard ensures."
+> I disagree and I'm starting to feel like a lone voice here, maybe I'm wrong? Well let's go through my reasoning. I happen to agree with Bob Suter that "the easy availability of software can accelerate the adoption of a standard" and that adoption makes something a standard or not. For me, the fastest way of achieving such adoption is through providing an operational means of implementing an open standard - which means open source. So in my view, if you want portability you will need BOTH open standards AND open source. BOTH are important.
 > Circa 2008 on Open Source vs Open Standards [1] & lack of portability between SaaS [2]
 > 1. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
 > 2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
