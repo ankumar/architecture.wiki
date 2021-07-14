@@ -27,7 +27,8 @@ Software as a Service (SaaS)** - The capability provided to the consumer is to u
 
 ## Domains / Models
 
-- Identity - [When the internet was built it, wasn’t built with essential piece of plumbing, that’s identity](https://openid.net/2016/09/27/the-foundation-of-internet-identity/) -> https://openid.net/connect/ 
+- Identity - [When the internet was built it, wasn’t built with essential piece of plumbing, that’s identity](https://openid.net/2016/09/27/the-foundation-of-internet-identity/)
+  - OIDC - https://openid.net/connect/ 
   - Finance - https://fapi.openid.net/
 
 - Health - http://hl7.org/fhir/ 
