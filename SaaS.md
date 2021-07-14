@@ -25,7 +25,7 @@ Software as a Service (SaaS)** - The capability provided to the consumer is to u
 
 1. [The NIST Definition of Cloud Computing](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf)
 
-## Domains
+## Domains / Models
 
 - Identity - [When the internet was built it, wasn’t built with essential piece of plumbing, that’s identity](https://openid.net/2016/09/27/the-foundation-of-internet-identity/) -> https://openid.net/connect/ 
   - Finance - https://fapi.openid.net/
@@ -37,11 +37,9 @@ Software as a Service (SaaS)** - The capability provided to the consumer is to u
 - Things - **there aren't any widely adopted standard**
   - [Digital Twin](https://www.digitaltwinconsortium.org/initiatives/the-definition-of-a-digital-twin.htm)
   - [A uniform metadata schema for Buildings](https://brickschema.org/) 
+  - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
 
-## Models
-
-- Things - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
-- Platform - **Kubernetes resource model!**
+- Platforms - **Kubernetes resource model!**
 
 # Open Source
 
