@@ -15,9 +15,7 @@
 
 - **Community** - https://github.com/saas-community/saas-links
 
-- [APIs](https://www.api.expert/collection/enterprise-it)
-
-- **Products** - https://stackshare.io/categories | https://www.producthunt.com/
+- **Products** - [APIs](https://www.api.expert/collection/enterprise-it) | https://stackshare.io/categories | https://www.producthunt.com/
 
 # Open Standards
 
