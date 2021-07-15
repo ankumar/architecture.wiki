@@ -116,6 +116,8 @@ https://github.com/OAI/OpenAPI-Specification
         * Reliability
         * Performance and cost optimization
 
+      4.[IBM](https://www.ibm.com/cloud/architecture/architectures)
+
     * On GitHub
         * Systems:
           * [Systems and failure reading list](https://github.com/lorin/systems-reading)
