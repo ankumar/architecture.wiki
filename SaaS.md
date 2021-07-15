@@ -81,6 +81,8 @@ https://workos.com/
 ...
 
 - **Auth** - http://www.authzed.com ...
+  - Providers:
+    - https://en.wikipedia.org/wiki/List_of_OAuth_providers
 
 - **Communications** - https://www.twilio.com/iot 
 https://sendgrid.com/ ...
@@ -119,7 +121,7 @@ Imply
 PlanetScale
 Timescale
 
-  - Providers
+  - Providers:
     - https://www.pulumi.com/docs/intro/cloud-providers/
 
 # Decisions
