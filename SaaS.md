@@ -80,7 +80,7 @@ https://workos.com/
 
 - **Auth** - http://www.authzed.com ...
   - Providers:
-    - https://en.wikipedia.org/wiki/List_of_OAuth_providers
+    - https://en.wikipedia.org/wiki/List_of_OAuth_providers (https://oauth.io/)
 
 - **Communications** - https://www.twilio.com/iot 
 https://sendgrid.com/ ...
