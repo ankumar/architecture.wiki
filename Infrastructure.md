@@ -17,11 +17,6 @@
 ## APIs
   * [RBAC](https://puppet.com/docs/pe/2021.2/rbac-api.html)
 
-## Standards
-  * [Difference Between OAuth, OpenID Connect, and SAML](https://www.okta.com/identity-101/whats-the-difference-between-oauth-openid-connect-and-saml/)
-  * [OAuth 2 Simplified](https://aaronparecki.com/oauth-2-simplified/)
-  * [OAuth 2.0 Flows (Simplified)](https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a)
-
 ## Identity Platforms
   * [AWS Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/)
