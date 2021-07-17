@@ -16,6 +16,8 @@
  
 # Auth
 
+* [Zanzibar-based implementations](https://authzed.com/blog/zanzibar-implementations/)
+
 ## Identity Platforms
   * [AWS Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/)
