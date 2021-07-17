@@ -129,6 +129,6 @@ Timescale
   - Cloud Native - https://radar.cncf.io/
 
 [Process - Decision Records](https://upmo.com/dev/decisions/)
-  - **Architecture**: [Architecture Kata](https://github.com/team7katas/sysopsquad)
-  - **Tech Stack**: [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
-  - **Lists**: [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
+  - **Architecture** - [Architecture Kata](https://github.com/team7katas/sysopsquad)
+  - **Tech Stack** - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
+  - **Lists** - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
