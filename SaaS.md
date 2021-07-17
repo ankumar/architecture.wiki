@@ -80,7 +80,7 @@ https://workos.com/
 
 - **Auth** - https://www.ory.sh/ http://www.authzed.com ...
   - Providers:
-    - https://oauth.io/
+    - https://oauth.io/ (120+ OAuth provider)
 
 - **Communications** - https://www.twilio.com/iot 
 https://sendgrid.com/ ...
