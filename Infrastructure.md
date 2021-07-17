@@ -16,8 +16,6 @@
  
 # Auth
 
-* [Zanzibar-based implementations](https://authzed.com/blog/zanzibar-implementations/)
-
 ## Identity Platforms
   * [AWS Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/)
@@ -87,11 +85,14 @@
 - [What is SaaS?](https://www.oracle.com/applications/what-is-saas/)
 - [Okta Identity 101](https://www.okta.com/identity-101/)
   - Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
+- [Authorization FAQ](https://docs.authzed.com/concepts/authz)
 - [Implementing OpenID Connect and OAuth 2.0 – Tips from the Trenches - Dominick Baier](https://www.youtube.com/watch?v=QpkVnB-N20c)
   - [OAuth 2 Simplified](https://aaronparecki.com/oauth-2-simplified/)
   - [OAuth 2.0 Flows (Simplified)](https://dev.to/hem/oauth-2-0-flows-explained-in-gifs-2o7a)
   - [OpenID Connect](https://developer.yahoo.com/oauth2/guide/openid_connect/#key-concepts)
   - [OpenID Connect - id_token, what they are, how they work](https://www.youtube.com/watch?v=3u1el6f6mdE)
   - [Difference Between OAuth, OpenID Connect, and SAML](https://www.okta.com/identity-101/whats-the-difference-between-oauth-openid-connect-and-saml/)
+  - [Zanzibar-based implementations](https://authzed.com/blog/zanzibar-implementations/)
+
 
 
