@@ -25,20 +25,20 @@
 
 ## Domains / Models
 
-- Identity - [When the internet was built it, wasn’t built with essential piece of plumbing, that’s identity](https://openid.net/2016/09/27/the-foundation-of-internet-identity/)
+- **Identity** - [When the internet was built it, wasn’t built with essential piece of plumbing, that’s identity](https://openid.net/2016/09/27/the-foundation-of-internet-identity/)
   - Connect - https://openid.net/connect/ (https://en.wikipedia.org/wiki/List_of_OAuth_providers)
   - Finance - https://fapi.openid.net/
 
-- Health - http://hl7.org/fhir/ 
+- **Health** - http://hl7.org/fhir/ 
 
-- Finance - </>
+- **Finance** - </>
 
-- Things - **there aren't any widely adopted standard**
+- **Things** - **there aren't any widely adopted standard**
   - [Digital Twin](https://www.digitaltwinconsortium.org/initiatives/the-definition-of-a-digital-twin.htm)
   - [A uniform metadata schema for Buildings](https://brickschema.org/) 
   - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
 
-- Platform - **Kubernetes resource model!**
+- **Platform** - **Kubernetes resource model!**
 
 # Open Source
 
@@ -129,6 +129,6 @@ Timescale
   - Cloud Native - https://radar.cncf.io/
 
 [Process - Decision Records](https://upmo.com/dev/decisions/)
-  - Architecture: [Architecture Kata](https://github.com/team7katas/sysopsquad)
-  - Tech Stack: [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
-  - Lists: [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
+  - **Architecture**: [Architecture Kata](https://github.com/team7katas/sysopsquad)
+  - **Tech Stack**: [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
+  - **Lists**: [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
