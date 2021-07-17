@@ -23,8 +23,7 @@
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/)
   * [Google Cloud](https://cloud.google.com/identity-platform)
   * [Okta / Auth0](https://auth0.com/intro-to-iam/)
-  * [AuthZ Services](https://docs.authzed.com/) 
-
+ 
 ## Open Source
   * https://github.com/uc-cdis/fence   
   * https://www.authorizon.com/ 
