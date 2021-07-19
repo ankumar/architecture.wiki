@@ -26,7 +26,7 @@
 ## Domains / Models
 
 - **Identity** - [When the internet was built it, wasn’t built with essential piece of plumbing, that’s identity](https://openid.net/2016/09/27/the-foundation-of-internet-identity/)
-  - Connect - https://openid.net/connect/ (https://en.wikipedia.org/wiki/List_of_OAuth_providers)
+  - OpenID Connect - https://openid.net/connect/ (https://en.wikipedia.org/wiki/List_of_OAuth_providers)
   - Finance - https://fapi.openid.net/
 
 - **Health** - http://hl7.org/fhir/ 
