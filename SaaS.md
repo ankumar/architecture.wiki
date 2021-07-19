@@ -38,7 +38,7 @@
   - [A uniform metadata schema for Buildings](https://brickschema.org/) 
   - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
 
-- **Platform** - **Kubernetes resource model!**
+- **Platform** - [Kubernetes resource model!](https://twitter.com/kelseyhightower/status/935252923721793536?lang=en)
 
 # Open Source
 
