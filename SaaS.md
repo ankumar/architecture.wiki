@@ -38,8 +38,7 @@
   - [A uniform metadata schema for Buildings](https://brickschema.org/) 
   - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
 
-- **Platform** - [Kubernetes resource model!](https://twitter.com/kelseyhightower/status/935252923721793536?lang=en)
-
+- **Platform** - **Kubernetes resource model!**
 # Open Source
 
 **"Frontend":**
@@ -63,6 +62,7 @@
 - As Software - https://www.pulumi.com/docs/intro/concepts/
 - As Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
 - As Platform
+  - https://twitter.com/kelseyhightower/status/935252923721793536?lang=en
   - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
     - https://github.com/kcp-dev/kcp
   - https://github.com/askmeegs/learn-krm
