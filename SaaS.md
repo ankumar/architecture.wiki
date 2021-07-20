@@ -70,12 +70,12 @@
 
 # Products
 
-- **Customers** - https://www.sap.com/products/customer-identity.html
-https://www.loginradius.com/
-https://www.okta.com/
-https://heap.io/
-https://www.rocketlane.com/
-https://workos.com/
+- **Customers** - https://www.sap.com/products/customer-identity.html |
+https://www.loginradius.com/ |
+https://www.okta.com/ |
+https://heap.io/ |
+https://www.rocketlane.com/ |
+https://workos.com/ |
 ...
 
 - **Auth** - https://docs.microsoft.com/en-us/azure/active-directory/develop/ | https://www.ory.sh/ | http://www.authzed.com ...
@@ -90,10 +90,10 @@ https://sendgrid.com/ ...
 - **Health** - https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
 https://cloud.google.com/healthcare/docs/concepts/fhir ...
 
-- **Things** - https://eagle.io/
-https://www.mapped.com/
-https://www.zensors.com/
-[Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/)
+- **Things** - https://eagle.io/ |
+https://www.mapped.com/ |
+https://www.zensors.com/ |
+[Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/) | 
 [AWS Things Graph](https://aws.amazon.com/iot-things-graph/) ...
 
 - **Cloud** - https://www.pulumi.com/product/
