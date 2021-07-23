@@ -117,7 +117,7 @@ Databricks
   - Next-Gen ORM  - https://www.prisma.io/
   - High Code Framework based on CUE - https://www.hofstadter.io/
 
-3. Functions
+3. Serverless
   
 
 ## Infrastructure
