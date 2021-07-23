@@ -17,26 +17,6 @@
 
 - **Products** - https://stackshare.io/categories | https://www.producthunt.com/ | [APIs](https://www.api.expert/collection/enterprise-it) | 
 
-# Open Standards
-
-
-
-## Domains / Models
-
-- **Identity** - [When the internet was built it, wasn’t built with essential piece of plumbing, that’s identity](https://openid.net/2016/09/27/the-foundation-of-internet-identity/)
-  - OpenID Connect - https://openid.net/connect/ (https://en.wikipedia.org/wiki/List_of_OAuth_providers)
-  - Finance - https://fapi.openid.net/
-
-- **Health** - http://hl7.org/fhir/ 
-
-- **Finance** - </>
-
-- **Things** - **there aren't any widely adopted standard**
-  - [Digital Twin](https://www.digitaltwinconsortium.org/initiatives/the-definition-of-a-digital-twin.htm)
-  - [A uniform metadata schema for Buildings](https://brickschema.org/) 
-  - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
-
-- **Platform** - **Kubernetes Resource Model**
 # Build
 **"Frontend":**
 - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
@@ -45,15 +25,26 @@
 - https://www.onegraph.com/
  
 **Backend development:**
-1. Domain Model 
+1. Domains / Models
 
-- Health:
+- **Finance** - </>
+
+- **Health** - http://hl7.org/fhir/ 
   - https://github.com/microsoft/fhir-server
   - https://github.com/google/fhir
-- Things:
-  - https://github.com/Azure/opendigitaltwins-building
-  - https://github.com/FIWARE
-  - https://www.eclipse.org/ditto/index.html 
+
+- **Things** - **there aren't any widely adopted standard**
+  
+  - [Digital Twin](https://www.digitaltwinconsortium.org/initiatives/the-definition-of-a-digital-twin.htm)
+    - https://www.eclipse.org/ditto/index.html 
+  - [A uniform metadata schema for Buildings](https://brickschema.org/) 
+    - https://github.com/Azure/opendigitaltwins-building
+  - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
+    - https://github.com/FIWARE
+ 
+- **Identity** - [When the internet was built it, wasn’t built with essential piece of plumbing, that’s identity](https://openid.net/2016/09/27/the-foundation-of-internet-identity/)
+  - OpenID Connect - https://openid.net/connect/ (https://en.wikipedia.org/wiki/List_of_OAuth_providers)
+  - Finance - https://fapi.openid.net/
 
 2. Data Model 
 
@@ -67,7 +58,7 @@
 **Infrastructure:**
 - As Software - https://www.pulumi.com/docs/intro/concepts/
 - As Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
-- As Platform
+- As Platform - **Kubernetes Resource Model**
   - https://twitter.com/kelseyhightower/status/935252923721793536?lang=en
   - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
     - https://github.com/kcp-dev/kcp
