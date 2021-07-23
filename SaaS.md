@@ -61,6 +61,18 @@
   - https://github.com/askmeegs/learn-krm
 - As "Edge" - 
 
+# Decisions
+
+[Visualizing technology choices - Tech Radar](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
+  - **Services** - https://upmo.com/dev/radar/ | https://storage.googleapis.com/wf-techradar-prod/index.html | https://opensource.zalando.com/tech-radar/
+  - **Cloud Native** - https://radar.cncf.io/
+
+[Process - Decision Records](https://upmo.com/dev/decisions/)
+  - **Architecture** - [Architecture Kata](https://github.com/team7katas/sysopsquad)
+    - [UK GOV, Her Majesty's Prisons & Probation Service (HMPPS)](https://github.com/ministryofjustice/hmpps-architecture-as-code)
+  - **Tech Stack** - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
+  - **Lists** - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
+
 # Products
 
 - **Customers** - https://www.sap.com/products/customer-identity.html |
@@ -115,14 +127,3 @@ Databricks
   - Providers:
     - https://www.pulumi.com/docs/intro/cloud-providers/
 
-# Decisions
-
-[Visualizing technology choices - Tech Radar](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
-  - **Services** - https://upmo.com/dev/radar/ | https://storage.googleapis.com/wf-techradar-prod/index.html | https://opensource.zalando.com/tech-radar/
-  - **Cloud Native** - https://radar.cncf.io/
-
-[Process - Decision Records](https://upmo.com/dev/decisions/)
-  - **Architecture** - [Architecture Kata](https://github.com/team7katas/sysopsquad)
-    - [UK GOV, Her Majesty's Prisons & Probation Service (HMPPS)](https://github.com/ministryofjustice/hmpps-architecture-as-code)
-  - **Tech Stack** - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
-  - **Lists** - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
