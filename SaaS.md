@@ -39,8 +39,7 @@
   - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
 
 - **Platform** - **Kubernetes Resource Model**
-# Open Source
-
+# Build
 **"Frontend":**
 - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
 - https://github.com/saasform/saasform
@@ -48,15 +47,21 @@
 - https://www.onegraph.com/
  
 **Backend:**
-- https://www.prisma.io/
-- https://temporal.io/
-- https://www.hofstadter.io/
-- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
+1. Domain Model - 
 - https://www.eclipse.org/ditto/index.html 
 - https://github.com/microsoft/fhir-server
 - https://github.com/google/fhir
 - https://github.com/Azure/opendigitaltwins-building
 - https://github.com/FIWARE
+
+1. Data Model - Define the model
+- https://www.prisma.io/
+- https://www.hofstadter.io/
+
+1. Functions
+- https://temporal.io/
+- https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
+
 
 **Infrastructure:**
 - As Software - https://www.pulumi.com/docs/intro/concepts/
