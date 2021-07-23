@@ -47,12 +47,15 @@
 - https://www.onegraph.com/
  
 **Backend:**
-1. Domain Model - 
-- https://www.eclipse.org/ditto/index.html 
+1. Domain Model 
+
+Health:
 - https://github.com/microsoft/fhir-server
 - https://github.com/google/fhir
+Things:
 - https://github.com/Azure/opendigitaltwins-building
 - https://github.com/FIWARE
+- https://www.eclipse.org/ditto/index.html 
 
 2. Data Model - Define the model
 - https://www.prisma.io/
