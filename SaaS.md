@@ -17,6 +17,61 @@
 
 - **Products** - https://stackshare.io/categories | https://www.producthunt.com/ | [APIs](https://www.api.expert/collection/enterprise-it) | 
 
+# Products
+
+- **Customers** - https://www.sap.com/products/customer-identity.html |
+https://www.loginradius.com/ |
+https://www.okta.com/ |
+https://heap.io/ |
+https://www.rocketlane.com/ |
+https://workos.com/ |
+...
+
+- **Auth** - https://docs.microsoft.com/en-us/azure/active-directory/develop/ | https://www.ory.sh/ | http://www.authzed.com ...
+  - Providers:
+    - https://oauth.io/ (120+ OAuth provider)
+
+- **Communications** - https://www.twilio.com/iot 
+https://sendgrid.com/ ...
+
+- **Finance** - https://stripe.com/use-cases/saas https://plaid.com/ ...
+
+- **Health** - https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
+https://cloud.google.com/healthcare/docs/concepts/fhir ...
+
+- **Things** - https://eagle.io/ |
+https://www.mapped.com/ |
+https://www.zensors.com/ |
+[Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/) | 
+[AWS Things Graph](https://aws.amazon.com/iot-things-graph/) ...
+
+- **Cloud** - https://www.pulumi.com/product/
+
+  - Cloud Applications - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html)
+  
+  - Compute, Containers, Storage & Database - [Oracle Cloud Infrastructure](https://docs.oracle.com/en-us/iaas/Content/home.htm)
+AWS
+Azure
+Google Cloud
+...
+ 
+  - Database - https://cloudwars.co/cloud-database-report/
+Databricks 
+| Redis Labs
+| Neo4j
+| Cockroach Labs
+| Couchbase
+| DataStax
+| Firebolt
+| MariaDB
+| Imply
+| PlanetScale
+| Timescale
+| 
+  - Providers:
+    - https://www.pulumi.com/docs/intro/cloud-providers/
+
+
 # Decisions
 
 [Visualizing technology choices - Tech Radar](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
@@ -72,57 +127,4 @@
   - https://github.com/askmeegs/learn-krm
 - As "Edge" - 
 
-# Products
-
-- **Customers** - https://www.sap.com/products/customer-identity.html |
-https://www.loginradius.com/ |
-https://www.okta.com/ |
-https://heap.io/ |
-https://www.rocketlane.com/ |
-https://workos.com/ |
-...
-
-- **Auth** - https://docs.microsoft.com/en-us/azure/active-directory/develop/ | https://www.ory.sh/ | http://www.authzed.com ...
-  - Providers:
-    - https://oauth.io/ (120+ OAuth provider)
-
-- **Communications** - https://www.twilio.com/iot 
-https://sendgrid.com/ ...
-
-- **Finance** - https://stripe.com/use-cases/saas https://plaid.com/ ...
-
-- **Health** - https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
-https://cloud.google.com/healthcare/docs/concepts/fhir ...
-
-- **Things** - https://eagle.io/ |
-https://www.mapped.com/ |
-https://www.zensors.com/ |
-[Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/) | 
-[AWS Things Graph](https://aws.amazon.com/iot-things-graph/) ...
-
-- **Cloud** - https://www.pulumi.com/product/
-
-  - Cloud Applications - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html)
-  
-  - Compute, Containers, Storage & Database - [Oracle Cloud Infrastructure](https://docs.oracle.com/en-us/iaas/Content/home.htm)
-AWS
-Azure
-Google Cloud
-...
- 
-  - Database - https://cloudwars.co/cloud-database-report/
-Databricks 
-| Redis Labs
-| Neo4j
-| Cockroach Labs
-| Couchbase
-| DataStax
-| Firebolt
-| MariaDB
-| Imply
-| PlanetScale
-| Timescale
-| 
-  - Providers:
-    - https://www.pulumi.com/docs/intro/cloud-providers/
 
