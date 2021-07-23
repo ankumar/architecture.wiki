@@ -118,7 +118,6 @@ Databricks
 
 3. Functions
   - https://temporal.io/
-  - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 
 ## Infrastructure
 - As Software - https://www.pulumi.com/docs/intro/concepts/
