@@ -57,14 +57,14 @@
   - https://github.com/FIWARE
   - https://www.eclipse.org/ditto/index.html 
 
-2. Data Model - Define the model
-Next-Gen ORM  - https://www.prisma.io/
-High Code Framework based on CUE - https://www.hofstadter.io/
+2. Data Model 
+
+- High Code Framework based on CUE - https://www.hofstadter.io/
+- Next-Gen ORM  - https://www.prisma.io/
 
 3. Functions
   - https://temporal.io/
   - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
-
 
 **Infrastructure:**
 - As Software - https://www.pulumi.com/docs/intro/concepts/
