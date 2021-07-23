@@ -54,7 +54,7 @@
   - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
     - https://github.com/FIWARE
  
-- Generators 
+- *Code Generators* 
   - High Code Framework based on CUE - https://www.hofstadter.io/
   - Next-Gen ORM  - https://www.prisma.io/
 
