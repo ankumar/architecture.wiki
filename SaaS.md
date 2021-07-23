@@ -117,9 +117,7 @@ Databricks
   - Next-Gen ORM  - https://www.prisma.io/
   - High Code Framework based on CUE - https://www.hofstadter.io/
 
-3. Serverless
   
-
 ## Infrastructure
 - As Software - https://www.pulumi.com/docs/intro/concepts/
 - As Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
