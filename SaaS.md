@@ -109,8 +109,8 @@ Databricks
     - https://github.com/FIWARE
  
 - **Code Generators** 
-  - High Code Framework based on CUE - https://www.hofstadter.io/
   - Next-Gen ORM  - https://www.prisma.io/
+  - High Code Framework based on CUE - https://www.hofstadter.io/
 
 3. Functions
   - https://temporal.io/
