@@ -58,8 +58,8 @@
   - https://www.eclipse.org/ditto/index.html 
 
 2. Data Model - Define the model
-  - https://www.prisma.io/
-  - https://www.hofstadter.io/
+Next-Gen ORM  - https://www.prisma.io/
+High Code Framework based on CUE - https://www.hofstadter.io/
 
 3. Functions
   - https://temporal.io/
