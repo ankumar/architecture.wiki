@@ -73,6 +73,7 @@ Databricks
       - https://retool.com/
       - https://www.onegraph.com/
       - https://wso2.com/choreo/
+      - https://temporal.io/
 
 # Build
 
@@ -117,7 +118,7 @@ Databricks
   - High Code Framework based on CUE - https://www.hofstadter.io/
 
 3. Functions
-  - https://temporal.io/
+  
 
 ## Infrastructure
 - As Software - https://www.pulumi.com/docs/intro/concepts/
