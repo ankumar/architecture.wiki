@@ -96,8 +96,6 @@ Databricks
  
 ## Backend
 
-1. Domains / Models
-
 - **Finance** - </>
 
 - **Health** - http://hl7.org/fhir/ 
