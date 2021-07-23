@@ -71,7 +71,7 @@ Databricks
 
 # Build
 
-**Decisions:**
+##Decisions
 
 [Visualizing technology choices - Tech Radar](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
   - **Services** - https://upmo.com/dev/radar/ | https://storage.googleapis.com/wf-techradar-prod/index.html | https://opensource.zalando.com/tech-radar/
@@ -83,13 +83,13 @@ Databricks
   - **Tech Stack** - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
   - **Lists** - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
 
-**"Frontend":**
+##Frontend
 - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
 - https://github.com/saasform/saasform
 - https://github.com/saasify-sh/saasify
 - https://www.onegraph.com/
  
-**Backend development:**
+##Backend
 
 1. Domains / Models
 
@@ -116,7 +116,7 @@ Databricks
   - https://temporal.io/
   - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 
-**Infrastructure:**
+##Infrastructure
 - As Software - https://www.pulumi.com/docs/intro/concepts/
 - As Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
 - As Platform - **Kubernetes Resource Model**
