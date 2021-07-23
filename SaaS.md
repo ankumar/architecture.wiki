@@ -54,11 +54,11 @@
 - https://github.com/Azure/opendigitaltwins-building
 - https://github.com/FIWARE
 
-1. Data Model - Define the model
+2. Data Model - Define the model
 - https://www.prisma.io/
 - https://www.hofstadter.io/
 
-1. Functions
+3. Functions
 - https://temporal.io/
 - https://wso2.com/choreo/blogs/wso2-choreo-a-platform-for-innovation/
 
