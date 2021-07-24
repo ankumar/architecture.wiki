@@ -69,11 +69,11 @@ Databricks
     - Providers:
       - https://www.pulumi.com/docs/intro/cloud-providers/
 
-    - Development:
-      - https://retool.com/
-      - https://www.onegraph.com/
-      - https://wso2.com/choreo/
-      - https://temporal.io/
+  - **Development** - 
+    - https://retool.com/
+    - https://www.onegraph.com/
+    - https://wso2.com/choreo/
+    - https://temporal.io/
 
 # Build
 
