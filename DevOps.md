@@ -78,9 +78,6 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 * Status pages
   * status.[ dev.azure | gitlab | gitpod | aws.amazon | cloud.google ].com  
 
-* Cloud
-  * https://cloud.google.com/blog/products/operations/on-the-road-to-sre-with-cloud-operations-sandbox
-
 ## OpenTelemetry - Languages, SDK's, Libraries & Frameworks
 
 ### .NET
