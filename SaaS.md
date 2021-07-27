@@ -117,6 +117,8 @@ Databricks
 
   
 ## Infrastructure
+- As Service
+  - AWS SaaS Boost: https://www.youtube.com/watch?v=mgiu54lXSt4 / https://aws.amazon.com/partners/saas-boost/ 
 - As Software - https://www.pulumi.com/docs/intro/concepts/
 - As Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
 - As Platform - **Kubernetes Resource Model**
