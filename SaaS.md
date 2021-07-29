@@ -15,8 +15,6 @@
 
 > Why is it so hard to decide to buy? -- https://skamille.medium.com/why-is-it-so-hard-to-decide-to-buy-d86fee98e88e
 
-- **Community** - https://github.com/saas-community/saas-links
-
 # Build vs Buy
 
 ## Decisions
