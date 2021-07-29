@@ -15,6 +15,8 @@
 
 > Why is it so hard to decide to buy? -- https://skamille.medium.com/why-is-it-so-hard-to-decide-to-buy-d86fee98e88e
 
+- **Community** - https://github.com/saas-community/saas-links
+
 # Build vs Buy
 
 ## Decisions
@@ -30,8 +32,6 @@
   - **Lists** - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
 
 # Buy
-
-- **Community** - https://github.com/saas-community/saas-links
 
 - **Products** - https://stackshare.io/categories | https://www.producthunt.com/ | [APIs](https://www.api.expert/collection/enterprise-it) | 
 
