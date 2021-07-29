@@ -13,6 +13,9 @@
 
 > One slide which says it all. Before anyone goes "serverless is the future" ... no, "serverless is the norm" - it's just that so many are yet to realise this. Give it time, another five years or so -- https://twitter.com/swardley/status/1412001525191356418
 
+
+# Buy
+
 - **Community** - https://github.com/saas-community/saas-links
 
 - **Products** - https://stackshare.io/categories | https://www.producthunt.com/ | [APIs](https://www.api.expert/collection/enterprise-it) | 
