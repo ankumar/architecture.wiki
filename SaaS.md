@@ -17,6 +17,8 @@
 
 # Build vs Buy
 
+Long bets & approach development based on maturity of components by prototyping 
+
 [Visualizing technology choices - Tech Radar](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
   - **Services** - https://upmo.com/dev/radar/ | https://storage.googleapis.com/wf-techradar-prod/index.html | https://opensource.zalando.com/tech-radar/
   - **Cloud Native** - https://radar.cncf.io/
