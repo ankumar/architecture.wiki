@@ -14,6 +14,8 @@
   * Auth
     * RBAC - https://puppet.com/docs/pe/2021.2/rbac-api.html
  
+## OpenTelemetry
+
 # Auth
 
 ## Identity Platforms
@@ -35,7 +37,7 @@
     * https://backstage.io/docs/auth/ 
     * https://clutch.sh/docs/advanced/auth 
 
-# Open Telemetry
+
 
 # Containers
 
