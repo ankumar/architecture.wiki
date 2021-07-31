@@ -102,5 +102,5 @@
     - [Zanzibar-based implementations](https://authzed.com/blog/zanzibar-implementations/)
     - [Azure AD Authentication vs. Authorization](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-vs-authorization)
 
-
+- **Open Telemetry** -
 
