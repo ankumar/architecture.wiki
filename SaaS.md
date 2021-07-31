@@ -119,6 +119,9 @@ Databricks
   - Next-Gen ORM  - https://www.prisma.io/
   - High Code Framework based on CUE - https://www.hofstadter.io/
 
+- AWS SaaS Boost - https://aws.amazon.com/partners/saas-boost/ 
+> Our mission is to create a community-driven suite of extensible building blocks for Software-as-a-Service (SaaS) builders. Our goal is to foster an open environment for developing and sharing reusable code that accelerates the ability to deliver and operate multi-tenant SaaS solutions on AWS.  
+
   
 ## Infrastructure
 - As Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
