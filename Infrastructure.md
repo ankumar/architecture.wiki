@@ -109,5 +109,5 @@
   - [Authorization FAQ](https://docs.authzed.com/concepts/authz) 
   - [Zanzibar-based implementations](https://authzed.com/blog/zanzibar-implementations/)
   
-
+- **Serverless** - [“managed services that scale to zero”](https://redmonk.com/rstephens/2018/12/14/serverless-more-than-just-functions/) 
 
