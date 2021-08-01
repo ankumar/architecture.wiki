@@ -94,7 +94,6 @@
 - **Identity** - [When the internet was built it, wasn’t built with essential piece of plumbing, that’s identity](https://openid.net/2016/09/27/the-foundation-of-internet-identity/)
   - [Okta Identity 101](https://www.okta.com/identity-101/)
     - Single Sign-on (SSO) Experience - https://auth0.com/intro-to-iam/what-is-single-sign-on-sso/
-  - [Authorization FAQ](https://docs.authzed.com/concepts/authz)
   - [Implementing OpenID Connect and OAuth 2.0 – Tips from the Trenches - Dominick Baier](https://www.youtube.com/watch?v=QpkVnB-N20c)
     - OpenID Connect - https://openid.net/connect/ (https://en.wikipedia.org/wiki/List_of_OAuth_providers)
       - Finance - https://fapi.openid.net/
@@ -103,10 +102,11 @@
     - [OpenID Connect](https://developer.yahoo.com/oauth2/guide/openid_connect/#key-concepts)
     - [OpenID Connect - id_token, what they are, how they work](https://www.youtube.com/watch?v=3u1el6f6mdE)
     - [Difference Between OAuth, OpenID Connect, and SAML](https://www.okta.com/identity-101/whats-the-difference-between-oauth-openid-connect-and-saml/)
-    - [Zanzibar-based implementations](https://authzed.com/blog/zanzibar-implementations/)
     - [Azure AD Authentication vs. Authorization](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-vs-authorization)
 
 - AuthZ
-    - https://learn.sandcastle.cloud/intro/authz-and-sandcastle#what-is-authorization-authz
+  - https://learn.sandcastle.cloud/intro/authz-and-sandcastle#what-is-authorization-authz
+  - [Authorization FAQ](https://docs.authzed.com/concepts/authz) 
+  - [Zanzibar-based implementations](https://authzed.com/blog/zanzibar-implementations/)
 
 
