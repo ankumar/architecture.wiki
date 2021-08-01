@@ -38,8 +38,6 @@
     * https://backstage.io/docs/auth/ 
     * https://clutch.sh/docs/advanced/auth 
 
-
-
 # Containers
 
 * Easy Way?
@@ -57,6 +55,9 @@
   * Scheduler
   * Workflows
   * Pub/Sub
+
+# Testing
+  * [talk about testing](https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/)
 
 # As a service
 
