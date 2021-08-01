@@ -61,7 +61,7 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 4. PostgreSQL
 5. Time Series
 
-:heart: https://backstage.io/ Developer Templates, **Mapping:**
+:heart: https://backstage.io/ Developer Templates, **Mapping to Context specific:**
 1. Application Development - Build an ecosystem, not a wilderness
 2. Software Templates - Standards can set you free
 3. Tech Docs - Easy to Write, Maintain, Find & Use
