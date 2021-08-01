@@ -15,6 +15,7 @@
     * RBAC - https://puppet.com/docs/pe/2021.2/rbac-api.html
  
 ## OpenTelemetry
+  * [Well Instrumented](https://redmonk.com/jgovernor/2021/06/08/aws-well-instrumented-on-instrumentation-observability-and-ecosystems/)
 
 # Auth
 
