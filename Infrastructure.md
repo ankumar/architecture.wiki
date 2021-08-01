@@ -102,11 +102,12 @@
     - [OpenID Connect](https://developer.yahoo.com/oauth2/guide/openid_connect/#key-concepts)
     - [OpenID Connect - id_token, what they are, how they work](https://www.youtube.com/watch?v=3u1el6f6mdE)
     - [Difference Between OAuth, OpenID Connect, and SAML](https://www.okta.com/identity-101/whats-the-difference-between-oauth-openid-connect-and-saml/)
-    - [Azure AD Authentication vs. Authorization](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-vs-authorization)
 
-- AuthZ
+- **AuthZ** - https://www.okta.com/identity-101/authentication-vs-authorization/
+  - [Azure AD Authentication vs. Authorization](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-vs-authorization)
   - https://learn.sandcastle.cloud/intro/authz-and-sandcastle#what-is-authorization-authz
   - [Authorization FAQ](https://docs.authzed.com/concepts/authz) 
   - [Zanzibar-based implementations](https://authzed.com/blog/zanzibar-implementations/)
+  
 
 
