@@ -76,7 +76,7 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 ## SRE 
 
 * Status pages:
-  * Cloud - https://status.azure.com/ | https://status.cloud.google.com/
+  * Cloud - https://status.aws.amazon.com/ | https://status.azure.com/ | https://status.cloud.google.com/
   * DevOps - https://status.dev.azure.com/ | https://status.gitlab.com/ | https://www.gitpodstatus.com/ 
   * 
 
