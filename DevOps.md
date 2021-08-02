@@ -36,8 +36,7 @@
 9 Shell
 10 Ruby
  
-SDK's, Libraries & Frameworks:
-
+* SDK's, Libraries & Frameworks:
 1. JavaScript/TypeScript/CSS:
 2. Python:
 3. Java: 
@@ -46,12 +45,12 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 5. Shell:
 6. Go:
 
-## Front end
+* Front end
 - Stripe Checkout & Payments - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
 - Add Signup & Payments to SaaS in minutes - https://github.com/saasform/saasform
 - The easiest way to monetize API - https://github.com/saasify-sh/saasify
  
-## Back end
+* Back end
 
 - **Finance** - </>
 
