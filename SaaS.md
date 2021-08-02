@@ -123,13 +123,5 @@ Databricks
 ## Infrastructure
 - AWS SaaS Boost - https://aws.amazon.com/partners/saas-boost/ 
 > Our mission is to create a community-driven suite of extensible building blocks for Software-as-a-Service (SaaS) builders. Our goal is to foster an open environment for developing and sharing reusable code that accelerates the ability to deliver and operate multi-tenant SaaS solutions on AWS.  
-- As Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
-- As Software - https://www.pulumi.com/docs/intro/concepts/
-- As Platform - **Kubernetes Resource Model**
-  - https://twitter.com/kelseyhightower/status/935252923721793536?lang=en
-  - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
-    - https://github.com/kcp-dev/kcp
-  - https://github.com/askmeegs/learn-krm
-- As "Edge" - 
 
 
