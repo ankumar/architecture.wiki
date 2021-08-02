@@ -95,7 +95,7 @@ Databricks
 
 ## Frontend
 - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
-- https://github.com/saasform/saasform
+- Add signup & payments - https://github.com/saasform/saasform
 - https://github.com/saasify-sh/saasify
  
 ## Backend
