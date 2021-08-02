@@ -46,30 +46,28 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 6. Go:
 
 * Front end
-- Stripe Checkout & Payments - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
-- Add Signup & Payments to SaaS in minutes - https://github.com/saasform/saasform
-- The easiest way to monetize API - https://github.com/saasify-sh/saasify
+  - Stripe Checkout & Payments - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
+  - Add Signup & Payments to SaaS in minutes - https://github.com/saasform/saasform
+  - The easiest way to monetize API - https://github.com/saasify-sh/saasify
  
 * Back end
+  - **Finance** - </>
 
-- **Finance** - </>
+  - **Health** - http://hl7.org/fhir/ 
+    - https://github.com/microsoft/fhir-server
+    - https://github.com/google/fhir
 
-- **Health** - http://hl7.org/fhir/ 
-  - https://github.com/microsoft/fhir-server
-  - https://github.com/google/fhir
-
-- **Things** - **there aren't any widely adopted standard**
-  
-  - [Digital Twin](https://www.digitaltwinconsortium.org/initiatives/the-definition-of-a-digital-twin.htm)
-    - https://www.eclipse.org/ditto/index.html 
-  - [A uniform metadata schema for Buildings](https://brickschema.org/) 
-    - https://github.com/Azure/opendigitaltwins-building
-  - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
-    - https://github.com/FIWARE
+  - **Things** - **there aren't any widely adopted standard**
+    - [Digital Twin](https://www.digitaltwinconsortium.org/initiatives/the-definition-of-a-digital-twin.htm)
+      - https://www.eclipse.org/ditto/index.html 
+    - [A uniform metadata schema for Buildings](https://brickschema.org/) 
+      - https://github.com/Azure/opendigitaltwins-building
+    - https://www.fiware.org/developers/smart-data-models/ (https://smartdatamodels.org/index.php/new-incubated-data-models/) 
+      - https://github.com/FIWARE
  
-- **Code Generators** 
-  - Next-Gen ORM  - https://www.prisma.io/
-  - High Code Framework based on CUE - https://www.hofstadter.io/
+  - **Code Generators** 
+    - Next-Gen ORM  - https://www.prisma.io/
+    - High Code Framework based on CUE - https://www.hofstadter.io/
 
 ## 2. RFC - Infrastructure/Platform
 
