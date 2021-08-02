@@ -98,7 +98,7 @@ Databricks
 - Add Signup & Payments to SaaS in minutes - https://github.com/saasform/saasform
 - The easiest way to monetize API - https://github.com/saasify-sh/saasify
  
-## Backend
+## Back end
 
 - **Finance** - </>
 
