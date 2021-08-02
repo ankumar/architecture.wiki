@@ -46,9 +46,9 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 6. Go:
 
 * Front end
-  - Stripe Checkout & Payments - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
-  - Add Signup & Payments to SaaS in minutes - https://github.com/saasform/saasform
-  - The easiest way to monetize API - https://github.com/saasify-sh/saasify
+  - Checkout & Payments - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
+  - Signup & Payments - https://github.com/saasform/saasform
+  - API - https://github.com/saasify-sh/saasify
  
 * Back end
   - **Finance** - </>
