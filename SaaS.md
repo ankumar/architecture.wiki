@@ -93,7 +93,7 @@ Databricks
 
 # Build
 
-## Frontend
+## Front end
 - Stripe Checkout & Payments - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
 - Add Signup & Payments to SaaS in minutes - https://github.com/saasform/saasform
 - The easiest way to monetize API - https://github.com/saasify-sh/saasify
