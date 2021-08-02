@@ -114,3 +114,13 @@
   
 - **Serverless** - [“managed services that scale to zero”](https://redmonk.com/rstephens/2018/12/14/serverless-more-than-just-functions/) 
 
+- As Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
+- As Software - https://www.pulumi.com/docs/intro/concepts/
+- As Platform - **Kubernetes Resource Model**
+  - https://twitter.com/kelseyhightower/status/935252923721793536?lang=en
+  - https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources
+    - https://github.com/kcp-dev/kcp
+  - https://github.com/askmeegs/learn-krm
+- As "Edge" - 
+
+
