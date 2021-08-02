@@ -19,11 +19,11 @@
 
 Long bets & approach development based on maturity of components by prototyping 
 
-[Visualizing technology choices - Tech Radar](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
+[1. Visualizing technology choices - Tech Radar](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
   - **Services** - https://upmo.com/dev/radar/ | https://storage.googleapis.com/wf-techradar-prod/index.html | https://opensource.zalando.com/tech-radar/
   - **Cloud Native** - https://radar.cncf.io/
 
-[Process - Decision Records](https://upmo.com/dev/decisions/)
+[2. Process - Decision Records](https://upmo.com/dev/decisions/)
   - **Architecture** - [Architecture Kata](https://github.com/team7katas/sysopsquad)
     - C4 Model -[UK GOV, Her Majesty's Prisons & Probation Service (HMPPS)](https://github.com/ministryofjustice/hmpps-architecture-as-code)
   - **Tech Stack** - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
