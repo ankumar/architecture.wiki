@@ -27,7 +27,7 @@
   - **Architecture** - [Architecture Kata](https://github.com/team7katas/sysopsquad)
     - Modeling & Communicating using C4 Model - [UK GOV, Her Majesty's Prisons & Probation Service (HMPPS)](https://github.com/ministryofjustice/hmpps-architecture-as-code)
   - **Tech Stack** - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
-  - **Lists** - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
+    - **Lists** - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
 
 # Buy
 
