@@ -17,19 +17,7 @@
 
 # Build vs Buy
 
-**Long bets & an approach, Development based on maturity of components by prototyping** 
-
-[1. Visualizing technology choices - Tech Radar](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
-  - **Services** - https://upmo.com/dev/radar/ | https://storage.googleapis.com/wf-techradar-prod/index.html | https://opensource.zalando.com/tech-radar/
-  - **Cloud Native** - https://radar.cncf.io/
-
-[2. Process - Decision Records](https://upmo.com/dev/decisions/)
-  - **Architecture** - [Architecture Kata](https://github.com/team7katas/sysopsquad)
-    - Modeling & Communicating using C4 Model - [UK GOV, Her Majesty's Prisons & Probation Service (HMPPS)](https://github.com/ministryofjustice/hmpps-architecture-as-code)
-  - **Tech Stack** - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
-    - **Lists** - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
-
-# Buy
+## Buy
 
 - **Products** - https://stackshare.io/categories | https://www.producthunt.com/ | [APIs](https://www.api.expert/collection/enterprise-it) | 
 
@@ -92,7 +80,7 @@ Databricks
     - https://wso2.com/choreo/
     - https://temporal.io/
 
-# Build
+## Build
 
 </>
   
