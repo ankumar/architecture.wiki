@@ -17,8 +17,6 @@
 
 # Build vs Buy
 
-## Buy
-
 - **Products** - https://stackshare.io/categories | https://www.producthunt.com/ | [APIs](https://www.api.expert/collection/enterprise-it) | 
 
   - **Customers** - https://www.sap.com/products/customer-identity.html |
@@ -79,10 +77,6 @@ Databricks
     - https://www.onegraph.com/
     - https://wso2.com/choreo/
     - https://temporal.io/
-
-## Build
-
-</>
   
 ## Infrastructure
 - AWS SaaS Boost - https://aws.amazon.com/partners/saas-boost/ 
