@@ -4,6 +4,7 @@ https://notes.ceilfors.com/Cloud_sandbox.html
 
 * https://cloud.google.com/blog/products/operations/on-the-road-to-sre-with-cloud-operations-sandbox
 * https://www.cncf.io/sandbox-projects/
+* https://github.com/Azure-Samples/digital-twins-explorer
 
 ## Edge
 Going back to a movie clip [**The Matrix**](https://www.youtube.com/watch?v=aVLexf_dyCM) (prepared for education & learning purposes)
@@ -18,7 +19,6 @@ Smart Data Models - Digital Twins represent **connected things** like tools, car
 
 * "Buildings"
   * [6 real buildings](https://brickschema.org/get-started) 
-  * https://github.com/Azure-Samples/digital-twins-explorer
   * [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
   * [Smart Building - Google Using Cloud IoT and AI ](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
   * [Smart Retail - How Walmart Leverages IoT to Keep Your Ice Cream Frozen](https://corporate.walmart.com/newsroom/2021/01/14/how-walmart-leverages-iot-to-keep-your-ice-cream-frozen)
