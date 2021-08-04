@@ -4,7 +4,9 @@ https://notes.ceilfors.com/Cloud_sandbox.html
 
 * https://cloud.google.com/blog/products/operations/on-the-road-to-sre-with-cloud-operations-sandbox
 * https://www.cncf.io/sandbox-projects/
-* https://github.com/Azure-Samples/digital-twins-explorer
+* Digital Twins 
+  * [6 real buildings](https://brickschema.org/get-started) 
+  * https://github.com/Azure-Samples/digital-twins-explorer
 
 ## Edge
 Going back to a movie clip [**The Matrix**](https://www.youtube.com/watch?v=aVLexf_dyCM) (prepared for education & learning purposes)
