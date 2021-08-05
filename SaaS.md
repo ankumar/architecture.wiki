@@ -19,7 +19,9 @@
 
 ## Products
 
-  - **Discovery** - https://stackshare.io/categories | https://www.producthunt.com/ | [APIs](https://www.api.expert/collection/enterprise-it) | 
+  - **Discovery** - https://stackshare.io/categories | https://www.producthunt.com/
+
+  - **APIs** - https://www.api.expert/collection/enterprise-it
 
   - **Customers** - https://www.sap.com/products/customer-identity.html |
 https://www.loginradius.com/ |
