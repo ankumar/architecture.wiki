@@ -23,7 +23,7 @@
 
   - **APIs** - https://www.api.expert/collection/enterprise-it
 
-  - **Customers** - https://www.sap.com/products/customer-identity.html |
+  - **Customer** - https://www.sap.com/products/customer-identity.html |
 https://www.loginradius.com/ |
 https://www.okta.com/ |
 https://heap.io/ |
