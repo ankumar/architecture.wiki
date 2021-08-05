@@ -18,8 +18,7 @@
 # Build vs Buy
 
 > And if something is not your core domain, why are you wasting time and money (extensively) customizing software (or SaaS for that matter). It's rare that you win the marketplace because you have the best payroll processes.
-
-Use generic processes that are supported by COTS/SaaS.-- https://twitter.com/crichardson/status/1422967303885389824
+> Use generic processes that are supported by COTS/SaaS.-- https://twitter.com/crichardson/status/1422967303885389824
 
 ## Products
 
