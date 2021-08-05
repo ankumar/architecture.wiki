@@ -1,6 +1,9 @@
 # Architecture Decision Records (ADRs)
 
-**Long bets & an approach, Development based on maturity of components by prototyping** 
+> It seems unlikely that using COTS for your core domain (your competitive advantage) makes any sense. That's something you need to be build. Don't be scared to write software. You can do it!
+
+> Just build it!
+
 
 [1. Visualizing technology choices - Tech Radar](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
   - **Services** - https://upmo.com/dev/radar/ | https://storage.googleapis.com/wf-techradar-prod/index.html | https://opensource.zalando.com/tech-radar/
