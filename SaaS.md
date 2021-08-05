@@ -22,7 +22,7 @@
 
 ## Products
 
-  - **Discovery** - https://stackshare.io/categories | https://www.producthunt.com/
+**Discovery** - https://stackshare.io/categories | https://www.producthunt.com/
 
   - **APIs** - https://www.api.expert/collection/enterprise-it
 
