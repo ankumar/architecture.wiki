@@ -18,7 +18,7 @@ Smart Data Models - Digital Twins represent **connected things** like tools, car
   * [IoT devices, cloud platforms, Machine Learning & Office API's](https://www.youtube.com/watch?v=u5oTz1e5qqE) 
 
 * "Buildings"
-  * [Open-source ontology for building assets, subsystems and data - Brick Schema for 6 real buildings](https://brickschema.org/get-started) 
+  * [Smart Building Brick Schema for 6 real buildings - Open-source ontology for building assets, subsystems and data](https://brickschema.org/get-started) 
   * [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
   * [Smart Building - Google Using Cloud IoT and AI ](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
   * [Smart Retail - How Walmart Leverages IoT to Keep Your Ice Cream Frozen](https://corporate.walmart.com/newsroom/2021/01/14/how-walmart-leverages-iot-to-keep-your-ice-cream-frozen)
