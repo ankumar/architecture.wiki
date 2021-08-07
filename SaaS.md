@@ -45,23 +45,20 @@
   - https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
   - https://cloud.google.com/healthcare/docs/concepts/fhir ...
 
-- **Things** - https://eagle.io/ |
-https://www.mapped.com/ |
-https://www.zensors.com/ |
-[Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/) | 
-[AWS Things Graph](https://aws.amazon.com/iot-things-graph/) ...
+- **Things** 
+  - https://www.mapped.com/ |
+  - https://www.zensors.com/ |
 
-  - **Cloud** - https://www.pulumi.com/product/
-
-    - Cloud Applications - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html)
-  
-    - Compute, Containers, Storage & Database - [Oracle Cloud Infrastructure](https://docs.oracle.com/en-us/iaas/Content/home.htm)
+- **Cloud** 
+  - https://www.pulumi.com/product/
+  - Cloud Applications - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html)
+  - Compute, Containers, Storage & Database - [Oracle Cloud Infrastructure](https://docs.oracle.com/en-us/iaas/Content/home.htm)
 AWS
 Azure
 Google Cloud
 ...
  
-    - Database - https://cloudwars.co/cloud-database-report/
+- Database - https://cloudwars.co/cloud-database-report/
 Databricks 
 | Redis Labs
 | Neo4j
