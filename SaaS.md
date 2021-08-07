@@ -31,6 +31,7 @@
 - **Customer** 
 
 - **Auth**     
+  - https://www.ory.sh/
   - 120+ OAuth providers - https://oauth.io/
 
 - **Communications**
