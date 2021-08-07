@@ -13,6 +13,8 @@
 
 > One slide which says it all. Before anyone goes "serverless is the future" ... no, "serverless is the norm" - it's just that so many are yet to realise this. Give it time, another five years or so -- https://twitter.com/swardley/status/1412001525191356418
 
+> Our mission is to create a community-driven suite of extensible building blocks for Software-as-a-Service (SaaS) builders. Our goal is to foster an open environment for developing and sharing reusable code that accelerates the ability to deliver and operate multi-tenant SaaS solutions on AWS. -- AWS SaaS Boost, https://aws.amazon.com/partners/saas-boost/ 
+
 # Build vs Buy
 
 > And if something is not your core domain, why are you wasting time and money (extensively) customizing software (or SaaS for that matter). It's rare that you win the marketplace because you have the best payroll processes.
@@ -97,8 +99,7 @@ Databricks
   - https://wso2.com/choreo/
   - https://temporal.io/
    
-## Infrastructure
-- AWS SaaS Boost - https://aws.amazon.com/partners/saas-boost/ 
-> Our mission is to create a community-driven suite of extensible building blocks for Software-as-a-Service (SaaS) builders. Our goal is to foster an open environment for developing and sharing reusable code that accelerates the ability to deliver and operate multi-tenant SaaS solutions on AWS.  
+
+
 
 
