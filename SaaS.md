@@ -36,7 +36,7 @@ https://workos.com/ |
 
   - **Auth** - https://docs.microsoft.com/en-us/azure/active-directory/develop/ | https://www.ory.sh/ | http://www.authzed.com | https://www.osohq.com/ ...
     - Providers:
-      - https://oauth.io/ (120+ OAuth provider)
+      - 120+ OAuth providers - https://oauth.io/
 
   - **Communications** - https://www.twilio.com/iot 
 https://sendgrid.com/ ...
