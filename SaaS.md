@@ -41,8 +41,9 @@
   - https://stripe.com/use-cases/saas 
   - https://plaid.com/ ...
 
-- **Health** - https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
-https://cloud.google.com/healthcare/docs/concepts/fhir ...
+- **Health**
+  - https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
+  - https://cloud.google.com/healthcare/docs/concepts/fhir ...
 
 - **Things** - https://eagle.io/ |
 https://www.mapped.com/ |
