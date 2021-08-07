@@ -24,6 +24,9 @@
 
 **Discovery** - https://stackshare.io/categories | https://www.producthunt.com/
 
+- Providers:
+  - https://www.pulumi.com/docs/intro/cloud-providers/
+
 - **APIs**
 > Developing and running transformative applications in the cloud requires innovative technology, infrastructure, and services. It also requires a foundation of trust and stability, so organizations have the confidence to make long-term investments on our platform. -- https://cloud.google.com/blog/topics/inside-google-cloud/new-api-stability-tenets-govern-google-enterprise-apis
   - https://www.api.expert/collection/enterprise-it
@@ -77,8 +80,7 @@ Databricks
 | PlanetScale
 | Timescale
 | 
-    - Providers:
-      - https://www.pulumi.com/docs/intro/cloud-providers/
+   
 
   - **Development** - 
     - https://developer.salesforce.com/
