@@ -25,8 +25,8 @@
 **Discovery** - https://stackshare.io/categories | https://www.producthunt.com/
 
 - **APIs**
-  - https://www.api.expert/collection/enterprise-it
   - https://cloud.google.com/blog/topics/inside-google-cloud/new-api-stability-tenets-govern-google-enterprise-apis
+  - https://www.api.expert/collection/enterprise-it
 
 - **Customer** 
 
