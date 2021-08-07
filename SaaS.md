@@ -31,7 +31,7 @@
 - Providers:
   - https://www.pulumi.com/docs/intro/cloud-providers/
 
-- **APIs**
+- **Enterprise**
 > Developing and running transformative applications in the cloud requires innovative technology, infrastructure, and services. It also requires a foundation of trust and stability, so organizations have the confidence to make long-term investments on our platform. -- https://cloud.google.com/blog/topics/inside-google-cloud/new-api-stability-tenets-govern-google-enterprise-apis
   - https://www.api.expert/collection/enterprise-it
   - https://developer.salesforce.com/
