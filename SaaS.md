@@ -26,6 +26,7 @@
 
 - Patterns:
   - https://www.enterpriseintegrationpatterns.com/ramblings.html
+  - https://microservices.io/patterns/microservices.html
 
 - Providers:
   - https://www.pulumi.com/docs/intro/cloud-providers/
