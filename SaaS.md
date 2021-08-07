@@ -81,7 +81,7 @@ Databricks
 | Timescale
 | 
    
-- **Development** - 
+- **Development**
   - https://developer.salesforce.com/
   - https://retool.com/
   - https://www.onegraph.com/
