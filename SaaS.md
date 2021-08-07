@@ -81,13 +81,12 @@ Databricks
 | Timescale
 | 
    
-
-  - **Development** - 
-    - https://developer.salesforce.com/
-    - https://retool.com/
-    - https://www.onegraph.com/
-    - https://wso2.com/choreo/
-    - https://temporal.io/
+- **Development** - 
+  - https://developer.salesforce.com/
+  - https://retool.com/
+  - https://www.onegraph.com/
+  - https://wso2.com/choreo/
+  - https://temporal.io/
   
 ## Infrastructure
 - AWS SaaS Boost - https://aws.amazon.com/partners/saas-boost/ 
