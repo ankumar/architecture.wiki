@@ -46,8 +46,9 @@
   - https://cloud.google.com/healthcare/docs/concepts/fhir ...
 
 - **Things** 
-  - https://www.mapped.com/ |
-  - https://www.zensors.com/ |
+  - https://www.mapped.com/
+  - https://www.zensors.com/
+  - https://eagle.io/
 
 - **Cloud** 
   - https://www.pulumi.com/product/
