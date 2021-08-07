@@ -24,8 +24,16 @@
 
 **Discovery** - https://stackshare.io/categories | https://www.producthunt.com/
 
+**Patterns** - https://www.enterpriseintegrationpatterns.com/ramblings.html
+
 - Providers:
   - https://www.pulumi.com/docs/intro/cloud-providers/
+
+- Orchestration:
+  - https://retool.com/
+  - https://www.onegraph.com/
+  - https://wso2.com/choreo/
+  - https://temporal.io/
 
 - **APIs**
 > Developing and running transformative applications in the cloud requires innovative technology, infrastructure, and services. It also requires a foundation of trust and stability, so organizations have the confidence to make long-term investments on our platform. -- https://cloud.google.com/blog/topics/inside-google-cloud/new-api-stability-tenets-govern-google-enterprise-apis
@@ -87,12 +95,6 @@ Databricks
 | Timescale
 | 
    
-- **Orchestration** - https://www.enterpriseintegrationpatterns.com/ramblings.html
-  - https://retool.com/
-  - https://www.onegraph.com/
-  - https://wso2.com/choreo/
-  - https://temporal.io/
-  
 ## Infrastructure
 - AWS SaaS Boost - https://aws.amazon.com/partners/saas-boost/ 
 > Our mission is to create a community-driven suite of extensible building blocks for Software-as-a-Service (SaaS) builders. Our goal is to foster an open environment for developing and sharing reusable code that accelerates the ability to deliver and operate multi-tenant SaaS solutions on AWS.  
