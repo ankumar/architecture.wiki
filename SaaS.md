@@ -33,7 +33,7 @@
 - **Auth**     
   - https://auth0.com/docs/architecture-scenarios/multiple-organization-architecture
   - https://www.ory.sh/
-  - 120+ OAuth providers - https://oauth.io/
+  - https://oauth.io/ (120+ OAuth providers)
 
 - **Communications**
   - https://www.twilio.com/iot 
