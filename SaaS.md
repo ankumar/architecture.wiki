@@ -24,7 +24,8 @@
 
 **Discovery** - https://stackshare.io/categories | https://www.producthunt.com/
 
-**Patterns** - https://www.enterpriseintegrationpatterns.com/ramblings.html
+- Patterns:
+  - https://www.enterpriseintegrationpatterns.com/ramblings.html
 
 - Providers:
   - https://www.pulumi.com/docs/intro/cloud-providers/
