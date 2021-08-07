@@ -34,12 +34,12 @@ https://www.rocketlane.com/ |
 https://workos.com/ |
 ...
 
-  - **Auth** - https://docs.microsoft.com/en-us/azure/active-directory/develop/ | https://www.ory.sh/ | http://www.authzed.com | https://www.osohq.com/ ...
-    - Providers:
-      - 120+ OAuth providers - https://oauth.io/
+- **Auth**     
+  - 120+ OAuth providers - https://oauth.io/
 
-  - **Communications** - https://www.twilio.com/iot 
-https://sendgrid.com/ ...
+- **Communications**
+  - https://www.twilio.com/iot 
+  - https://sendgrid.com/ ...
 
   - **Finance** - https://stripe.com/use-cases/saas https://plaid.com/ ...
 
