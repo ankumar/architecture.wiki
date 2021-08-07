@@ -33,6 +33,9 @@
   - https://developer.salesforce.com/
 
 - **Customer** 
+  - https://www.rocketlane.com/
+  - https://workos.com/
+  - https://heap.io/
 
 - **Auth**     
   - https://auth0.com/docs/architecture-scenarios/multiple-organization-architecture
