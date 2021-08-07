@@ -24,15 +24,9 @@
 
 **Discovery** - https://stackshare.io/categories | https://www.producthunt.com/
 
-  - **APIs** - https://www.api.expert/collection/enterprise-it
+- **APIs** - https://www.api.expert/collection/enterprise-it
 
-  - **Customer** - https://www.sap.com/products/customer-identity.html |
-https://www.loginradius.com/ |
-https://www.okta.com/ |
-https://heap.io/ |
-https://www.rocketlane.com/ |
-https://workos.com/ |
-...
+- **Customer** 
 
 - **Auth**     
   - 120+ OAuth providers - https://oauth.io/
@@ -41,12 +35,14 @@ https://workos.com/ |
   - https://www.twilio.com/iot 
   - https://sendgrid.com/ ...
 
-  - **Finance** - https://stripe.com/use-cases/saas https://plaid.com/ ...
+- **Finance**
+  - https://stripe.com/use-cases/saas 
+  - https://plaid.com/ ...
 
-  - **Health** - https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
+- **Health** - https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
 https://cloud.google.com/healthcare/docs/concepts/fhir ...
 
-  - **Things** - https://eagle.io/ |
+- **Things** - https://eagle.io/ |
 https://www.mapped.com/ |
 https://www.zensors.com/ |
 [Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/) | 
