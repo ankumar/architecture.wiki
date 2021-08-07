@@ -72,9 +72,6 @@
   - https://www.pulumi.com/product/
   - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html)
   - [Oracle Cloud Infrastructure](https://docs.oracle.com/en-us/iaas/Content/home.htm)
-AWS
-Azure
-Google Cloud
 ...
  
 - **Database** - https://cloudwars.co/cloud-database-report/
