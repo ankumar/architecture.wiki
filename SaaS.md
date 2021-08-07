@@ -31,12 +31,6 @@
 - Providers:
   - https://www.pulumi.com/docs/intro/cloud-providers/
 
-- Orchestration:
-  - https://retool.com/
-  - https://www.onegraph.com/
-  - https://wso2.com/choreo/
-  - https://temporal.io/
-
 - **APIs**
 > Developing and running transformative applications in the cloud requires innovative technology, infrastructure, and services. It also requires a foundation of trust and stability, so organizations have the confidence to make long-term investments on our platform. -- https://cloud.google.com/blog/topics/inside-google-cloud/new-api-stability-tenets-govern-google-enterprise-apis
   - https://www.api.expert/collection/enterprise-it
@@ -96,6 +90,12 @@ Databricks
 | PlanetScale
 | Timescale
 | 
+
+- Orchestration:
+  - https://retool.com/
+  - https://www.onegraph.com/
+  - https://wso2.com/choreo/
+  - https://temporal.io/
    
 ## Infrastructure
 - AWS SaaS Boost - https://aws.amazon.com/partners/saas-boost/ 
