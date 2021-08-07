@@ -82,7 +82,7 @@ Databricks
 | Timescale
 | 
    
-- **Development**
+- **Orchestration**
   - https://retool.com/
   - https://www.onegraph.com/
   - https://wso2.com/choreo/
