@@ -24,11 +24,7 @@
 
 **Discovery** - https://stackshare.io/categories | https://www.producthunt.com/
 
-- Patterns:
-  - https://www.enterpriseintegrationpatterns.com/ramblings.html
-  - https://microservices.io/patterns/microservices.html
-
-- Providers:
+- **Providers**
   - https://www.pulumi.com/docs/intro/cloud-providers/
 
 - **Enterprise**
@@ -36,6 +32,9 @@
   - https://www.api.expert/collection/enterprise-it
   - https://developer.salesforce.com/
   - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html) / [Oracle Cloud Infrastructure](https://docs.oracle.com/en-us/iaas/Content/home.htm)
+  - Patterns:
+    - https://www.enterpriseintegrationpatterns.com/ramblings.html
+    - https://microservices.io/patterns/microservices.html
 
 - **Customer** 
   - https://www.rocketlane.com/
