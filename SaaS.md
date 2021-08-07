@@ -35,7 +35,7 @@
   - https://www.ory.sh/
   - http://www.authzed.com
   - https://www.osohq.com/
-  - https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-overview
+  - https://docs.microsoft.com/en-us/azure/active-directory/develop/
   - https://oauth.io/ (120+ OAuth providers)
 
 - **Communications**
