@@ -33,6 +33,8 @@
 - **Auth**     
   - https://auth0.com/docs/architecture-scenarios/multiple-organization-architecture
   - https://www.ory.sh/
+  - http://www.authzed.com
+  - https://www.osohq.com/
   - https://oauth.io/ (120+ OAuth providers)
 
 - **Communications**
