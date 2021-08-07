@@ -31,6 +31,7 @@
 - **Customer** 
 
 - **Auth**     
+  - https://auth0.com/docs/architecture-scenarios/multiple-organization-architecture
   - https://www.ory.sh/
   - 120+ OAuth providers - https://oauth.io/
 
