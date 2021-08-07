@@ -58,6 +58,8 @@
   - https://www.mapped.com/
   - https://www.zensors.com/
   - https://eagle.io/
+  - [Azure Digital Twins Definition Language (DTDL)](https://azure.microsoft.com/en-us/services/digital-twins/) | 
+  - [AWS Things Graph](https://aws.amazon.com/iot-things-graph/) ...
 
 - **Cloud** 
   - https://www.pulumi.com/product/
