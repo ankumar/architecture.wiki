@@ -42,7 +42,7 @@
   - https://heap.io/
 
 - **Auth**     
-  - https://auth0.com/docs/architecture-scenarios/multiple-organization-architecture
+  - https://auth0.com/blog/introducing-auth0-organizations/
   - https://www.ory.sh/
   - http://www.authzed.com
   - https://www.osohq.com/
