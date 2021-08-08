@@ -13,14 +13,13 @@ Going back to a movie clip [**The Matrix**](https://www.youtube.com/watch?v=aVLe
 
 Smart Data Models - Digital Twins represent **connected things** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way.
 
-* "Personal"
-
+* Personal
   * [IoT devices, cloud platforms, Machine Learning & Office API's](https://www.youtube.com/watch?v=u5oTz1e5qqE) 
 
 * Autonomous
   * https://www.youtube.com/watch?v=E-JHrt73R-4 (https://github.com/carla-simulator/carla)
 
-* "Buildings"
+* Buildings
   * [Smart Building - 6 real buildings, Brick Schema Open-source ontology for building assets, subsystems and data](https://brickschema.org/get-started) 
   * [Smart Building - Bosch Singapore campus: smart building concept turned reality](https://www.youtube.com/watch?v=n5aTeQkBBew)
   * [Smart Building - Google Using Cloud IoT and AI ](https://www.youtube.com/watch?v=Zz6jkLYkzSQ)
@@ -29,7 +28,7 @@ Smart Data Models - Digital Twins represent **connected things** like tools, car
 * Robotics
   * https://aws.amazon.com/blogs/opensource/aws-deepracer-is-now-open-source-and-ready-to-hit-the-road-with-ros-2/
 
-* "Planet"
+* Planet
   * https://www.overstory.ai/ | https://www.amazon.science/latest-news/creating-a-digital-twin-of-the-earth-with-computer-vision 
 
 
