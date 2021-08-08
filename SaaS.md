@@ -33,8 +33,7 @@
     - https://microservices.io/patterns/microservices.html
   
 **Discovery** - https://stackshare.io/categories | https://www.producthunt.com/
-  - **Providers** - https://www.pulumi.com/docs/intro/cloud-providers/
-
+  
 - **Customer** 
   - https://www.rocketlane.com/
   - https://workos.com/
@@ -66,7 +65,7 @@
   - https://eagle.io/
 
 - **Cloud** 
-  - https://www.pulumi.com/product/
+  - https://www.pulumi.com/product/ (**Providers** - https://www.pulumi.com/docs/intro/cloud-providers/)
 ...
  
 - **Database** - https://cloudwars.co/cloud-database-report/
