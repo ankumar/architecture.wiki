@@ -32,7 +32,7 @@
   - https://www.api.expert/collection/enterprise-it
   - https://developer.salesforce.com/
   - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html) / [Oracle Cloud Infrastructure](https://docs.oracle.com/en-us/iaas/Content/home.htm)
-  - Patterns:
+  - **Patterns**
     - https://www.enterpriseintegrationpatterns.com/ramblings.html
     - https://microservices.io/patterns/microservices.html
 
