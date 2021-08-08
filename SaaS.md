@@ -22,11 +22,6 @@
 
 > Why is it so hard to decide to buy? -- https://skamille.medium.com/why-is-it-so-hard-to-decide-to-buy-d86fee98e88e
 
-**Discovery** - https://stackshare.io/categories | https://www.producthunt.com/
-
-- **Providers**
-  - https://www.pulumi.com/docs/intro/cloud-providers/
-
 - **Enterprise**
 > Developing and running transformative applications in the cloud requires innovative technology, infrastructure, and services. It also requires a foundation of trust and stability, so organizations have the confidence to make long-term investments on our platform. -- https://cloud.google.com/blog/topics/inside-google-cloud/new-api-stability-tenets-govern-google-enterprise-apis
 - https://www.api.expert/collection/enterprise-it
@@ -37,6 +32,9 @@
     - https://www.enterpriseintegrationpatterns.com/ramblings.html
     - https://microservices.io/patterns/microservices.html
   
+**Discovery** - https://stackshare.io/categories | https://www.producthunt.com/
+  - **Providers** - https://www.pulumi.com/docs/intro/cloud-providers/
+
 - **Customer** 
   - https://www.rocketlane.com/
   - https://workos.com/
