@@ -39,6 +39,9 @@
   - https://workos.com/
   - https://heap.io/
 
+- **Security** 
+  - https://www.prancer.io/
+ 
 - **Auth**     
   - https://auth0.com/blog/introducing-auth0-organizations/
   - https://www.ory.sh/ | http://www.authzed.com | https://www.osohq.com/
