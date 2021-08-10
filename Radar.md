@@ -1,3 +1,7 @@
+Going back to a movie clip [**The Matrix**](https://www.youtube.com/watch?v=aVLexf_dyCM) (prepared for education & learning purposes)
+> Neo: This...this isn't real?
+> Morpheus: What is real. How do you define real? If you're talking about what you can feel, what you can smell, what you can taste and see, then real is simply electrical signals interpreted by your brain. This is the world that you know. The world as it was at the end of the twentieth century. It exists now only as part of a neural-interactive simulation that we call the Matrix. You've been living in a dream world, Neo. This is the world as it exists today....
+
 A technology radar is an opinionated guide to a set of emerging technologies. The popular format originated at [Thoughtworks](https://www.thoughtworks.com/radar) and has been adopted by dozens of companies including Spotify, Zalando, AOE, Porsche and Intuit. 
 
 The key idea is to place solutions at one of three levels:
