@@ -32,7 +32,7 @@
     - https://www.enterpriseintegrationpatterns.com/ramblings.html
     - https://microservices.io/patterns/microservices.html
   
-**Discovery** - https://stackshare.io/categories | https://www.producthunt.com/
+**Products** - Discovery: https://stackshare.io/categories | https://www.producthunt.com/
   
 - **Customer** 
   - https://www.rocketlane.com/
