@@ -1,6 +1,4 @@
-# Applications
-
-## APIs
+# APIs
   * API 360 - **“your data model is not your object model is not your resource model is not your message model”**
     * [API design 101](https://cloud.google.com/blog/products/api-management/api-design-101-links-our-most-popular-posts)
     * [Level 3 REST](https://level3.rest/)
@@ -14,7 +12,7 @@
   * Auth
     * RBAC - https://puppet.com/docs/pe/2021.2/rbac-api.html
  
-## OpenTelemetry
+# OpenTelemetry
   * [Well Instrumented](https://redmonk.com/jgovernor/2021/06/08/aws-well-instrumented-on-instrumentation-observability-and-ecosystems/)
 
 # Auth
