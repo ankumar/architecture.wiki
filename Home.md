@@ -139,6 +139,9 @@ https://github.com/OAI/OpenAPI-Specification
   * GDPR/CCPA/ - </>
   * HIPAA - </>
 
+* Complexity & Cognitive Work 
+  * https://www.adaptivecapacitylabs.com/blog/2019/01/30/human-cognitive-work-happens-above-the-line/
+
 * Amazon shareholder letters, 1997 to 2021 - https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx
   * https://www.oreilly.com/radar/checking-jeff-bezoss-math/
 
