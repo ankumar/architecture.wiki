@@ -124,15 +124,16 @@ https://github.com/OAI/OpenAPI-Specification
           * [Systems and failure reading list](https://github.com/lorin/systems-reading)
           * [Resilience engineering](https://github.com/lorin/resilience-engineering/blob/master/intro.md) 
        * Awesome:
-          * [awesome-cto](https://github.com/kuchin/awesome-cto)
-          * [awesome-leading-and-managing](https://github.com/LappleApple/awesome-leading-and-managing)
-          * [awesome-bug-bounty](https://github.com/djadmin/awesome-bug-bounty)
-          * [awesome-ddd](https://github.com/heynickc/awesome-ddd)
-          * [awesome-safety-critical](https://github.com/stanislaw/awesome-safety-critical)
-          * [awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers)
-          * [awesome-cloud-native](https://github.com/senthilrch/awesome-cloud-native)
-          * [awesome-kubernetes](https://github.com/senthilrch/awesome-kubernetes)
-          * [awesome-serverless](https://github.com/senthilrch/awesome-serverless)
+          * [CTO](https://github.com/kuchin/awesome-cto)
+          * [Leading-and-Managing](https://github.com/LappleApple/awesome-leading-and-managing)
+          * [Bug-bounty](https://github.com/djadmin/awesome-bug-bounty)
+          * [DDD](https://github.com/heynickc/awesome-ddd)
+          * [Safety-critical](https://github.com/stanislaw/awesome-safety-critical)
+          * [Cold-showers](https://github.com/hwayne/awesome-cold-showers)
+          * [Cloud-native](https://github.com/senthilrch/awesome-cloud-native)
+          * [Kubernetes](https://github.com/senthilrch/awesome-kubernetes)
+          * [Serverless](https://github.com/senthilrch/awesome-serverless)
+          * [Scalability](https://github.com/binhnguyennus/awesome-scalability)
 
 * Compliance & Paperwork
   * SOC2 - </>
