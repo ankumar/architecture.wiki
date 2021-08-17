@@ -8,9 +8,7 @@
 
 - Buildings - </>
 
-1. IDE:
-
-- https://blog.jetbrains.com/blog/2021/03/11/projector-is-out/
+1. IDE - https://blog.jetbrains.com/blog/2021/03/11/projector-is-out/
 
 
 
