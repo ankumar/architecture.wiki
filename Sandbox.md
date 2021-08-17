@@ -1,7 +1,3 @@
-1. IDE:
-
-- https://blog.jetbrains.com/blog/2021/03/11/projector-is-out/
-
 1. AuthZ - https://learn.sandcastle.cloud/
 
 1. OpenMetadata - https://sandbox.open-metadata.org
@@ -12,6 +8,9 @@
 
 - Buildings - </>
 
+1. IDE:
+
+- https://blog.jetbrains.com/blog/2021/03/11/projector-is-out/
 
 
 
