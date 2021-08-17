@@ -4,10 +4,12 @@
 
 1. Cloud - https://notes.ceilfors.com/Cloud_sandbox.html
 
+1. IDE - https://blog.jetbrains.com/blog/2021/03/11/projector-is-out/
+
 1. Things:
 - Buildings - </>
 
-1. IDE - https://blog.jetbrains.com/blog/2021/03/11/projector-is-out/
+
 
 
 
