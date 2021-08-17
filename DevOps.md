@@ -16,6 +16,8 @@
 
 ## 1. RFC - Languages, SDK's, Libraries & Frameworks
 
+> I'm rooting for .NET 6 as it maybe our best shot at enabling a large part of the developer community to experience the benefits of application portability and open platforms. --https://twitter.com/kelseyhightower/status/1427686393099128833
+
 * [The RedMonk Programming Language Rankings: January 2021](https://redmonk.com/sogrady/2021/03/01/language-rankings-1-21/)
 1 JavaScript
 2 Python
