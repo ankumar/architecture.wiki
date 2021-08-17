@@ -2,7 +2,7 @@
   - Wikidata - [QueryBuilder](https://www.wikidata.org/wiki/Wikidata:Project_chat#Wikidata:Query_Builder_has_been_deployed)
   - OpenMetadata - https://sandbox.open-metadata.org
 
-- Things:
+- Things
   - Buildings - </>
 
 - AuthZ - https://learn.sandcastle.cloud/
