@@ -12,7 +12,9 @@
 - IDE - https://blog.jetbrains.com/blog/2021/03/11/projector-is-out/
 
 - Things
-  - Buildings - </>
+  - Buildings:
+    - https://energy-models.com/what-is-energy-modeling-building-simulation
+
 
 
 
