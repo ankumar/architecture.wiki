@@ -1,4 +1,4 @@
-**Dev**
+**Developer**
   - IDE - https://blog.jetbrains.com/blog/2021/03/11/projector-is-out/
   
   - AuthZ - https://learn.sandcastle.cloud/
