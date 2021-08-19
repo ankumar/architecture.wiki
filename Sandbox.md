@@ -12,7 +12,7 @@
 
 ---
 
-- Knowledge Base
+- Knowledge Graph
   - [DBpedia](https://www.dbpedia.org/)
   
   - [Wikidata](https://www.wikidata.org/wiki/Wikidata:Project_chat#Wikidata:Query_Builder_has_been_deployed)
