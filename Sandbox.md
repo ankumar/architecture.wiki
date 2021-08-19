@@ -9,6 +9,7 @@
 - Things
   - Buildings:
     - https://energy-models.com/what-is-energy-modeling-building-simulation
+    - https://brickschema.org/get-started/
 
 ---
 
