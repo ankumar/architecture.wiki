@@ -2,6 +2,8 @@
 
 **"Open"**
 
+> Open protocols backed by proprietary implementations is the future of managed services. -- https://twitter.com/kelseyhightower/status/1428411566307766272
+
 > Circa 2008 on Open Source vs Open Standards [1] & lack of portability between SaaS [2]
 > Which one is more important open source or open standards? According to Opera Software's CEO Jon S. von Tetzchner it's open standards. A lot of people seem to agree:
 > "open standards ARE more important than the licensing of an individual piece of software. Who cares what license the software someone uses is, as long as its always possible to replace it, and freely compete, which a free and open standard ensures."
