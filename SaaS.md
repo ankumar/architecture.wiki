@@ -36,6 +36,9 @@
 - **Patterns**
   - https://www.enterpriseintegrationpatterns.com/ramblings.html | https://microservices.io/patterns/microservices.html
   - https://www.api.expert/collection/enterprise-it | https://docs.microsoft.com/en-us/graph/overview | https://developer.salesforce.com/ | [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html) / [Oracle Cloud Infrastructure](https://docs.oracle.com/en-us/iaas/Content/home.htm)
+
+- **Community**
+  - https://github.com/saas-community
   
 **Products** - Discovery: https://stackshare.io/categories | https://www.producthunt.com/
   
