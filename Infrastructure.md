@@ -105,7 +105,7 @@
     - [OpenID Connect - id_token, what they are, how they work](https://www.youtube.com/watch?v=3u1el6f6mdE)
     - [Difference Between OAuth, OpenID Connect, and SAML](https://www.okta.com/identity-101/whats-the-difference-between-oauth-openid-connect-and-saml/)
 
-- **AuthZ** - https://www.okta.com/identity-101/authentication-vs-authorization/
+- **AuthZ**, Access control models like ACL, RBAC, ABAC - https://www.okta.com/identity-101/authentication-vs-authorization/
   - [All About AuthZ](https://speakerdeck.com/dschenkelman/all-about-authz) | [Video](https://www.youtube.com/channel/UCZuLNqvV4oUMVyNq70mFF0g)
   - [Azure AD Authentication vs. Authorization](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-vs-authorization)
   - https://learn.sandcastle.cloud/intro/authz-and-sandcastle#what-is-authorization-authz
