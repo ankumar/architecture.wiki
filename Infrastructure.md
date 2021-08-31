@@ -113,10 +113,9 @@
   - [Authorization FAQ](https://docs.authzed.com/concepts/authz) 
   - [Zanzibar-based implementations](https://authzed.com/blog/zanzibar-implementations/)
   
-- **Serverless** - [“managed services that scale to zero”](https://redmonk.com/rstephens/2018/12/14/serverless-more-than-just-functions/) 
-
 - **Infrastructure Facets**
-  - Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
+  - Serverless - [“managed services that scale to zero”](https://redmonk.com/rstephens/2018/12/14/serverless-more-than-just-functions/) 
+    - Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
   - As Software - https://www.pulumi.com/docs/intro/concepts/
   - As Platform - **Kubernetes Resource Model**
     - https://twitter.com/kelseyhightower/status/935252923721793536?lang=en
