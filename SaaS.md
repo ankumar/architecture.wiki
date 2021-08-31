@@ -1,7 +1,5 @@
 # Perspectives
 
-**SaaS**
-
 > History only rhymes, and unlike productivity software, SaaS is not a single horizontal market. But there are some big clusters that seem ripe for consolidation, as well as across verticals. **ERP** in fact was an early example of functional consolidation, one that started in manufacturing and spread to other industries. The question for SaaS Universe™ inhabitants is are you a consolidator or the consolidated? -- https://www.platformonomics.com/2021/05/saas-sprawl-and-the-potential-for-market-consolidation/
 
 > Our mission is to create a community-driven suite of extensible building blocks for Software-as-a-Service (SaaS) builders. Our goal is to foster an open environment for developing and sharing reusable code that accelerates the ability to deliver and operate multi-tenant SaaS solutions on AWS. -- AWS SaaS Boost, https://aws.amazon.com/partners/saas-boost/ 
