@@ -41,6 +41,7 @@
   - https://www.api.expert/collection/enterprise-it | https://docs.microsoft.com/en-us/graph/overview | https://developer.salesforce.com/ | [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html) / [Oracle Cloud Infrastructure](https://docs.oracle.com/en-us/iaas/Content/home.htm)
 
 - **Tech Stack**
+  - https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c
   - https://about.gitlab.com/handbook/business-technology/tech-stack/
 
 **Products** - Discovery: https://stackshare.io/categories | https://www.producthunt.com/
