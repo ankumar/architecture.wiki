@@ -22,6 +22,8 @@
 > 2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
 > 3. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
 
+**Serverless**
+
 > One slide which says it all. Before anyone goes "serverless is the future" ... no, "serverless is the norm" - it's just that so many are yet to realise this. Give it time, another five years or so -- https://twitter.com/swardley/status/1412001525191356418
 
 # Build vs Buy
