@@ -115,6 +115,7 @@
   - [Zanzibar-based implementations](https://authzed.com/blog/zanzibar-implementations/)
   
 - **Infrastructure Facets**
+  - Data - [Warehouse, Lake & Lakehouse](https://databricks.com/blog/2021/08/30/frequently-asked-questions-about-the-data-lakehouse.html)
   - Serverless - [“managed services that scale to zero”](https://redmonk.com/rstephens/2018/12/14/serverless-more-than-just-functions/) 
     - Serverless - [Well-Architected Serverless](https://www.youtube.com/watch?v=NFtZSvywRew&t=3071s)
   - As Software - https://www.pulumi.com/docs/intro/concepts/
