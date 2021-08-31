@@ -43,6 +43,9 @@
 - **Community**
   - https://github.com/saas-community
   
+- **Tech Stack**
+  - https://about.gitlab.com/handbook/business-technology/tech-stack/
+
 **Products** - Discovery: https://stackshare.io/categories | https://www.producthunt.com/
   
 - **Customer** 
