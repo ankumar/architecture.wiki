@@ -107,15 +107,15 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 3. Tech Docs - Easy to Write, Maintain, Find & Use
 4. Infrastructure - Manage your services, not clusters
 
-# Observability
+## 3. RFC - Observability
 
 “Observability is a measure of how well internal states of a system can be inferred from knowledge of its external outputs”. Kalman, 1960. Source: https://twitter.com/adrianco
 
 [Observability — A 3-Year Retrospective](https://thenewstack.io/observability-a-3-year-retrospective/)
 
-## OpenTelemetry - Languages, SDK's, Libraries & Frameworks
+### OpenTelemetry - Languages, SDK's, Libraries & Frameworks
 
-### .NET
+1 .NET
 
 https://www.softwarepark.cc/blog/2021/1/29/tracing-io-in-net-core
 
