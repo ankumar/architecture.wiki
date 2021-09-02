@@ -67,7 +67,7 @@
   - https://sendgrid.com/ ...
 
 - **Finance**
-  - https://stripe.com/use-cases/saas 
+  - https://stripe.com/use-cases/saas  (https://stripe.com/docs)
   - https://plaid.com/ ...
 
 - **Health**
