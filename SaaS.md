@@ -16,6 +16,8 @@
 
 **"Open"**
 
+> “Open standards are the best way to make sure that everybody in the industry is involved in setting the direction of technology in our industry.” --https://venturebeat.com/2021/08/09/why-major-fintech-players-are-already-embracing-open-api-standards-vb-live/
+
 > Open protocols backed by proprietary implementations is the future of managed services. -- https://twitter.com/kelseyhightower/status/1428411566307766272
 
 > Circa 2008 on Open Source vs Open Standards [1] & lack of portability between SaaS [2]
