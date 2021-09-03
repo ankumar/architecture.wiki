@@ -75,10 +75,10 @@
   - https://cloud.google.com/healthcare/docs/concepts/fhir ...
 
 - **Things** 
+  - https://eagle.io/
   - https://www.mapped.com/
   - https://www.zensors.com/
-  - https://eagle.io/
-
+  
 - **Cloud** 
   - https://www.pulumi.com/product/ (**Providers** - https://www.pulumi.com/docs/intro/cloud-providers/)
 ...
