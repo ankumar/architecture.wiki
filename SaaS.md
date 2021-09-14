@@ -84,9 +84,7 @@
 - **Infrastructure / Software** 
   - https://www.pulumi.com/docs/intro/cloud-providers
   - https://docs.dagger.io/reference/universe/README
-...
- 
-- **Database** - https://cloudwars.co/cloud-database-report/
+  - **Database** - https://cloudwars.co/cloud-database-report/
 Databricks 
 | Redis Labs
 | Neo4j
