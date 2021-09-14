@@ -81,7 +81,7 @@
   - https://www.mapped.com/
   - https://www.zensors.com/
   
-- **Cloud** 
+- **Infrastructure / Software** 
   - https://www.pulumi.com/docs/intro/cloud-providers
   - https://docs.dagger.io/reference/universe/README
 ...
