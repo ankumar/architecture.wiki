@@ -82,7 +82,8 @@
   - https://www.zensors.com/
   
 - **Cloud** 
-  - https://www.pulumi.com/product/ (**Providers** - https://www.pulumi.com/docs/intro/cloud-providers/)
+  - https://www.pulumi.com/docs/intro/cloud-providers
+  - https://docs.dagger.io/reference/universe/README
 ...
  
 - **Database** - https://cloudwars.co/cloud-database-report/
