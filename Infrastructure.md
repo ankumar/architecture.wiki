@@ -9,8 +9,8 @@
     * SOAP APIs - https://www.postman.com/cs-demo/workspace/public-soap-apis/overview 
     * REST APIs - https://www.postman.com/cs-demo/workspace/public-rest-apis/overview 
     * GraphQL APIs - https://www.postman.com/cs-demo/workspace/public-graphql-apis/overview 
-  * Auth
-    * RBAC - https://puppet.com/docs/pe/2021.2/rbac-api.html
+ 
+  * RBAC - https://puppet.com/docs/pe/2021.2/rbac-api.html
  
 
 # Auth
