@@ -29,16 +29,6 @@
     * Anthos - https://cloud.google.com/anthos/docs/setup/public-cloud
   * Introducing AWS App Runner - https://aws.amazon.com/blogs/containers/introducing-aws-app-runner/
   
-# Data
-
-* Processing
-* Warehouse
-* Vizualization
-* Orchestration
-  * Scheduler
-  * Workflows
-  * Pub/Sub
-
 # Testing
   * [talk about testing](https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/)
 
