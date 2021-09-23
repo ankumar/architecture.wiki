@@ -45,7 +45,7 @@
 - **Patterns**
   - Applications - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html) | 
   - Architecture - https://www.enterpriseintegrationpatterns.com/ramblings.html | https://microservices.io/patterns/microservices.html
-  - https://www.api.expert/collection/enterprise-it | https://docs.microsoft.com/en-us/graph/overview | https://developer.salesforce.com/ |  
+  - Build - https://www.api.expert/collection/enterprise-it | https://docs.microsoft.com/en-us/graph/overview | https://developer.salesforce.com/ |  
 
 - **Tech Stack**
   - https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c
