@@ -101,8 +101,8 @@ Databricks
 | 
 
 - **Build**
-  - https://supabase.io/
   - https://bedrock.mxstbr.com/
+  - https://supabase.io/
   - https://retool.com/
   - https://www.onegraph.com/
   - https://wso2.com/choreo/
