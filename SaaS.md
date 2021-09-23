@@ -6,12 +6,6 @@
 
 [Is the modern analytics stack unbundling, or consolidating?](https://sisudata.com/blog/modern-analytics-stack)
 
-**Boost**
-
-> Our mission is to create a community-driven suite of extensible building blocks for Software-as-a-Service (SaaS) builders. Our goal is to foster an open environment for developing and sharing reusable code that accelerates the ability to deliver and operate multi-tenant SaaS solutions on AWS. -- AWS SaaS Boost, https://aws.amazon.com/partners/saas-boost/ 
-
-> One slide which says it all. Before anyone goes "serverless is the future" ... no, "serverless is the norm" - it's just that so many are yet to realise this. Give it time, another five years or so -- https://twitter.com/swardley/status/1412001525191356418
-
 **API's**
 
 > "Over the past decade we have seen nearly every industry unlock innovation at scale through a single platform API that abstracts away the historical complexities inherent to that industry. **Twilio** for communications, **Stripe** for payments, **Plaid** for financial records, **Segment** for customer records, and now Mapped for IoT." -- https://blog.mapped.com/ 
@@ -29,6 +23,12 @@
 > 1. https://blog.gardeviance.org/2008/05/data-portability-radioactive-agpl-and.html
 > 2. https://blog.gardeviance.org/2008/03/saas-utility-and-clouds.html 
 > 3. https://blog.gardeviance.org/2008/02/market-forces-part-iv-open-source-vs.html
+
+**Boost**
+
+> Our mission is to create a community-driven suite of extensible building blocks for Software-as-a-Service (SaaS) builders. Our goal is to foster an open environment for developing and sharing reusable code that accelerates the ability to deliver and operate multi-tenant SaaS solutions on AWS. -- AWS SaaS Boost, https://aws.amazon.com/partners/saas-boost/ 
+
+> One slide which says it all. Before anyone goes "serverless is the future" ... no, "serverless is the norm" - it's just that so many are yet to realise this. Give it time, another five years or so -- https://twitter.com/swardley/status/1412001525191356418
 
 # Build vs Buy
 
@@ -52,7 +52,7 @@
 
 **Products** - Discovery: https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
 
-- **Templates**
+- **Boost**
   - https://bedrock.mxstbr.com/
   - https://supabase.io/
   - https://retool.com/
