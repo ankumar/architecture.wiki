@@ -3,6 +3,7 @@
 > History only rhymes, and unlike productivity software, SaaS is not a single horizontal market. But there are some big clusters that seem ripe for consolidation, as well as across verticals. **ERP** in fact was an early example of functional consolidation, one that started in manufacturing and spread to other industries. The question for SaaS Universe™ inhabitants is are you a consolidator or the consolidated? -- https://www.platformonomics.com/2021/05/saas-sprawl-and-the-potential-for-market-consolidation/
 
 [SaaS, the Past, Present and Future - A Continuum...](https://www.linkedin.com/pulse/saas-past-present-future-continuum-dr-srikanth-sundararajan/)
+
 [Is the modern analytics stack unbundling, or consolidating?](https://sisudata.com/blog/modern-analytics-stack)
 
 **Boost**
