@@ -100,7 +100,7 @@ Databricks
 | Timescale
 | 
 
-- **Build**
+- **Templates**
   - https://bedrock.mxstbr.com/
   - https://supabase.io/
   - https://retool.com/
