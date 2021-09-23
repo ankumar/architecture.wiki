@@ -43,7 +43,7 @@
 > Developing and running transformative applications in the cloud requires innovative technology, infrastructure, and services. It also requires a foundation of trust and stability, so organizations have the confidence to make long-term investments on our platform. -- https://cloud.google.com/blog/topics/inside-google-cloud/new-api-stability-tenets-govern-google-enterprise-apis
 
 - **Patterns**
-  - Applications - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html) | / [Oracle Cloud Infrastructure](https://docs.oracle.com/en-us/iaas/Content/home.htm)
+  - Applications - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html) | 
   - Architecture - https://www.enterpriseintegrationpatterns.com/ramblings.html | https://microservices.io/patterns/microservices.html
   - https://www.api.expert/collection/enterprise-it | https://docs.microsoft.com/en-us/graph/overview | https://developer.salesforce.com/ |  
 
