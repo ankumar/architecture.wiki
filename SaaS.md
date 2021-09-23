@@ -96,7 +96,7 @@
   - https://www.pulumi.com/docs/intro/cloud-providers
   - https://docs.dagger.io/reference/universe/README
   - **Database** - https://cloudwars.co/cloud-database-report/
-Databricks 
+, Databricks 
 | Redis Labs
 | Neo4j
 | Cockroach Labs
