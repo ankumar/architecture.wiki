@@ -18,8 +18,9 @@
   * [Shades of Conway's Law](https://thinkinglabs.io/articles/2021/05/07/shades-of-conways-law.html)
 
 * Domain-Driven	Design (TripleD :stuck_out_tongue_winking_eye: https://en.wikipedia.org/wiki/Diners,_Drive-Ins_and_Dives)
+Build a shared understanding, Use ubiquitous language, Express in domain models, Separate by bounded contexts
+  * https://verraes.net/2021/09/what-is-domain-driven-design-ddd/
   * https://github.com/ddd-crew/ddd-starter-modelling-process
-  * https://www.susannekaiser.net/conferences/slides/yow-adaptive-systems-2020.pdf 
   * https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf
   * https://twitter.com/ntcoding/status/1381249293315682307 
 
