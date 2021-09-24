@@ -50,7 +50,7 @@
   - https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c
   - https://about.gitlab.com/handbook/business-technology/tech-stack/
 
-**Products** - Discovery: https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
+**Products Unbundling** - Discovery: https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
 
 - **Boost**
   - https://bedrock.mxstbr.com/
