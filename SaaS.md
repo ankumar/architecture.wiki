@@ -50,7 +50,7 @@
   - https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c
   - https://about.gitlab.com/handbook/business-technology/tech-stack/
 
-**Products Unbundling** - Discovery: https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
+**Products** - Discovery: https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
 
 - **Boost**
   - https://bedrock.mxstbr.com/
@@ -59,11 +59,12 @@
   - https://www.onegraph.com/
   - https://wso2.com/choreo/
   - https://temporal.io/
-     
-- **Customer** 
-  - https://www.rocketlane.com/
-  - https://workos.com/
-  - https://heap.io/
+  
+- **Unbundling:**
+  - **Customer** 
+    - https://www.rocketlane.com/
+    - https://workos.com/
+    - https://heap.io/
 
 - **Security** 
   - https://www.prancer.io/
