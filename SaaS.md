@@ -66,19 +66,19 @@
     - https://workos.com/
     - https://heap.io/
 
+  - **Auth**     
+    - https://auth0.com/blog/introducing-auth0-organizations/
+    - https://www.ory.sh/ | http://www.authzed.com | https://www.osohq.com/
+    - https://docs.microsoft.com/en-us/azure/active-directory/develop/
+    - https://oauth.io/ (120+ OAuth providers)
+
+  - **Communications**
+    - https://www.twilio.com/iot 
+    - https://sendgrid.com/ ...
+
 - **Security** 
   - https://www.prancer.io/
  
-- **Auth**     
-  - https://auth0.com/blog/introducing-auth0-organizations/
-  - https://www.ory.sh/ | http://www.authzed.com | https://www.osohq.com/
-  - https://docs.microsoft.com/en-us/azure/active-directory/develop/
-  - https://oauth.io/ (120+ OAuth providers)
-
-- **Communications**
-  - https://www.twilio.com/iot 
-  - https://sendgrid.com/ ...
-
 - **Finance**
   - https://stripe.com/use-cases/saas  (https://stripe.com/docs)
   - https://plaid.com/ ...
