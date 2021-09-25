@@ -48,9 +48,7 @@
     * Google Workspace (Formerly G Suite)
 
 ## Database
-  * MySQL / PostgreSQL
-  * Cassandra / Redis
-  - **Database** - https://cloudwars.co/cloud-database-report/
+  - https://cloudwars.co/cloud-database-report/
 , Databricks 
 | Redis Labs
 | Neo4j
