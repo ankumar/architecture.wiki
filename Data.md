@@ -1,5 +1,5 @@
 * Open Source
-- https://github.com/pinterest/querybook
+  - https://github.com/pinterest/querybook
 
 * Processing
 * Warehouse
