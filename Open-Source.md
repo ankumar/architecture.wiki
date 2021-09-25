@@ -1,3 +1,8 @@
+* https://github.com/pinterest/querybook
+* https://github.com/lightdash/lightdash
+
+--
+
 * https://github.com/ory 
 * https://www.keycloak.org/ 
 * https://www.authorizon.com/
