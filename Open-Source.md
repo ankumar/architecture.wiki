@@ -13,6 +13,9 @@
   * https://github.com/yahoo/k8s-athenz-istio-auth / https://www.athenz.io/comparison.html#general
   * https://www.athenz.io/
   * "extracted our common patterns around OIDC and JWT into a shared Go library that is now used between HashiCorp products. Really nice way to integrate auth and includes wonderful testing helpers. Much easier than direct low-level lib integration." - https://github.com/hashicorp/cap
+
+--
+
 * Kubernetes
   * https://kubernetes.io/docs/reference/access-authn-authz/authentication/  
   * https://backstage.io/docs/auth/ 
