@@ -92,21 +92,6 @@
   - https://www.mapped.com/
   - https://www.zensors.com/
   
-- **Infrastructure / Software** 
-  - https://www.pulumi.com/docs/intro/cloud-providers
-  - **Database** - https://cloudwars.co/cloud-database-report/
-, Databricks 
-| Redis Labs
-| Neo4j
-| Cockroach Labs
-| Couchbase
-| DataStax
-| Firebolt
-| MariaDB
-| Imply
-| PlanetScale
-| Timescale
-| 
 
 
 
