@@ -50,6 +50,19 @@
 ## Database
   * MySQL / PostgreSQL
   * Cassandra / Redis
+  - **Database** - https://cloudwars.co/cloud-database-report/
+, Databricks 
+| Redis Labs
+| Neo4j
+| Cockroach Labs
+| Couchbase
+| DataStax
+| Firebolt
+| MariaDB
+| Imply
+| PlanetScale
+| Timescale
+| 
 
 ## Queues
   * Kafka
@@ -59,7 +72,8 @@
 
 ## Security
   
-## 
-- https://docs.dagger.io/reference/universe/README
+## Software 
+ * https://www.pulumi.com/docs/intro/cloud-providers
+ * https://docs.dagger.io/reference/universe/README
 
 
