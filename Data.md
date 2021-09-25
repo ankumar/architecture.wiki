@@ -1,3 +1,5 @@
+* Products
+  - https://www.getdbt.com/
 * Open Source
   - https://github.com/pinterest/querybook
 
