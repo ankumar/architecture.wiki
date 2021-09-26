@@ -51,7 +51,7 @@
   - https://about.gitlab.com/handbook/business-technology/tech-stack/
   
 - **À la carte:**
-  - Discovery: https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
+  - **Discovery:** https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
 
   - **Boost**
     - https://bedrock.mxstbr.com/
