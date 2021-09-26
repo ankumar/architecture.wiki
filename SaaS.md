@@ -51,16 +51,16 @@
   - https://about.gitlab.com/handbook/business-technology/tech-stack/
 
 **Products** - Discovery: https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
-
-- **Boost**
-  - https://bedrock.mxstbr.com/
-  - https://supabase.io/
-  - https://retool.com/
-  - https://www.onegraph.com/
-  - https://wso2.com/choreo/
-  - https://temporal.io/
   
-- **Unbundling:**
+- **À la carte:**
+  - **Boost**
+    - https://bedrock.mxstbr.com/
+    - https://supabase.io/
+    - https://retool.com/
+    - https://www.onegraph.com/
+    - https://wso2.com/choreo/
+    - https://temporal.io/
+
   - **Customer** 
     - https://www.rocketlane.com/
     - https://workos.com/
