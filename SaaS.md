@@ -48,17 +48,17 @@
   - Tech Stack
     - https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c
     - https://about.gitlab.com/handbook/business-technology/tech-stack/
-  
-- **À la carte:**
-  - **Discovery:** https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
-
-  - **Boost**
+ - **Boost**
+    - https://jonmeyers.io/series/build-a-saas-platform-with-next-js-prisma-auth0-and-stripe  
     - https://bedrock.mxstbr.com/
     - https://supabase.io/
     - https://retool.com/
     - https://www.onegraph.com/
     - https://wso2.com/choreo/
     - https://temporal.io/
+  
+- **À la carte:**
+  - **Discovery:** https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
 
   - **Customer** 
     - https://www.rocketlane.com/
