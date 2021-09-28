@@ -58,38 +58,37 @@
     - https://temporal.io/
   
 - **À la carte:**
-  - **Discovery:** https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
+  - **Search & Browse:** https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
 
-  - **Customer** 
-    - https://www.rocketlane.com/
-    - https://workos.com/
-    - https://heap.io/
+  - **Function:**
+    - **Customer** 
+      - https://www.rocketlane.com/
+      - https://workos.com/
+      - https://heap.io/
 
-  - **Auth**     
-    - https://auth0.com/blog/introducing-auth0-organizations/
-    - https://www.ory.sh/ | http://www.authzed.com | https://www.osohq.com/
-    - https://docs.microsoft.com/en-us/azure/active-directory/develop/
-    - https://oauth.io/ (120+ OAuth providers)
+    - **Auth**     
+      - https://auth0.com/blog/introducing-auth0-organizations/
+      - https://www.ory.sh/ | http://www.authzed.com | https://www.osohq.com/
+      - https://docs.microsoft.com/en-us/azure/active-directory/develop/
+      - https://oauth.io/ (120+ OAuth providers)
 
-  - **Communications**
-    - https://www.twilio.com/iot 
-    - https://sendgrid.com/ ...
+    - **Communications**
+      - https://www.twilio.com/iot 
+      - https://sendgrid.com/ ...
 
-- **Security** 
-  - https://www.prancer.io/
+    - **Security** 
+      - https://www.prancer.io/
  
-- **Finance**
-  - https://stripe.com/use-cases/saas  (https://stripe.com/docs)
-  - https://plaid.com/ ...
+  - **Industry:**
+    - **Finance**
+      - https://stripe.com/use-cases/saas  (https://stripe.com/docs)
+      - https://plaid.com/ ...
 
-- **Health**
-  - https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
-  - https://cloud.google.com/healthcare/docs/concepts/fhir ...
+    - **Health**
+      - https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
+      - https://cloud.google.com/healthcare/docs/concepts/fhir ...
 
-- **Things** 
-  - https://eagle.io/
-  - https://www.mapped.com/
-  - https://www.zensors.com/
+
   
 
 
