@@ -76,6 +76,11 @@
       - https://www.twilio.com/iot 
       - https://sendgrid.com/ ...
 
+    - **Things** 
+      - https://eagle.io/
+      - https://www.mapped.com/
+      - https://www.zensors.com/
+    
     - **Security** 
       - https://www.prancer.io/
  
