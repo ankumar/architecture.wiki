@@ -7,7 +7,7 @@
 
 --
 
-* Warehouse:
+* Database / Warehouse:
   * https://www.firebolt.io/resources/cloud-data-warehouse-comparison
 
 -- 
@@ -16,4 +16,3 @@
   * https://datahubproject.io/docs/ 
 * Wrangling:
   * https://www.getdbt.com/
-* Database:
