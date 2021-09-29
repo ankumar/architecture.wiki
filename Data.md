@@ -1,5 +1,5 @@
-* Model-Driven like https://beta.openai.com/examples
-* Data-Driven like ?
+* Models like https://beta.openai.com/examples
+* Data like ?
 
 --
 * Vizualization
