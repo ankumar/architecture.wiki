@@ -1,4 +1,5 @@
 * Models like https://beta.openai.com/examples
+  * ["due to the cost of training, it wasn't feasible to retrain the model."](https://spectrum.ieee.org/deep-learning-computational-cost)
 * Analytics like https://sisudata.com/
 
 --
