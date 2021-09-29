@@ -7,6 +7,8 @@
 
 --
 
+* Metadata:
+  * https://datahubproject.io/docs/ 
 * Wrangling:
   * https://www.getdbt.com/
 
