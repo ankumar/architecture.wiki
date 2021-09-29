@@ -1,8 +1,9 @@
 > [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
 
+* [Wardley Maps + DDD + Team Topologies](https://www.susannekaiser.net/conferences/slides/meetup_ddd_socal_2021.pdf)
 * [https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer))
 * [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
-* [Wardley Maps + DDD + Team Topologies](https://www.susannekaiser.net/conferences/slides/meetup_ddd_socal_2021.pdf)
+
 
 [![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
 
