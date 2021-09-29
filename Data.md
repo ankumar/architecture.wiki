@@ -1,8 +1,8 @@
 * Model-Driven like https://beta.openai.com/ 
-
-* Vizualization
-
 * Data-Driven like ?
+
+--
+* Vizualization
 
 --
 
