@@ -1,4 +1,4 @@
-* Model-Driven like https://beta.openai.com/ 
+* Model-Driven like https://beta.openai.com/examples
 * Data-Driven like ?
 
 --
