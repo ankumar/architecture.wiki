@@ -1,6 +1,6 @@
 * Models:
-  * [Coding](https://spectrum.ieee.org/openai-wont-replace-coders)
-  * [More Samples](https://beta.openai.com/examples)
+  * [Code](https://spectrum.ieee.org/openai-wont-replace-coders)
+  * [More Tasks](https://beta.openai.com/examples)
     * [Cost of Training - "due to the cost of training, it wasn't feasible to retrain the model."](https://spectrum.ieee.org/deep-learning-computational-cost)
 * Analytics like https://sisudata.com/
 
