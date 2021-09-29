@@ -13,4 +13,4 @@
 --
 
 * Warehouse:
-  * https://www.firebolt.io
+  * https://www.firebolt.io/resources/cloud-data-warehouse-comparison
