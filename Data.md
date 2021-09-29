@@ -1,10 +1,16 @@
-* Products
-  - https://www.getdbt.com/
+* Model-Driven like https://beta.openai.com/ 
 
-* Processing
-* Warehouse
 * Vizualization
-* Orchestration
+
+* Data-Driven like ?
+
+--
+
+* Processing & Orchestration
   * Scheduler
   * Workflows
   * Pub/Sub
+
+- https://www.getdbt.com/
+
+* Warehouse
