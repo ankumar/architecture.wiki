@@ -7,10 +7,6 @@
 
 --
 
-* Vizualization
-
---
-
 - https://www.getdbt.com/
 
 --
