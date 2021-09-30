@@ -5,6 +5,7 @@
 
 --
 
+* https://github.com/authzed
 * https://github.com/ory 
 * https://www.keycloak.org/ 
 * https://www.authorizon.com/
