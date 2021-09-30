@@ -47,7 +47,7 @@
 - **Status** - https://statuscast.com/cloud-app-integrations/
 
 - **Patterns**
-  - Applications, OnPrem -> SaaS? - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html) | 
+  - Applications, OnPrem (Private Infra) -> SaaS? - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html) | 
   - Tech Stack:
     - https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c
     - https://about.gitlab.com/handbook/business-technology/tech-stack/
