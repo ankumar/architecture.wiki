@@ -12,7 +12,8 @@
 
 --
 
-* Opendata:
+* Privatedata:
+* Opendata (Public):
   * https://github.com/quiltdata/quilt 
 * Metadata:
   * https://datahubproject.io/
