@@ -1,5 +1,7 @@
 * https://github.com/pinterest/querybook
 * https://github.com/lightdash/lightdash
+* https://datahubproject.io/
+* https://open-metadata.org/
 
 --
 
