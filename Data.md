@@ -15,7 +15,7 @@
 * Opendata:
   * https://github.com/quiltdata/quilt 
 * Metadata:
-  * https://datahubproject.io/docs/ 
+  * https://datahubproject.io/
   * https://open-metadata.org/
 * Wrangling:
   * https://www.getdbt.com/
