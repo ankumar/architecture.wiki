@@ -10,8 +10,10 @@
 * Database / Warehouse:
   * https://www.firebolt.io/resources/cloud-data-warehouse-comparison
 
--- 
+--
 
+* Opendata:
+  * https://github.com/quiltdata/quilt 
 * Metadata:
   * https://datahubproject.io/docs/ 
 * Wrangling:
