@@ -64,7 +64,7 @@
 | 
 
 ## Queues
-  * Kafka
+  * Kafka or Kafka compat
 
 ## Monitoring
   * https://opentelemetry.io/
