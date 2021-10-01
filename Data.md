@@ -30,3 +30,5 @@ CMU:
 * Private data:
 > Organizations have vast amounts of confidential data locked down due to privacy concerns. Opaque Systems makes confidential data useful by enabling secure analytics and machine learning on encrypted data that comes from one or more sources.
 With Opaque Systems, organizations can analyze encrypted data in the cloud using popular tools like Apache Spark, while ensuring that their data is never exposed unencrypted to the cloud provider. -- https://opaque.co/
+
+> Confidential computing is most commonly used in financial services and health care industries and by government agencies, but every industry can benefit from it. -- https://azure.microsoft.com/en-us/solutions/confidential-compute/#customer-stories
