@@ -10,6 +10,10 @@ UC Berkeley:
   * [After Databricks](https://rise.cs.berkeley.edu/blog/the-inside-story-of-how-uc-berkeley-became-the-incubator-for-red-hot-enterprise-startups-databricks-sifive-and-anyscale/)
     * [Anyscale](https://docs.ray.io/en/master/index.html)
 
+CMU:
+  * https://ottertune.com/
+  * https://db.cs.cmu.edu/seminar2021-dose2/
+
 --
 
 * Database / Warehouse:
