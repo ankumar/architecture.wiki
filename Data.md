@@ -16,10 +16,9 @@ UC Berkeley - [After Databricks](https://rise.cs.berkeley.edu/blog/the-inside-st
   * https://www.firebolt.io/resources/cloud-data-warehouse-comparison
 * Wrangling:
   * https://www.getdbt.com/
-* Private data:
+* Metadata:
   * </>
 * Open (Public?) data :
   * https://github.com/quiltdata/quilt 
-* Metadata:
+* Private data:
   * </>
-
