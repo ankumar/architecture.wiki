@@ -10,11 +10,12 @@
 
 * Database / Warehouse:
   * https://www.firebolt.io/resources/cloud-data-warehouse-comparison
+* Wrangling:
+  * https://www.getdbt.com/
 * Private data:
   * </>
 * Open (Public?) data :
   * https://github.com/quiltdata/quilt 
 * Metadata:
   * </>
-* Wrangling:
-  * https://www.getdbt.com/
+
