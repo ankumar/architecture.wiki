@@ -1,7 +1,7 @@
-* https://github.com/pinterest/querybook
-* https://github.com/lightdash/lightdash
-* https://datahubproject.io/
-* https://open-metadata.org/
+* Experience/ UI - https://github.com/pinterest/querybook
+* Looker ( Open Source) - https://github.com/lightdash/lightdash
+* Data Catalog (From LinkedIn Team) - https://datahubproject.io/
+* Metadata - https://open-metadata.org/
 
 --
 
