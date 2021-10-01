@@ -28,4 +28,7 @@ CMU:
 * Open (Public?) data :
   * https://github.com/quiltdata/quilt 
 * Private data:
+> Organizations have vast amounts of confidential data locked down due to privacy concerns. Opaque Systems makes confidential data useful by enabling secure analytics and machine learning on encrypted data that comes from one or more sources.
+
+With Opaque Systems, organizations can analyze encrypted data in the cloud using popular tools like Apache Spark, while ensuring that their data is never exposed unencrypted to the cloud provider.
   * https://opaque.co/
