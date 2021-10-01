@@ -1,6 +1,10 @@
+Modern Data Stack - https://sisudata.com/blog/modern-analytics-stack
+Citizen Data science - https://future.a16z.com/solo-workers-software-stack/
+> "due to the cost of training, it wasn't feasible to retrain the model."
+[Cost of Training](https://spectrum.ieee.org/deep-learning-computational-cost)
+
 OpenAI:
 * [Applications](https://beta.openai.com/examples)
-  * [Cost of Training - "due to the cost of training, it wasn't feasible to retrain the model."](https://spectrum.ieee.org/deep-learning-computational-cost)
 * [Can Code](https://spectrum.ieee.org/openai-wont-replace-coders)
 
 Stanford:
