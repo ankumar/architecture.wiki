@@ -1,18 +1,20 @@
-* Models:
-  * [Applications](https://beta.openai.com/examples)
-    * [Cost of Training - "due to the cost of training, it wasn't feasible to retrain the model."](https://spectrum.ieee.org/deep-learning-computational-cost)
-    * [Distributed](https://docs.ray.io/en/master/index.html)
-  * [Code](https://spectrum.ieee.org/openai-wont-replace-coders)
+* [OpenAI / Applications](https://beta.openai.com/examples)
+  * [Cost of Training - "due to the cost of training, it wasn't feasible to retrain the model."](https://spectrum.ieee.org/deep-learning-computational-cost)
+* [OpenAI / Can Code](https://spectrum.ieee.org/openai-wont-replace-coders)
+
 * Analytics:
   * https://sisudata.com/
+  * [Distributed](https://docs.ray.io/en/master/index.html)
 
 --
 
 * Database / Warehouse:
   * https://www.firebolt.io/resources/cloud-data-warehouse-comparison
 * Private data:
+  * </>
 * Open (Public?) data :
   * https://github.com/quiltdata/quilt 
 * Metadata:
+  * </>
 * Wrangling:
   * https://www.getdbt.com/
