@@ -4,7 +4,11 @@
 
 * Analytics:
   * https://sisudata.com/
-  * [Distributed](https://docs.ray.io/en/master/index.html)
+
+--
+UC Berkeley
+
+  * [Anyscale](https://docs.ray.io/en/master/index.html)
 
 --
 
