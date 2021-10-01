@@ -30,7 +30,7 @@ CMU:
   * https://www.getdbt.com/
 * Metadata:
   * </>
-* Open (Public?) data :
+* Open (Public?), datahubs:
   * https://github.com/quiltdata/quilt 
 * Private data:
 > Organizations have vast amounts of confidential data locked down due to privacy concerns. Opaque Systems makes confidential data useful by enabling secure analytics and machine learning on encrypted data that comes from one or more sources.
