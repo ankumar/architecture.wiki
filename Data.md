@@ -2,7 +2,9 @@
   * [Cost of Training - "due to the cost of training, it wasn't feasible to retrain the model."](https://spectrum.ieee.org/deep-learning-computational-cost)
 * [OpenAI / Can Code](https://spectrum.ieee.org/openai-wont-replace-coders)
 
-* Analytics:
+--
+
+Stanford
   * https://sisudata.com/
 
 --
