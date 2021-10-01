@@ -1,4 +1,4 @@
-* Experience/ UI - https://github.com/pinterest/querybook
+* Experience / UI - https://github.com/pinterest/querybook
 * Looker ( Open Source) - https://github.com/lightdash/lightdash
 * Metadata (From LinkedIn Team) - https://datahubproject.io/
 * Metadata (From Uber Team) - https://open-metadata.org/
