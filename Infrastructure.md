@@ -1,5 +1,3 @@
-“computation may someday be organized as a public utility, just as the telephone system is a public utility. We can envisage computer service companies whose subscribers are connected to them [...]. Each subscriber needs to pay only for the capacity that he actually uses, but he has access to all programming languages characteristic of a very large system.”
-
 # APIs
  * [History of APIs](https://history.apievangelist.com/) 
  * API 360 - **“your data model is not your object model is not your resource model is not your message model”**
@@ -36,6 +34,8 @@
   * [talk about testing](https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/)
 
 # As a service
+
+“computation may someday be organized as a public utility, just as the telephone system is a public utility. We can envisage computer service companies whose subscribers are connected to them [...]. Each subscriber needs to pay only for the capacity that he actually uses, but he has access to all programming languages characteristic of a very large system.”
 
 ## Identity Providers (IdPs)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/)
