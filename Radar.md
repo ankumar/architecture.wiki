@@ -43,6 +43,29 @@ Technologies not recommended to be used for new projects. Technologies that we t
   * https://github.com/zalando/tech-radar
   * https://storage.googleapis.com/wf-techradar-prod/index.html
   
+## APIs
+ * [History of APIs](https://history.apievangelist.com/) 
+ * API 360 - **“your data model is not your object model is not your resource model is not your message model”**
+    * [API design 101](https://cloud.google.com/blog/products/api-management/api-design-101-links-our-most-popular-posts)
+    * [Level 3 REST](https://level3.rest/)
+    * [API Design Systems](https://apidesign.systems/)
+  * Postman Public workspaces, Ex: https://www.postman.com/salesforce-developers 
+    * Products API Blueprint - https://www.postman.com/api-evangelist/workspace/products-api-blueprint/overview 
+    * AWS Workspace - https://www.postman.com/api-evangelist/workspace/amazon-web-services-aws/overview 
+    * SOAP APIs - https://www.postman.com/cs-demo/workspace/public-soap-apis/overview 
+    * REST APIs - https://www.postman.com/cs-demo/workspace/public-rest-apis/overview 
+    * GraphQL APIs - https://www.postman.com/cs-demo/workspace/public-graphql-apis/overview 
+ 
+  * RBAC - https://puppet.com/docs/pe/2021.2/rbac-api.html
+ 
+## Auth
+
+### Identity Platforms
+  * [AWS Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html)
+  * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/)
+  * [Google Cloud](https://cloud.google.com/identity-platform)
+  * [Okta / Auth0](https://auth0.com/intro-to-iam/)
+
 ## Data
 
 ### IoT
