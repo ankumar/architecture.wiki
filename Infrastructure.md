@@ -1,38 +1,3 @@
-# APIs
- * [History of APIs](https://history.apievangelist.com/) 
- * API 360 - **“your data model is not your object model is not your resource model is not your message model”**
-    * [API design 101](https://cloud.google.com/blog/products/api-management/api-design-101-links-our-most-popular-posts)
-    * [Level 3 REST](https://level3.rest/)
-    * [API Design Systems](https://apidesign.systems/)
-  * Postman Public workspaces, Ex: https://www.postman.com/salesforce-developers 
-    * Products API Blueprint - https://www.postman.com/api-evangelist/workspace/products-api-blueprint/overview 
-    * AWS Workspace - https://www.postman.com/api-evangelist/workspace/amazon-web-services-aws/overview 
-    * SOAP APIs - https://www.postman.com/cs-demo/workspace/public-soap-apis/overview 
-    * REST APIs - https://www.postman.com/cs-demo/workspace/public-rest-apis/overview 
-    * GraphQL APIs - https://www.postman.com/cs-demo/workspace/public-graphql-apis/overview 
- 
-  * RBAC - https://puppet.com/docs/pe/2021.2/rbac-api.html
- 
-
-# Auth
-
-## Identity Platforms
-  * [AWS Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html)
-  * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/)
-  * [Google Cloud](https://cloud.google.com/identity-platform)
-  * [Okta / Auth0](https://auth0.com/intro-to-iam/)
- 
-# Containers
-
-* Easy Way?
-  * GCP Cloud Run - https://cloud.google.com/run/
-    * FAQ - https://github.com/ahmetb/cloud-run-faq 
-    * Anthos - https://cloud.google.com/anthos/docs/setup/public-cloud
-  * Introducing AWS App Runner - https://aws.amazon.com/blogs/containers/introducing-aws-app-runner/
-  
-# Testing
-  * [talk about testing](https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/)
-
 # As a service
 
 “computation may someday be organized as a public utility, just as the telephone system is a public utility. We can envisage computer service companies whose subscribers are connected to them [...]. Each subscriber needs to pay only for the capacity that he actually uses, but he has access to all programming languages characteristic of a very large system.”
@@ -76,5 +41,40 @@
 ## Software 
  * https://www.pulumi.com/docs/intro/cloud-providers
  * https://docs.dagger.io/reference/universe/README
+
+# APIs
+ * [History of APIs](https://history.apievangelist.com/) 
+ * API 360 - **“your data model is not your object model is not your resource model is not your message model”**
+    * [API design 101](https://cloud.google.com/blog/products/api-management/api-design-101-links-our-most-popular-posts)
+    * [Level 3 REST](https://level3.rest/)
+    * [API Design Systems](https://apidesign.systems/)
+  * Postman Public workspaces, Ex: https://www.postman.com/salesforce-developers 
+    * Products API Blueprint - https://www.postman.com/api-evangelist/workspace/products-api-blueprint/overview 
+    * AWS Workspace - https://www.postman.com/api-evangelist/workspace/amazon-web-services-aws/overview 
+    * SOAP APIs - https://www.postman.com/cs-demo/workspace/public-soap-apis/overview 
+    * REST APIs - https://www.postman.com/cs-demo/workspace/public-rest-apis/overview 
+    * GraphQL APIs - https://www.postman.com/cs-demo/workspace/public-graphql-apis/overview 
+ 
+  * RBAC - https://puppet.com/docs/pe/2021.2/rbac-api.html
+ 
+
+# Auth
+
+## Identity Platforms
+  * [AWS Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html)
+  * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/)
+  * [Google Cloud](https://cloud.google.com/identity-platform)
+  * [Okta / Auth0](https://auth0.com/intro-to-iam/)
+ 
+# Containers
+
+* Easy Way?
+  * GCP Cloud Run - https://cloud.google.com/run/
+    * FAQ - https://github.com/ahmetb/cloud-run-faq 
+    * Anthos - https://cloud.google.com/anthos/docs/setup/public-cloud
+  * Introducing AWS App Runner - https://aws.amazon.com/blogs/containers/introducing-aws-app-runner/
+  
+# Testing
+  * [talk about testing](https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/)
 
 
