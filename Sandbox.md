@@ -12,6 +12,10 @@ Let's GET HandsOn ...
 ---
 
 **Data**
+  - [](https://setu.co/data/account-aggregator) 
+
+-- https://yourstory.com/2021/08/setu-launches-sandbox-account-aggregator-api-fintech-developers-startups/amp
+  
   - [DBpedia](https://www.dbpedia.org/)
   
   - [Wikidata](https://www.wikidata.org/wiki/Wikidata:Project_chat#Wikidata:Query_Builder_has_been_deployed)
