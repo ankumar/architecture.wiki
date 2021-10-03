@@ -12,7 +12,7 @@ Let's GET HandsOn ...
 ---
 
 **Data**
-  - [](https://setu.co/data/account-aggregator) 
+  - [Account Aggregator](https://setu.co/data/account-aggregator) 
 
 -- https://yourstory.com/2021/08/setu-launches-sandbox-account-aggregator-api-fintech-developers-startups/amp
   
