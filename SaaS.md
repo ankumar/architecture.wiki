@@ -42,10 +42,8 @@
 
 - **Architecture** - https://www.enterpriseintegrationpatterns.com/ramblings.html | https://microservices.io/patterns/microservices.html | https://www.api.expert/collection/enterprise-it | https://docs.microsoft.com/en-us/graph/overview | https://developer.salesforce.com/ |  
 
-- **Status** - https://statuscast.com/cloud-app-integrations/
-
 - **Patterns**
-  - Applications, OnPrem (Private Infra) -> SaaS? - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html) | 
+  - Applications: OnPrem (Private Infra) -> SaaS? - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html) | 
   - Tech Stack:
     - https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c
     - https://about.gitlab.com/handbook/business-technology/tech-stack/
@@ -59,6 +57,8 @@
     - https://temporal.io/
   
 - **À la carte:**
+  - **Status** - https://statuscast.com/cloud-app-integrations/
+
   - **Search & Browse:** https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
 
   - **Function:**
