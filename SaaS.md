@@ -37,7 +37,7 @@
 
 > Why is it so hard to decide to buy? -- https://skamille.medium.com/why-is-it-so-hard-to-decide-to-buy-d86fee98e88e
 
-- **Enterprise**
+## **Enterprise**
 > Developing and running transformative applications in the cloud requires innovative technology, infrastructure, and services. It also requires a foundation of trust and stability, so organizations have the confidence to make long-term investments on our platform. -- https://cloud.google.com/blog/topics/inside-google-cloud/new-api-stability-tenets-govern-google-enterprise-apis
 
 - **Architecture** - https://www.enterpriseintegrationpatterns.com/ramblings.html | https://microservices.io/patterns/microservices.html | https://www.api.expert/collection/enterprise-it | https://docs.microsoft.com/en-us/graph/overview | https://developer.salesforce.com/ |  
@@ -56,7 +56,7 @@
     - https://wso2.com/choreo/
     - https://temporal.io/
   
-- **À la carte:**
+## À la carte:
   
 - **Status dashboard** - https://statuscast.com/cloud-app-integrations/
 > Introduced 2008 https://aws.amazon.com/blogs/aws/the-service-hea/
