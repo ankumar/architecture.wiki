@@ -61,7 +61,7 @@
 
   - **Search & Browse:** https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
 
-  - **Function:**
+  - **Functions:**
     - **Customer** 
       - https://www.rocketlane.com/
       - https://workos.com/
