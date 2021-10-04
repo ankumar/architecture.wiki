@@ -95,7 +95,11 @@
       - https://cloud.google.com/healthcare/docs/concepts/fhir ...
 
 # Pricing
-  
+
+</>
+
+#   
+
 [SaaS, the Past, Present and Future - A Continuum...](https://www.linkedin.com/pulse/saas-past-present-future-continuum-dr-srikanth-sundararajan/)
 
 
