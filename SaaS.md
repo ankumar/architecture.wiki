@@ -96,7 +96,7 @@
       - https://azure.microsoft.com/en-us/services/azure-api-for-fhir/
       - https://cloud.google.com/healthcare/docs/concepts/fhir ...
 
-# Pricing
+## Pricing
 
 </>
 
