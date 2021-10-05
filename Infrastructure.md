@@ -40,8 +40,7 @@ Databricks
 | MariaDB
 | Imply
 | PlanetScale
-| Timescale
-| 
+| Timescale | 
 
 ## Queues
   * Kafka or Kafka compat
