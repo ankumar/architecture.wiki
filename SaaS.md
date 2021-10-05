@@ -58,7 +58,15 @@
   
 ## À la carte:
   
-> Introduced 2008 https://aws.amazon.com/blogs/aws/the-service-hea/ - **Status dashboard** - https://statuscast.com/cloud-app-integrations/
+> Introduced 2008 https://aws.amazon.com/blogs/aws/the-service-hea/ 
+- **Status dashboard** - https://statuscast.com/cloud-app-integrations/
+  - AWS Service Health Dashboard 
+  - Microsoft Azure Status
+  - Google Cloud Status Dashboard
+  - Oracle Cloud Infrastructure Status
+  - Alibaba Cloud condition monitoring
+  - IBM Cloud Status
+  - Cloudflare System Status
 
   - **Search & Browse:** https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
 
