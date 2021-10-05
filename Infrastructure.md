@@ -29,7 +29,8 @@
 
 ## Database
   - https://cloudwars.co/cloud-database-report/
-, Databricks 
+
+Databricks 
 | Redis Labs
 | Neo4j
 | Cockroach Labs
