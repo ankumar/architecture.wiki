@@ -58,8 +58,7 @@
   
 ## À la carte:
   
-- **Status dashboard** - https://statuscast.com/cloud-app-integrations/
-> Introduced 2008 https://aws.amazon.com/blogs/aws/the-service-hea/
+> Introduced 2008 https://aws.amazon.com/blogs/aws/the-service-hea/ - **Status dashboard** - https://statuscast.com/cloud-app-integrations/
 
   - **Search & Browse:** https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
 
