@@ -50,7 +50,7 @@
 
 ## Security
   
-## Software 
+## Apps 
  * https://www.pulumi.com/docs/intro/cloud-providers
  * https://docs.dagger.io/reference/universe/README
  
