@@ -2,7 +2,7 @@
 
 ## Business 
  * Providers - https://www.pulumi.com/docs/intro/cloud-providers
- * Apps - https://docs.dagger.io/reference/universe/README
+ * Apps - https://docs.dagger.io/reference/README
 
 ## Incident Management
 
