@@ -42,7 +42,7 @@
 
 - **Architecture** - https://www.enterpriseintegrationpatterns.com/ramblings.html | https://microservices.io/patterns/microservices.html | https://www.api.expert/collection/enterprise-it | https://docs.microsoft.com/en-us/graph/overview | https://developer.salesforce.com/ |  
 
-- **Patterns**
+- **Patterns:**
   - Applications: OnPrem (Private Infra) -> SaaS? - [Oracle Cloud Applications](https://docs.oracle.com/en/cloud/saas/index.html) | 
   - Tech Stack:
     - https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c
