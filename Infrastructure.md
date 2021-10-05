@@ -9,7 +9,7 @@
 * Reports - https://www.thevoid.community/
 * SLOs, Error Budgets - https://nobl9.com/
 * Status Dashboards - Introduced 2008, https://aws.amazon.com/blogs/aws/the-service-hea/ 
-- https://statuscast.com/cloud-app-integrations/
+  - https://statuscast.com/cloud-app-integrations/
   - [AWS Service Health Dashboard](https://status.aws.amazon.com/) 
   - [Microsoft Azure Status](https://status.azure.com/en-us/status)
   - [Google Cloud Status Dashboard](https://status.cloud.google.com/)
