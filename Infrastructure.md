@@ -1,5 +1,9 @@
 “computation may someday be organized as a public utility, just as the telephone system is a public utility. We can envisage computer service companies whose subscribers are connected to them [...]. Each subscriber needs to pay only for the capacity that he actually uses, but he has access to all programming languages characteristic of a very large system.” -- https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s02-stoica.pdf
 
+## Business 
+ * https://www.pulumi.com/docs/intro/cloud-providers
+ * https://docs.dagger.io/reference/universe/README
+
 ## Incident Management
 
 * https://www.thevoid.community/
@@ -50,10 +54,6 @@ Databricks
 
 ## Security
   
-## Business 
- * https://www.pulumi.com/docs/intro/cloud-providers
- * https://docs.dagger.io/reference/universe/README
- 
 ## Containers
 
 * Easy Way?
