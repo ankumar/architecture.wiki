@@ -12,6 +12,8 @@ GET HandsOn ...
 ---
 
 **Data**
+  - [Metadata](https://sandbox.open-metadata.org/)
+
   - [Financial Data](https://setu.co/data/account-aggregator) 
 
 -- https://yourstory.com/2021/08/setu-launches-sandbox-account-aggregator-api-fintech-developers-startups/amp
