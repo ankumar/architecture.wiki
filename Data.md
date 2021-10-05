@@ -10,6 +10,7 @@ OpenAI:
 
 Stanford:
   * https://sisudata.com/
+  * https://ai.stanford.edu/blog/
 
 University of Washington:
   * https://falx.cs.washington.edu/
