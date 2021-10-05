@@ -53,4 +53,14 @@
 ## Testing
   * [talk about testing](https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/)
 
+## Status dashboard
+> Introduced 2008 https://aws.amazon.com/blogs/aws/the-service-hea/ 
+- https://statuscast.com/cloud-app-integrations/
+  - [AWS Service Health Dashboard](https://status.aws.amazon.com/) 
+  - [Microsoft Azure Status](https://status.azure.com/en-us/status)
+  - [Google Cloud Status Dashboard](https://status.cloud.google.com/)
+  - [Oracle Cloud Infrastructure Status](https://ocistatus.oraclecloud.com/)
+  - [Alibaba Cloud condition monitoring](https://status.alibabacloud.com/)
+  - [IBM Cloud Status](https://cloud.ibm.com/status)
+  - [Cloudflare System Status](https://www.cloudflarestatus.com/)
 
