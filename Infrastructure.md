@@ -6,7 +6,6 @@
 
 ## Incident Management
 
-* Reports - https://www.thevoid.community/
 * SLOs, Error Budgets - https://nobl9.com/
 * Status Dashboards - Introduced 2008, https://aws.amazon.com/blogs/aws/the-service-hea/ 
   - https://statuscast.com/cloud-app-integrations/
@@ -17,6 +16,8 @@
   - [Alibaba Cloud condition monitoring](https://status.alibabacloud.com/)
   - [IBM Cloud Status](https://cloud.ibm.com/status)
   - [Cloudflare System Status](https://www.cloudflarestatus.com/)
+
+* Reports & Learning - https://www.thevoid.community/
 
 ## Identity Providers (IdPs)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/)
