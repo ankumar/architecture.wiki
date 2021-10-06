@@ -1,7 +1,7 @@
 Citizen Data science - https://future.a16z.com/solo-workers-software-stack/
 
 - https://www.nanalyze.com/2021/04/no-code-platforms-machine-learning/
-- Open (Public?), datahubs:
+- Open (Public?) Datahubs:
   - https://github.com/opendatadiscovery/awesome-data-catalogs
   - https://github.com/quiltdata/quilt 
 
