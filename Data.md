@@ -9,6 +9,22 @@ Citizen Data Science - https://future.a16z.com/solo-workers-software-stack/
 
 Modern Data Stack - https://sisudata.com/blog/modern-analytics-stack
 
+--
+
+* Database / Warehouse:
+  * https://www.firebolt.io/resources/cloud-data-warehouse-comparison
+* Wrangling:
+  * https://www.getdbt.com/
+* Metadata:
+  * </>
+* Private data:
+> Organizations have vast amounts of confidential data locked down due to privacy concerns. Opaque Systems makes confidential data useful by enabling secure analytics and machine learning on encrypted data that comes from one or more sources.
+With Opaque Systems, organizations can analyze encrypted data in the cloud using popular tools like Apache Spark, while ensuring that their data is never exposed unencrypted to the cloud provider. -- https://opaque.co/
+
+> Confidential computing is most commonly used in financial services and health care industries and by government agencies, but every industry can benefit from it. -- https://azure.microsoft.com/en-us/solutions/confidential-compute/#customer-stories
+
+--
+
 OpenAI:
 * [Applications](https://beta.openai.com/examples)
 * [Can Code](https://spectrum.ieee.org/openai-wont-replace-coders)
@@ -29,17 +45,3 @@ UC Berkeley:
 CMU:
   * https://ottertune.com/
   * https://db.cs.cmu.edu/seminar2021-dose2/
-
---
-
-* Database / Warehouse:
-  * https://www.firebolt.io/resources/cloud-data-warehouse-comparison
-* Wrangling:
-  * https://www.getdbt.com/
-* Metadata:
-  * </>
-* Private data:
-> Organizations have vast amounts of confidential data locked down due to privacy concerns. Opaque Systems makes confidential data useful by enabling secure analytics and machine learning on encrypted data that comes from one or more sources.
-With Opaque Systems, organizations can analyze encrypted data in the cloud using popular tools like Apache Spark, while ensuring that their data is never exposed unencrypted to the cloud provider. -- https://opaque.co/
-
-> Confidential computing is most commonly used in financial services and health care industries and by government agencies, but every industry can benefit from it. -- https://azure.microsoft.com/en-us/solutions/confidential-compute/#customer-stories
