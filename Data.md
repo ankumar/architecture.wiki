@@ -1,5 +1,10 @@
 Citizen Data science - https://future.a16z.com/solo-workers-software-stack/
 
+- https://www.nanalyze.com/2021/04/no-code-platforms-machine-learning/
+- Open (Public?), datahubs:
+  - https://github.com/opendatadiscovery/awesome-data-catalogs
+  - https://github.com/quiltdata/quilt 
+
 Modern Data Stack - https://sisudata.com/blog/modern-analytics-stack
 
 OpenAI:
@@ -31,9 +36,6 @@ CMU:
   * https://www.getdbt.com/
 * Metadata:
   * </>
-* Open (Public?), datahubs:
-  * https://github.com/opendatadiscovery/awesome-data-catalogs
-  * https://github.com/quiltdata/quilt 
 * Private data:
 > Organizations have vast amounts of confidential data locked down due to privacy concerns. Opaque Systems makes confidential data useful by enabling secure analytics and machine learning on encrypted data that comes from one or more sources.
 With Opaque Systems, organizations can analyze encrypted data in the cloud using popular tools like Apache Spark, while ensuring that their data is never exposed unencrypted to the cloud provider. -- https://opaque.co/
