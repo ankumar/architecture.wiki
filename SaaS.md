@@ -58,7 +58,7 @@
   
 ## À la carte:
   
-  - **Search & Browse:** https://stackshare.io/categories | https://www.producthunt.com/ | https://saasblocks.io/
+  - **Search & Browse:** https://www.producthunt.com/ | https://saasblocks.io/
 
   - **Functions:**
     - **Customer** 
