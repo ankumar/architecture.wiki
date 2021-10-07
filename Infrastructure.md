@@ -1,10 +1,6 @@
 “computation may someday be organized as a public utility, just as the telephone system is a public utility. We can envisage computer service companies whose subscribers are connected to them [...]. Each subscriber needs to pay only for the capacity that he actually uses, but he has access to all programming languages characteristic of a very large system.” -- https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s02-stoica.pdf
 
-## Cloud 
- * Providers - https://www.pulumi.com/docs/intro/cloud-providers
- * Universe - https://docs.dagger.io/reference/README
-
-## Incident Management
+## Observability
 
 * Software Dependancies - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
 
@@ -21,6 +17,10 @@
   - [Cloudflare System Status](https://www.cloudflarestatus.com/)
 
 * Reports & Learning - https://www.thevoid.community/
+
+## Cloud 
+ * Providers - https://www.pulumi.com/docs/intro/cloud-providers
+ * Universe - https://docs.dagger.io/reference/README
 
 ## Identity Providers (IdPs)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/)
