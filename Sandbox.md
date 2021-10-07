@@ -12,7 +12,7 @@ GET HandsOn ...
 ---
 
 **Data**
-  - [Metadata](https://sandbox.open-metadata.org/)
+  - [Metadata](https://sandbox.open-metadata.org/) | [datahub](https://demo.datahubproject.io/)
 
   - [Financial Data](https://setu.co/data/account-aggregator) 
 
