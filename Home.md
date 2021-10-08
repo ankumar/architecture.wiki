@@ -1,5 +1,3 @@
-* [Wardley Mapping with the Value Flywheel](https://www.theserverlessedge.com/wardley-mapping-with-the-value-flywheel/)
-
 > [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
 
 * [Wardley Maps + DDD + Team Topologies](https://www.susannekaiser.net/conferences/slides/meetup_ddd_socal_2021.pdf)
