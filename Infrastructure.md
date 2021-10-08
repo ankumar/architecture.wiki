@@ -15,7 +15,7 @@
   - [IBM Cloud Status](https://cloud.ibm.com/status)
   - [Cloudflare System Status](https://www.cloudflarestatus.com/)
 
-* Reports & Learning - https://www.thevoid.community/
+* Learning from Incidents - https://www.thevoid.community/
 
 ## Cloud 
  * Providers - https://www.pulumi.com/docs/intro/cloud-providers
