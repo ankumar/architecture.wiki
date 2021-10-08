@@ -35,6 +35,8 @@
 > And if something is not your core domain, why are you wasting time and money (extensively) customizing software (or SaaS for that matter). It's rare that you win the marketplace because you have the best payroll processes.
 > Use generic processes that are supported by COTS/SaaS.-- https://twitter.com/crichardson/status/1422967303885389824
 
+* [Wardley Mapping with the Value Flywheel](https://www.theserverlessedge.com/wardley-mapping-with-the-value-flywheel/)
+
 > Why is it so hard to decide to buy? -- https://skamille.medium.com/why-is-it-so-hard-to-decide-to-buy-d86fee98e88e
 
 ## **Enterprise**
@@ -59,8 +61,6 @@
   
 ## À la carte:
   
-[Wardley Mapping with the Value Flywheel](https://www.theserverlessedge.com/wardley-mapping-with-the-value-flywheel/)
-
   - **Search & Browse:** https://www.producthunt.com/ | https://saasblocks.io/
 
   - **Functions:**
