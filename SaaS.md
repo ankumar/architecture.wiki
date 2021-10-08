@@ -1,7 +1,5 @@
 # Perspectives
 
-* [Wardley Mapping with the Value Flywheel](https://www.theserverlessedge.com/wardley-mapping-with-the-value-flywheel/)
-
 > History only rhymes, and unlike productivity software, SaaS is not a single horizontal market. But there are some big clusters that seem ripe for consolidation, as well as across verticals. **ERP** in fact was an early example of functional consolidation, one that started in manufacturing and spread to other industries. The question for SaaS Universe™ inhabitants is are you a **consolidator or the consolidated?** -- https://www.platformonomics.com/2021/05/saas-sprawl-and-the-potential-for-market-consolidation/
 
 [Is the modern analytics stack unbundling, or consolidating?](https://sisudata.com/blog/modern-analytics-stack)
@@ -61,6 +59,8 @@
   
 ## À la carte:
   
+[Wardley Mapping with the Value Flywheel](https://www.theserverlessedge.com/wardley-mapping-with-the-value-flywheel/)
+
   - **Search & Browse:** https://www.producthunt.com/ | https://saasblocks.io/
 
   - **Functions:**
