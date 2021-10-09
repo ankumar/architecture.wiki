@@ -46,4 +46,4 @@ CMU:
   * https://ottertune.com/
   * https://db.cs.cmu.edu/seminar2021-dose2/
 
-* https://incidentdatabase.ai/
+https://incidentdatabase.ai/
