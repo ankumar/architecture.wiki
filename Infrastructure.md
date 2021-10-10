@@ -54,9 +54,6 @@ Databricks
 
 ### Queues
   * Kafka or Kafka compat
-
-## Monitoring
-  * https://opentelemetry.io/
   
 ### Containers
 
@@ -69,7 +66,8 @@ Databricks
 ## Testing
   * [talk about testing](https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/)
 
-
+## Monitoring
+  * https://opentelemetry.io/
   
 
 
