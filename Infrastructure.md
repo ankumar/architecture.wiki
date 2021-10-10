@@ -24,7 +24,7 @@ Privacy, Collaboration & Security
  * Providers - https://www.pulumi.com/docs/intro/cloud-providers
  * Universe - https://docs.dagger.io/reference/README
 
-## Identity
+### Identity
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/)
   * [Google Workspace (Formerly G Suite)](https://cloud.google.com/architecture/identity)
   * PingIdentity
@@ -37,7 +37,7 @@ Privacy, Collaboration & Security
     * Okta
     * Google Workspace (Formerly G Suite)
 
-## Database
+### Database
   - https://cloudwars.co/cloud-database-report/
 
 Databricks 
@@ -52,22 +52,24 @@ Databricks
 | PlanetScale
 | Timescale | 
 
-## Queues
+### Queues
   * Kafka or Kafka compat
 
 ## Monitoring
   * https://opentelemetry.io/
   
-## Testing
-  * [talk about testing](https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/)
-
-## Containers
+### Containers
 
 * Easy Way?
   * GCP Cloud Run - https://cloud.google.com/run/
     * FAQ - https://github.com/ahmetb/cloud-run-faq 
     * Anthos - https://cloud.google.com/anthos/docs/setup/public-cloud
   * Introducing AWS App Runner - https://aws.amazon.com/blogs/containers/introducing-aws-app-runner/
+
+## Testing
+  * [talk about testing](https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/)
+
+
   
 
 
