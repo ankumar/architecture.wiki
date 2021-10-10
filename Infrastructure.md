@@ -17,6 +17,9 @@
 
 * Learning from Incidents - https://www.thevoid.community/
 
+## Table stakes 
+Privacy, Collaboration & Security 
+
 ## Cloud 
  * Providers - https://www.pulumi.com/docs/intro/cloud-providers
  * Universe - https://docs.dagger.io/reference/README
@@ -54,8 +57,6 @@ Databricks
 
 ## Monitoring
   * https://opentelemetry.io/
-
-## Security
   
 ## Testing
   * [talk about testing](https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/)
