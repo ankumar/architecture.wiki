@@ -19,6 +19,8 @@
 
 * Monitoring - https://opentelemetry.io/
 
+* As S/W - https://en.m.wikipedia.org/wiki/Draft:Infrastructure_as_Software
+
 ## Table stakes 
 Privacy, Collaboration & Security 
 
