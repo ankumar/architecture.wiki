@@ -54,7 +54,7 @@ Databricks
 | MariaDB
 | Imply
 | PlanetScale
-| Timescale | 
+| Timescale 
 
 - https://cloudwars.co/cloud-database-report/
 - https://www.honeycomb.io/blog/time-series-database/
