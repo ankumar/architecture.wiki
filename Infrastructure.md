@@ -42,7 +42,7 @@ Privacy, Collaboration & Security
     * Google Workspace (Formerly G Suite)
 
 ### Database
-  - https://cloudwars.co/cloud-database-report/
+  
 
 Databricks 
 | Redis Labs
@@ -56,6 +56,7 @@ Databricks
 | PlanetScale
 | Timescale | 
 
+- https://cloudwars.co/cloud-database-report/
 - https://www.honeycomb.io/blog/time-series-database/
 
 ### Queues
