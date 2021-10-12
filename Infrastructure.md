@@ -56,6 +56,8 @@ Databricks
 | PlanetScale
 | Timescale | 
 
+- https://www.honeycomb.io/blog/time-series-database/
+
 ### Queues
   * Kafka or Kafka compat
   
