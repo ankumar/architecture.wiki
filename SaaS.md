@@ -59,7 +59,7 @@
     - https://wso2.com/choreo/
     - https://temporal.io/
   
-## À la carte:
+## À la carte
   
   - **Search & Browse:** https://www.producthunt.com/ | https://saasblocks.io/
 
