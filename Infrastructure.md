@@ -24,7 +24,8 @@
 ## Table stakes 
 Privacy, Collaboration & Security 
 
-- [Cloud Native Security Whitepaper](https://github.com/cncf/tag-security/tree/main/security-whitepaper)
+* [Cloud Native Security Whitepaper](https://github.com/cncf/tag-security/tree/main/security-whitepaper)
+ * https://control-plane.io/
 
 ## Cloud 
  * Providers - https://www.pulumi.com/docs/intro/cloud-providers
