@@ -19,9 +19,7 @@
 
 * Learning from Incidents - https://www.thevoid.community/
 
-* Monitoring - https://opentelemetry.io/
-
-
+* Observability Framework - https://opentelemetry.io/
 
 ## Table stakes 
 Privacy, Collaboration & Security 
