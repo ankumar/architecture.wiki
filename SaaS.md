@@ -59,7 +59,7 @@
     - https://wso2.com/choreo/
     - https://temporal.io/
   
-## Lego Bricks
+## Lego bricks
   
   - **Search & Browse:** https://www.producthunt.com/ | https://saasblocks.io/
 
