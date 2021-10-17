@@ -1,3 +1,9 @@
+## Table stakes 
+Privacy, Collaboration & Security 
+
+* [Cloud Native Security Whitepaper](https://github.com/cncf/tag-security/tree/main/security-whitepaper)
+ * https://control-plane.io/
+
 **As Software** - https://en.m.wikipedia.org/wiki/Draft:Infrastructure_as_Software
 
 * Software Dependancies - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
@@ -19,11 +25,7 @@
 
 * Observability Framework - https://opentelemetry.io/
 
-## Table stakes 
-Privacy, Collaboration & Security 
 
-* [Cloud Native Security Whitepaper](https://github.com/cncf/tag-security/tree/main/security-whitepaper)
- * https://control-plane.io/
 
 ## Cloud 
 “Computation may someday be organized as a public utility, just as the telephone system is a public utility. We can envisage computer service companies whose subscribers are connected to them [...]. Each subscriber needs to pay only for the capacity that he actually uses, but he has access to all programming languages characteristic of a very large system.” -- https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s02-stoica.pdf
