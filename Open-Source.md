@@ -25,3 +25,5 @@
     * https://clutch.sh/docs/advanced/auth 
 * OpenTelemetry
   * [Well Instrumented](https://redmonk.com/jgovernor/2021/06/08/aws-well-instrumented-on-instrumentation-observability-and-ecosystems/)
+  * Datadog 
+    * https://opstrace.com/blog/introducing-datadog-compatible-http-api
