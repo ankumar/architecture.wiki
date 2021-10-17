@@ -3,7 +3,7 @@
 **Privacy, Collaboration & Security** 
 
 * [Cloud Native Security Whitepaper](https://github.com/cncf/tag-security/tree/main/security-whitepaper)
- * https://control-plane.io/
+  * https://control-plane.io/
 
 **As Software** - https://en.m.wikipedia.org/wiki/Draft:Infrastructure_as_Software
 
