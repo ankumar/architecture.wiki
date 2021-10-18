@@ -3,9 +3,6 @@
 * [Cloud Native Security Whitepaper](https://github.com/cncf/tag-security/tree/main/security-whitepaper)
   * https://control-plane.io/
 
-* Software Dependancies - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
-  - https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
-
 * SLOs, Error Budgets - https://nobl9.com/
 
 * Status Dashboards - Introduced 2008, https://aws.amazon.com/blogs/aws/the-service-hea/ 
@@ -17,6 +14,9 @@
   - [Alibaba Cloud condition monitoring](https://status.alibabacloud.com/)
   - [IBM Cloud Status](https://cloud.ibm.com/status)
   - [Cloudflare System Status](https://www.cloudflarestatus.com/)
+
+* Software Dependancies - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
+  - https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
 
 * Learning from Incidents - https://www.thevoid.community/
 
