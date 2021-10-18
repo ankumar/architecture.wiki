@@ -5,8 +5,6 @@
 * [Cloud Native Security Whitepaper](https://github.com/cncf/tag-security/tree/main/security-whitepaper)
   * https://control-plane.io/
 
-**Software** - https://en.m.wikipedia.org/wiki/Draft:Infrastructure_as_Software
-
 * Software Dependancies - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
   - https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
 
