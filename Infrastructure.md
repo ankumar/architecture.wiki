@@ -15,7 +15,7 @@
   - [IBM Cloud Status](https://cloud.ibm.com/status)
   - [Cloudflare System Status](https://www.cloudflarestatus.com/)
 
-* Software Dependancies - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
+* Software bill of materials(SBOM) - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
   - https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
 
 * Learning from Incidents - https://www.thevoid.community/
