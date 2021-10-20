@@ -122,6 +122,7 @@ https://www.softwarepark.cc/blog/2021/1/29/tracing-io-in-net-core
 # SRE 
   
 * https://sre.google/
+  * https://thenewstack.io/google-sre-site-reliability-engineering-at-a-global-scale/
 
 * [single best repo of DevOps-related content](https://cloud.google.com/architecture/devops/capabilities) 
 
