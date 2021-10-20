@@ -14,6 +14,7 @@
   - [Alibaba Cloud condition monitoring](https://status.alibabacloud.com/)
   - [IBM Cloud Status](https://cloud.ibm.com/status)
   - [Cloudflare System Status](https://www.cloudflarestatus.com/)
+  - DevOps - https://status.dev.azure.com/ | https://status.gitlab.com/ | https://www.gitpodstatus.com/ 
 
 * Learning from Incidents - https://www.thevoid.community/
 
