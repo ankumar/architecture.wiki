@@ -124,7 +124,8 @@ https://www.softwarepark.cc/blog/2021/1/29/tracing-io-in-net-core
 * Status pages:
   * Cloud - https://status.aws.amazon.com/ | https://status.azure.com/ | https://status.cloud.google.com/
   * DevOps - https://status.dev.azure.com/ | https://status.gitlab.com/ | https://www.gitpodstatus.com/ 
-  * 
-
+  
 * https://sre.google/
+
+* [single best repo of DevOps-related content](https://cloud.google.com/architecture/devops/capabilities) 
 
