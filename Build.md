@@ -120,10 +120,6 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 https://www.softwarepark.cc/blog/2021/1/29/tracing-io-in-net-core
 
 # SRE 
-
-* Status pages:
-  * Cloud - https://status.aws.amazon.com/ | https://status.azure.com/ | https://status.cloud.google.com/
-  * DevOps - https://status.dev.azure.com/ | https://status.gitlab.com/ | https://www.gitpodstatus.com/ 
   
 * https://sre.google/
 
