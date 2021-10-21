@@ -20,6 +20,8 @@
 
 * Observability Framework - https://opentelemetry.io/
 
+* Disaster Recovery - https://cloud.google.com/architecture/disaster-recovery
+
 ## Software 
 
 * Software / bill of materials(SBOM) - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
