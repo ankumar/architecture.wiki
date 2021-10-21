@@ -1,16 +1,15 @@
 “Computation may someday be organized as a public utility, just as the telephone system is a public utility. We can envisage computer service companies whose subscribers are connected to them [...]. Each subscriber needs to pay only for the capacity that he actually uses, but he has access to all programming languages characteristic of a very large system.” -- https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s02-stoica.pdf
 
-# What is Infrastructure?
-
 - The bottom half of the OSI reference model?
 - Compute, Network, Storage
 - Connected with a kernel
 
 ### Example Infrastructure
-
 - (Compute) Server, Operating System, Container Runtime, Process
 - (Storage) 💾Disk, Database, Memory
 - (Network) Load Balancer, Firewall, Network Switch, Router
+
+-- https://github.com/kris-nova/public-speaking/blob/main/presentations/2021-infrastructure-as-software/5-what-is.zomg
 
 ## Cloud 
  * Providers - https://www.pulumi.com/docs/intro/cloud-providers
