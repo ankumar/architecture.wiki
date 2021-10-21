@@ -75,8 +75,9 @@ Databricks
   * [Talk About Testing](https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/)
 
 ## 
-  * Infrastructure as Software - https://en.m.wikipedia.org/wiki/Draft:Infrastructure_as_Software
+  * Infrastructure as Software - https://en.wikipedia.org/wiki/Draft:Infrastructure_as_Software
     * https://github.com/kris-nova/public-speaking/blob/main/presentations/2021-infrastructure-as-software/a-1-iac-vs-ias.zomg
+    * https://nivenly.com/lib/2021-10-20-gitops/
   * Learning from Incidents - https://www.thevoid.community/
 
 
