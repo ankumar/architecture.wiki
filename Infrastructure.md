@@ -13,8 +13,6 @@
 
 * Learning from Incidents - https://www.thevoid.community/
 
-* Observability Framework - https://opentelemetry.io/
-
 * Disaster Recovery - https://cloud.google.com/architecture/disaster-recovery
 
 ## Software 
