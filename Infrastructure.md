@@ -76,6 +76,7 @@ Databricks
 
 ## 
   * Infrastructure as Software - https://en.m.wikipedia.org/wiki/Draft:Infrastructure_as_Software
+    * https://github.com/kris-nova/public-speaking/blob/main/presentations/2021-infrastructure-as-software/a-1-iac-vs-ias.zomg
   * Learning from Incidents - https://www.thevoid.community/
 
 
