@@ -55,13 +55,6 @@ Databricks
   * Anthos - https://cloud.google.com/anthos/docs/setup/public-cloud
 * Introducing AWS App Runner - https://aws.amazon.com/blogs/containers/introducing-aws-app-runner/
 
-## Software 
-
-* Software / bill of materials(SBOM) - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
-  - https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
-
-* Observability Framework - https://opentelemetry.io/
-
 ## Security
 
 * [Cloud Native Security Whitepaper](https://github.com/cncf/tag-security/tree/main/security-whitepaper)
