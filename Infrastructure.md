@@ -15,20 +15,6 @@
 
 * Disaster Recovery - https://cloud.google.com/architecture/disaster-recovery
 
-## Software 
-
-* Software / bill of materials(SBOM) - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
-  - https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
-
-* Software / IaC - https://en.m.wikipedia.org/wiki/Draft:Infrastructure_as_Software
-
-* Observability Framework - https://opentelemetry.io/
-
-## Security
-
-* [Cloud Native Security Whitepaper](https://github.com/cncf/tag-security/tree/main/security-whitepaper)
-  * https://control-plane.io/
-
 ## Cloud 
  * Providers - https://www.pulumi.com/docs/intro/cloud-providers
  * Universe - https://docs.dagger.io/reference/README
@@ -72,6 +58,20 @@ Databricks
   * FAQ - https://github.com/ahmetb/cloud-run-faq 
   * Anthos - https://cloud.google.com/anthos/docs/setup/public-cloud
 * Introducing AWS App Runner - https://aws.amazon.com/blogs/containers/introducing-aws-app-runner/
+
+## Software 
+
+* Software / bill of materials(SBOM) - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
+  - https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
+
+* Software / IaC - https://en.m.wikipedia.org/wiki/Draft:Infrastructure_as_Software
+
+* Observability Framework - https://opentelemetry.io/
+
+## Security
+
+* [Cloud Native Security Whitepaper](https://github.com/cncf/tag-security/tree/main/security-whitepaper)
+  * https://control-plane.io/
 
 ## Testing
   * [Talk About Testing](https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/)
