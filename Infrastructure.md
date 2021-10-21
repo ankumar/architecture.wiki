@@ -13,8 +13,6 @@
   - [Cloudflare System Status](https://www.cloudflarestatus.com/)
   - https://status.dev.azure.com/ | https://status.gitlab.com/ | https://www.gitpodstatus.com/ 
 
-* Learning from Incidents - https://www.thevoid.community/
-
 * Disaster Recovery - https://cloud.google.com/architecture/disaster-recovery
 
 ## Software 
