@@ -64,8 +64,6 @@ Databricks
 * Software / bill of materials(SBOM) - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
   - https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
 
-* Software / IaC - https://en.m.wikipedia.org/wiki/Draft:Infrastructure_as_Software
-
 * Observability Framework - https://opentelemetry.io/
 
 ## Security
@@ -77,7 +75,7 @@ Databricks
   * [Talk About Testing](https://dannorth.net/2021/07/26/we-need-to-talk-about-testing/)
 
 ## 
-  
+  * Infrastructure as Software - https://en.m.wikipedia.org/wiki/Draft:Infrastructure_as_Software
   * Learning from Incidents - https://www.thevoid.community/
 
 
