@@ -22,6 +22,8 @@
 
 * Software / IaC - https://en.m.wikipedia.org/wiki/Draft:Infrastructure_as_Software
 
+* Observability Framework - https://opentelemetry.io/
+
 ## Privacy, Security & Collaboration
 
 * [Cloud Native Security Whitepaper](https://github.com/cncf/tag-security/tree/main/security-whitepaper)
