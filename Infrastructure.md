@@ -4,7 +4,7 @@
 - Compute, Network, Storage
 - Connected with a kernel
 
-### Example Infrastructure:
+Example Infrastructure:
 - (Compute) Server, Operating System, Container Runtime, Process
 - (Storage) 💾Disk, Database, Memory
 - (Network) Load Balancer, Firewall, Network Switch, Router
