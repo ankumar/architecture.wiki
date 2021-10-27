@@ -65,7 +65,7 @@
   
   - **Search & Browse:** https://www.producthunt.com/ | https://saasblocks.io/
 
-  - **Functions:**
+  - **Services:**
     - **Customer** 
       - https://www.rocketlane.com/
       - https://workos.com/
