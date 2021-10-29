@@ -15,7 +15,7 @@ Example Infrastructure:
  * Providers - https://www.pulumi.com/docs/intro/cloud-providers
  * Universe - https://docs.dagger.io/reference/README
 
-### Identity
+### Identity, Authentication & Authorization 
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/)
   * [Google Workspace (Formerly G Suite)](https://cloud.google.com/architecture/identity)
   * PingIdentity
