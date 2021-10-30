@@ -32,6 +32,8 @@
 
 # Build vs Buy
 
+> Apply appropriate purchasing methods. There is no magic one size fits all. Hence you break into small contracts with components that are similar (in terms of evolution). Don't mix commodity with genesis unless you like massive change control cost overruns. -- https://twitter.com/swardley/status/971029206510563328
+
 > In mapping terms, you want to be winning in the orange (good) areas and extracting yourself from the blue (legacy and new legacy) areas. -- https://twitter.com/swardley/status/1428478888401936395
 
 > And if something is not your core domain, why are you wasting time and money (extensively) customizing software (or SaaS for that matter). It's rare that you win the marketplace because you have the best payroll processes.
