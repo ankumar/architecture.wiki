@@ -16,13 +16,13 @@ Example Infrastructure:
  * Universe - https://docs.dagger.io/reference/README
 
 ### Identity, Authentication & Authorization 
+  * OpenID
+  * [GitHub](https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/about-security-hardening-with-openid-connect#overview-of-openid-connect)
+  * [GitLab](https://docs.gitlab.com/ee/administration/auth/README.html)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/)
   * [Google Workspace (Formerly G Suite)](https://cloud.google.com/architecture/identity)
   * PingIdentity
   * OneLogin
-  * OpenID
-  * GitHub
-  * [GitLab](https://docs.gitlab.com/ee/administration/auth/README.html)
   * SAML 2.0 Identity Providers ( System for Cross-domain Identity Management (SCIM) 2.0 - Manage users and groups centrally in your IdP and setup synchronization between Acuity and your SAML 2.0 identity providers )
     * Azure AD
     * Okta
