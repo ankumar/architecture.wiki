@@ -1,3 +1,7 @@
+# You build it, you run it
+
+-- [A Conversation with Werner Vogels, 2006](https://queue.acm.org/detail.cfm?id=1142065)
+
 # Architecture Decision Records (ADRs)
 
 1. Model-Based Development
