@@ -1,3 +1,7 @@
+> Software is eating the world. But progress in software technology itself largely stalled around 1996.
+> [The Great Software Stagnation](https://alarmingdevelopment.org/?p=1475)
+>
+
 * SocioTechnical
   * https://twitter.com/jessmartin/status/1383121887585312769
   * https://esilva.net/sociotechnical
@@ -212,10 +216,6 @@ https://github.com/OAI/OpenAPI-Specification
 
 --
 
-> Software is eating the world. But progress in software technology itself largely stalled around 1996.
-> [The Great Software Stagnation](https://alarmingdevelopment.org/?p=1475)
->
-
 - **Radar**
 
 A technology radar is an opinionated guide to a set of emerging technologies. The popular format originated at [Thoughtworks](https://www.thoughtworks.com/radar) and has been adopted by dozens of companies including Spotify, Zalando, AOE, Porsche and Intuit. 
@@ -238,14 +238,14 @@ Technologies that are promising and have clear potential value-add for us; techn
 
 Technologies not recommended to be used for new projects. Technologies that we think are not (yet) worth to (further) invest in. HOLD technologies should not be used for new projects, but usually can be continued for existing projects.
 
-### TRIAL
+TRIAL
 
 1. SRE - https://www.datadoghq.com/ | 
 2. Collaboration - https://miro.com/ | https://www.smartsheet.com/ | https://www.productplan.com/ | 
 3. Design - https://zeplin.io/ | https://www.adobe.com/ | 
 4. Security - https://www.blackducksoftware.com/ | https://neuvector.com/ | 
 
-### ASSESS
+ASSESS
 
 1. [Platform Ecosystem](https://github.com/gneisstech/bedrock/issues/33)
 2. https://www.microsoft.com/en-us/microsoft-viva/overview | 
@@ -263,7 +263,7 @@ Technologies not recommended to be used for new projects. Technologies that we t
   * https://github.com/zalando/tech-radar
   * https://storage.googleapis.com/wf-techradar-prod/index.html
   
-## APIs
+- APIs
  * [History of APIs](https://history.apievangelist.com/) 
  * API 360 - **“your data model is not your object model is not your resource model is not your message model”**
     * [API design 101](https://cloud.google.com/blog/products/api-management/api-design-101-links-our-most-popular-posts)
@@ -278,17 +278,17 @@ Technologies not recommended to be used for new projects. Technologies that we t
  
   * RBAC - https://puppet.com/docs/pe/2021.2/rbac-api.html
  
-## Auth
+- Auth
 
-### Identity Platforms
+-- Identity Platforms
   * [AWS Cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html)
   * [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/)
   * [Google Cloud](https://cloud.google.com/identity-platform)
   * [Okta / Auth0](https://auth0.com/intro-to-iam/)
 
-## Data
+- Data
 
-### IoT
+-- IoT
 Smart Data Models - Digital Twins represent **connected things** like tools, cars, machines, sensors, and other web-enabled things in the cloud in a reusable and abstracted way, an explorer https://github.com/Azure-Samples/digital-twins-explorer
 
 * Personal
@@ -349,7 +349,7 @@ Smart Data Models - Digital Twins represent **connected things** like tools, car
   * MODBUS - https://modbus.org/ 
 * Sensors for Web - https://web.dev/generic-sensor/
 
-## Cloud & Edge
+- Cloud & Edge
 
 * Nvidia is building a giant virtual ‘metaverse’ of the world, with ‘digital twins’ of cars, cities, and people - https://finance.yahoo.com/news/nvidia-building-giant-virtual-metaverse-115216046.html
 
@@ -369,13 +369,13 @@ Smart Data Models - Digital Twins represent **connected things** like tools, car
 - Kube
   * https://docs.google.com/document/d/1We-pRDV9LDFo-vd9DURCPC5-Bum2FvjHUGZ1tacGmk8/edit#
 
-## Telemetry
+- Telemetry
 
 * What is OpenTelemetry? - https://opentelemetry.lightstep.com/
 * Specification - https://github.com/open-telemetry/opentelemetry-specification
 * Microservices - https://github.com/lightstep/hipster-shop#see-telemetry-data-in-lightstep
 
-## SRE
+- SRE
 
 - [Public Post-mortems](https://github.com/danluu/post-mortems)
 
@@ -385,7 +385,7 @@ Smart Data Models - Digital Twins represent **connected things** like tools, car
 
 - https://cloud.google.com/blog/products/operations/on-the-road-to-sre-with-cloud-operations-sandbox
 
-## Developer Experience Products
+- Developer Experience Products
 
 * **Application centric** approach- https://kubevela.io/
 * **Open Software Design** - [Upmo Dev](https://upmo.com/dev/)
@@ -405,12 +405,12 @@ Backstage, needs TypeScript
 
 ---
 
-### Signal:
+- Signal:
 
 - https://backstage.io/ 
 - https://kubevela.io/#/ 
 
-### Noise:
+- Noise:
 
 iOS & Android for IaC Frameworks - https://devops.com/iac-frameworks-vendor-specific-or-multi-cloud/ 
 - https://aws.amazon.com/proton/  
