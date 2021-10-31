@@ -22,7 +22,7 @@
 
 ---
 
-**Physical & Digital Things**
+**Things, Physical & Digital**
   - Energy - https://energy-models.com/what-is-energy-modeling-building-simulation
   
   - Building - https://brickschema.org/get-started/
