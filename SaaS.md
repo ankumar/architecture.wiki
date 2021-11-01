@@ -1,3 +1,7 @@
+# Build
+
+- podcast: https://anchor.fm/saas-for-developers
+
 # Perspectives
 
 **Cycles**
