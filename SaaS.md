@@ -1,6 +1,6 @@
 # Build
 
-SaaS Community 
+[SaaS Community](https://www.youtube.com/channel/UCZuLNqvV4oUMVyNq70mFF0g/about) 
 - videos: https://www.youtube.com/channel/UCZuLNqvV4oUMVyNq70mFF0g
 - podcast: https://anchor.fm/saas-for-developers
 
