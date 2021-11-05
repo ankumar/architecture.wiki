@@ -85,7 +85,7 @@ Databricks
 * [single best repo of DevOps-related content](https://cloud.google.com/architecture/devops/capabilities) 
 
 ## 
-* Infrastructure as Software - https://en.wikipedia.org/wiki/Draft:Infrastructure_as_Software
+* Infrastructure as Software - https://en.wikipedia.org/wiki/Infrastructure_as_Software
   * [Infrastructure as Software vs Infrastructure as Code](https://www.youtube.com/watch?v=rtng6GNQd4w)
   * https://github.com/kris-nova/public-speaking/blob/main/presentations/2021-infrastructure-as-software/a-1-iac-vs-ias.zomg
   * https://nivenly.com/lib/2021-10-20-gitops/
