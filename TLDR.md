@@ -9,7 +9,7 @@
     - [GitLab](https://about.gitlab.com/company/strategy/#why-is-this-page-public)
 
 * Culture
-<img src="images/Hack%20The%20Culture.jpg" width="800">
+<img src="https://github.com/ankumar/Architecture/blob/main/images/Hack%20The%20Culture.jpg" width="800">
 
 > "culture is not a static ‘thing’ but something which everyone is constantly creating, affirming and expressing" -- Mary Douglas
 
