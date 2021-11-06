@@ -22,10 +22,10 @@
     * [Architecture](https://www.mediawiki.org/wiki/Wikimedia_Architecture_Team#The_practice) 
     * [Tech Radar](https://opensource.zalando.com/tech-radar/)
   * [Open Source Culture](https://opensource.zalando.com/)
-![](/images/open%20source.jpeg)
+![](https://github.com/ankumar/Architecture/blob/main/images/open%20source.jpeg)
 -- https://twitter.com/mjasay 
 
-![](https://github.com/ankumar/Architecture/blob/main//images/open%20source%20%26%20large%20company.png)
+![](https://github.com/ankumar/Architecture/blob/main/images/open%20source%20%26%20large%20company.png)
 -- [Open Source & Community / Kelsey Hightower, Developer & Open Source Advocate, Google Cloud](https://www.youtube.com/watch?v=jiaLsxjBeOQ) 
 
 https://cacm.acm.org/magazines/2021/7/253459-why-computing-students-should-contribute-to-open-source-software-projects/fulltext
@@ -73,14 +73,14 @@ What kind of development organization are you a part of: pathological, bureaucra
 
 -- https://www.infoq.com/articles/architecture-trends-2021/
 
-![Reliability](images/Reliability.png)
+![Reliability](https://github.com/ankumar/Architecture/blob/main/images/Reliability.png)
 
 -- [From book Implementing Service Level Objectives](https://www.amazon.com/Implementing-Service-Level-Objectives-Practical/dp/1492076813)
 
 * Functional
 
 > "if building a software-intensive system, these are the forces we must weigh" https://twitter.com/ruthmalan/status/989206552044294145
-![Software-Intensive](images/software-intensive.jpeg)
+![Software-Intensive](https://github.com/ankumar/Architecture/blob/main/images/software-intensive.jpeg)
 
 * "On The Criteria for Decomposing Software" - Dr. David Parnas 1972 Paper:
   * [On the criteria to be used in decomposing systems into modules](https://blog.acolyer.org/2016/09/05/on-the-criteria-to-be-used-in-decomposing-systems-into-modules/)
@@ -90,7 +90,7 @@ What kind of development organization are you a part of: pathological, bureaucra
 
 * Table stakes
 
-![](images/oxide.computer.png)
+![](https://github.com/ankumar/Architecture/blob/main/images/oxide.computer.png)
 
 -- [importance of lowest-level details in secure systems and the pressing need for open firmware down to the boot ROMs!](https://twitter.com/bcantrill/status/1388181932068929538)
 
