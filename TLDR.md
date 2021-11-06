@@ -88,6 +88,16 @@ What kind of development organization are you a part of: pathological, bureaucra
 * [Revisiting Information Hiding](https://link.springer.com/chapter/10.1007%2F978-3-642-22655-7_8)
 * [The theory of graceful extensibility](https://link.springer.com/article/10.1007/s10669-018-9708-3)
 
+* Table stakes
+
+![](images/oxide.computer.png)
+
+-- [importance of lowest-level details in secure systems and the pressing need for open firmware down to the boot ROMs!](https://twitter.com/bcantrill/status/1388181932068929538)
+
+- [Privacy](https://dbpedia.org/page/General_Data_Protection_Regulation), Collaboration, Security & Ethics
+- Applications - Interoperability with [Open APIs](https://www.youtube.com/watch?v=LzMp6uQbmns)
+  - [Amazons](https://apievangelist.com/2012/01/12/the-secret-to-amazons-success-internal-apis/), [OpenID](https://openid.net/), [Open Banking](https://en.wikipedia.org/wiki/Open_banking), [Open Banking](https://blog.stoplight.io/open-banking-guide), [Healthcare](https://www.hl7.org/fhir/), IoT, ... / [Cloud](https://github.com/kcp-dev/kcp), ...
+
 * SocioTechnical
   * https://twitter.com/jessmartin/status/1383121887585312769
   * https://esilva.net/sociotechnical
