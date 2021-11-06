@@ -1,6 +1,12 @@
 > Software is eating the world. But progress in software technology itself largely stalled around 1996.
 > [The Great Software Stagnation](https://alarmingdevelopment.org/?p=1475)
 >
+  - [Structure Eats Strategy](https://janbosch.com/blog/index.php/2017/11/25/structure-eats-strategy/)
+  - [Coordination Headwind](https://komoroske.com/slime-mold/)
+  - [The next “next” generation](https://swardley.medium.com/how-organisations-are-changing-cf80f3e2300)
+  - ["Open & Public"](https://en.wikipedia.org/wiki/Open_collaboration), Few examples:
+    - [Sourcegraph](https://about.sourcegraph.com/about/)
+    - [GitLab](https://about.gitlab.com/company/strategy/#why-is-this-page-public)
 
 * SocioTechnical
   * https://twitter.com/jessmartin/status/1383121887585312769
