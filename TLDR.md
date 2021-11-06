@@ -25,7 +25,7 @@
 ![](/images/open%20source.jpeg)
 -- https://twitter.com/mjasay 
 
-![](/images/open%20source%20%26%20large%20company.png)
+![](https://github.com/ankumar/Architecture/blob/main//images/open%20source%20%26%20large%20company.png)
 -- [Open Source & Community / Kelsey Hightower, Developer & Open Source Advocate, Google Cloud](https://www.youtube.com/watch?v=jiaLsxjBeOQ) 
 
 https://cacm.acm.org/magazines/2021/7/253459-why-computing-students-should-contribute-to-open-source-software-projects/fulltext
