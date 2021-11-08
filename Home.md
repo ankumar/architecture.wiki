@@ -15,5 +15,5 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 > "There's a lot of hype around developer productivity platforms..."
 -- https://twitter.com/martinfowler/status/1387041315196702720
 
-http://boringtechnology.club/
+[Choose Boring Technology](http://boringtechnology.club/)
 
