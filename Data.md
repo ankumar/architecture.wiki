@@ -35,6 +35,7 @@ Stanford:
   * https://sisudata.com/
   * https://ai.stanford.edu/blog/
   * https://hai.stanford.edu/
+    * Foundation models - https://www.youtube.com/watch?v=RLrjKGN89Fc
 
 University of Washington:
   * https://falx.cs.washington.edu/
