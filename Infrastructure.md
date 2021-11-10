@@ -55,7 +55,7 @@ Databricks
 * GCP Cloud Run - https://cloud.google.com/run/
   * FAQ - https://github.com/ahmetb/cloud-run-faq 
   * Anthos - https://cloud.google.com/anthos/docs/setup/public-cloud
-* Introducing AWS App Runner - https://aws.amazon.com/blogs/containers/introducing-aws-app-runner/
+* Thousands of ways on AWS, one way -> [Introducing AWS App Runner](https://aws.amazon.com/blogs/containers/introducing-aws-app-runner/)
 * Build better containerized apps with less friction - https://www.slim.ai/
 
 ## Security
