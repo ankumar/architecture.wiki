@@ -84,7 +84,7 @@ Databricks
 
 * https://sre.google/
   * https://thenewstack.io/google-sre-site-reliability-engineering-at-a-global-scale/
-* [single best repo of DevOps-related content](https://cloud.google.com/architecture/devops/capabilities) 
+* [Single best repo of DevOps-related content](https://cloud.google.com/architecture/devops/capabilities) 
 
 ## 
 * Infrastructure as Software - https://en.wikipedia.org/wiki/Infrastructure_as_Software
