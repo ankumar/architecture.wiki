@@ -9,6 +9,7 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
   * [Domain-Driven Design & Team Topologies for Product-led Organizations](https://www.youtube.com/watch?v=O99tUeatJ8M)
 * [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
   * [https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer))
+* [Choose Boring Technology](http://boringtechnology.club/)
 
 [![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
  
@@ -16,5 +17,5 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 > "There's a lot of hype around developer productivity platforms..."
 -- https://twitter.com/martinfowler/status/1387041315196702720
 
-* [Choose Boring Technology](http://boringtechnology.club/)
+
 
