@@ -13,9 +13,6 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 
 [![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
  
-* The Case for ‘Developer Experience’ -- https://future.a16z.com/the-case-for-developer-experience/
-> "There's a lot of hype around developer productivity platforms..."
--- https://twitter.com/martinfowler/status/1387041315196702720
 
 
 
