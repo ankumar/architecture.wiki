@@ -7,6 +7,7 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
   * [Domain-Driven Design & Team Topologies for Product-led Organizations](https://www.youtube.com/watch?v=O99tUeatJ8M)
   * [Analysis of the strategy and business side of technology and media, and the impact of technology on society](https://stratechery.com)
 * [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
+  * [Thriving in the Complexity of Software Development Using Open Sociotechnical Systems Design](https://www.infoq.com/articles/open-sociotechnical-systems-design)
   * [https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer))
   * [Choose Boring Technology](http://boringtechnology.club/)
 
