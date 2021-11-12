@@ -1,5 +1,9 @@
 # Build
 
+* The Case for ‘Developer Experience’ -- https://future.a16z.com/the-case-for-developer-experience/
+> "There's a lot of hype around developer productivity platforms..."
+-- https://twitter.com/martinfowler/status/1387041315196702720
+
 [SaaS Community](https://www.youtube.com/channel/UCZuLNqvV4oUMVyNq70mFF0g/about) 
 - videos: https://www.youtube.com/channel/UCZuLNqvV4oUMVyNq70mFF0g
 - podcast: https://anchor.fm/saas-for-developers
