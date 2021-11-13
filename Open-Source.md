@@ -7,6 +7,8 @@
 * https://github.com/authzed
 * https://github.com/ory
 
+* https://github.com/argoproj/argo-cd/
+
 * https://opentelemetry.io/
   * DataDog 
     * https://opstrace.com/blog/introducing-datadog-compatible-http-api
