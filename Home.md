@@ -5,7 +5,7 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 
 * ["Software Engineering"](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)#Legacy)
 
-* [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
+* [Technical Leadership Masterclass](https://www.ruthmalan.com/)
 
 * [Choose Boring Technology](http://boringtechnology.club/)
 
