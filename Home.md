@@ -7,14 +7,14 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 
 * [Technical Leadership Masterclass](https://www.ruthmalan.com/Bredemeyer/Technical_Leadership_Masterclass_Overview.htm)
 
-* [Thriving in the Complexity of Software Development Using Open Sociotechnical Systems Design](https://www.infoq.com/articles/open-sociotechnical-systems-design)
-
 * [Choose Boring Technology](http://boringtechnology.club/)
 
 * [Wardley Maps + DDD + Team Topologies](https://www.susannekaiser.net/conferences/slides/meetup_ddd_socal_2021.pdf)
   * https://medium.com/nick-tune-tech-strategy-blog/domain-driven-design-ddd-vs-domain-driven-design-ddd-10ec1d5ca6c7
     * [Video - Domain-Driven Design & Team Topologies for Product-led Organizations](https://www.youtube.com/watch?v=O99tUeatJ8M)
   * [Analysis of the strategy and business side of technology and media, and the impact of technology on society](https://stratechery.com)
+
+* [Thriving in the Complexity of Software Development Using Open Sociotechnical Systems Design](https://www.infoq.com/articles/open-sociotechnical-systems-design)
 
 [![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
  
