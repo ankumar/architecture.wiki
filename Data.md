@@ -29,6 +29,7 @@ OpenAI:
 * [Applications](https://beta.openai.com/examples)
 * [Can Code](https://spectrum.ieee.org/openai-wont-replace-coders)
 > "due to the cost of training, it wasn't feasible to retrain the model."
+* [Cohere](https://venturebeat.com/2021/11/15/openai-rival-cohere-launches-language-model-api/)
 [Cost of Training](https://spectrum.ieee.org/deep-learning-computational-cost)
 
 Stanford:
