@@ -1,14 +1,14 @@
 - App 
   - https://docs.hofstadter.io/
-
-- API
-  - https://graphql.stepzen.com/
-
-- Auth 
-  - https://learn.sandcastle.cloud/
-  - https://play.authzed.com/schema
   
 - Cloud - https://notes.ceilfors.com/Cloud_sandbox.html
+
+  - API
+    - https://graphql.stepzen.com/
+
+  - Auth 
+    - https://learn.sandcastle.cloud/
+    - https://play.authzed.com/schema
 
 ---
 
