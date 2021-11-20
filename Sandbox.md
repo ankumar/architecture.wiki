@@ -1,7 +1,4 @@
-- App 
-  - https://docs.hofstadter.io/
-  
-- Cloud - https://notes.ceilfors.com/Cloud_sandbox.html
+- Cloud Sandbox - https://notes.ceilfors.com/Cloud_sandbox.html
 
   - API
     - https://graphql.stepzen.com/
@@ -13,6 +10,9 @@
   - Data
     - [Metadata](https://sandbox.open-metadata.org/)
     - [DataHub](https://demo.datahubproject.io/)
+
+- App 
+  - https://docs.hofstadter.io/
 
 ---
 
