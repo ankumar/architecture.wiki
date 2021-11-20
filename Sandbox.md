@@ -1,4 +1,7 @@
-- GraphQL
+- App 
+  - https://docs.hofstadter.io/
+
+- API
   - https://graphql.stepzen.com/
 
 - Auth 
