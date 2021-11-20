@@ -639,4 +639,34 @@ Going back to a movie clip [**The Matrix**](https://www.youtube.com/watch?v=aVLe
 > Neo: This...this isn't real?
 > Morpheus: What is real. How do you define real? If you're talking about what you can feel, what you can smell, what you can taste and see, then real is simply electrical signals interpreted by your brain. This is the world that you know. The world as it was at the end of the twentieth century. It exists now only as part of a neural-interactive simulation that we call the Matrix. You've been living in a dream world, Neo. This is the world as it exists today....
 
+**Dev**
+  - IDE - https://blog.jetbrains.com/blog/2021/03/11/projector-is-out/
+  
+  - Auth 
+      - https://casbin.org/en/editor
+      - https://learn.sandcastle.cloud/
+  
+  - Cloud - https://notes.ceilfors.com/Cloud_sandbox.html
+
+---
+
+**Data**
+  - [Metadata](https://sandbox.open-metadata.org/) | [datahub](https://demo.datahubproject.io/)
+
+  - [Financial Data](https://setu.co/data/account-aggregator) 
+
+-- https://yourstory.com/2021/08/setu-launches-sandbox-account-aggregator-api-fintech-developers-startups/amp
+  
+  - [DBpedia](https://www.dbpedia.org/)
+  
+  - [Wikidata](https://www.wikidata.org/wiki/Wikidata:Project_chat#Wikidata:Query_Builder_has_been_deployed)
+
+---
+
+**Things, Physical & Digital**
+  - Energy - https://energy-models.com/what-is-energy-modeling-building-simulation
+  
+  - Building - https://brickschema.org/get-started/
+
+---
 
