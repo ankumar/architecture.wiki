@@ -2,6 +2,8 @@
 
 * https://open-metadata.org/
 
+* https://github.com/hofstadter-io
+
 * https://backstage.io/docs/auth/ 
 
 * https://github.com/authzed
