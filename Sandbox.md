@@ -3,6 +3,7 @@
 
 - Auth 
   - https://learn.sandcastle.cloud/
+  - https://play.authzed.com/schema
   
 - Cloud - https://notes.ceilfors.com/Cloud_sandbox.html
 
