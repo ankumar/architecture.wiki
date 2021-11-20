@@ -10,7 +10,7 @@
 
 **Data**
   - [Metadata](https://sandbox.open-metadata.org/)
-  - [datahub](https://demo.datahubproject.io/)
+  - [DataHub](https://demo.datahubproject.io/)
 
 ---
 
