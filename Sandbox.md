@@ -9,7 +9,8 @@
 ---
 
 **Data**
-  - [Metadata](https://sandbox.open-metadata.org/) | [datahub](https://demo.datahubproject.io/)
+  - [Metadata](https://sandbox.open-metadata.org/)
+  - [datahub](https://demo.datahubproject.io/)
 
 ---
 
