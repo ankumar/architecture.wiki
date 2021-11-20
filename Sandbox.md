@@ -1,4 +1,24 @@
+- GraphQL
+  -
 
+- Auth 
+  - https://learn.sandcastle.cloud/
+  
+- Cloud - https://notes.ceilfors.com/Cloud_sandbox.html
+
+---
+
+**Data**
+  - [Metadata](https://sandbox.open-metadata.org/) | [datahub](https://demo.datahubproject.io/)
+
+---
+
+**Things, Physical & Digital**
+  - Energy - https://energy-models.com/what-is-energy-modeling-building-simulation
+  
+  - Building - https://brickschema.org/get-started/
+
+---
 
 
 
