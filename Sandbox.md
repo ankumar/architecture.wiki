@@ -18,7 +18,7 @@
 
 ---
 
-**Things, Physical & Digital**
+**Things**
   - Energy - https://energy-models.com/what-is-energy-modeling-building-simulation
   
   - Building - https://brickschema.org/get-started/
