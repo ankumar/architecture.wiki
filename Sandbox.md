@@ -11,8 +11,9 @@
     - [Metadata](https://sandbox.open-metadata.org/)
     - [DataHub](https://demo.datahubproject.io/)
 
-- App 
-  - https://docs.hofstadter.io/
+---
+ 
+- https://docs.hofstadter.io/
 
 ---
 
