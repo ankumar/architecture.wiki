@@ -10,8 +10,8 @@
 > Just build it! -- https://twitter.com/crichardson/status/1422967303885389824
 
 [2. Visualizing technology choices - Tech Radar](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
-  - **Radars** - [Upmo](https://upmo.com/dev/radar/) | [Wayfair](https://storage.googleapis.com/wf-techradar-prod/index.html) | [Zalando](https://opensource.zalando.com/tech-radar/) | https://octo.github.com/
-  - **Cloud Native** - https://radar.cncf.io/
+  - **Radars** - [Upmo](https://upmo.com/dev/radar/) | [Wayfair](https://storage.googleapis.com/wf-techradar-prod/index.html) | [Zalando](https://opensource.zalando.com/tech-radar/) | [CNCF](https://radar.cncf.io/)
+  - **Next** - https://octo.github.com/
 
 [3. Process - Decision Records](https://upmo.com/dev/decisions/)
   - **Architecture** - [Architecture Kata](https://github.com/team7katas/sysopsquad)
