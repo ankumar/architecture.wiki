@@ -1,4 +1,4 @@
-Visualization of workflow https://docs.metaflow.org/introduction/why-metaflow
+Visualization of Data Science workflow https://docs.metaflow.org/introduction/why-metaflow
 
 - Citizen Data Science - https://future.a16z.com/solo-workers-software-stack/
   - https://databricks.com/blog/2021/10/06/bringing-lakehouse-to-the-citizen-data-scientist-announcing-the-acquisition-of-8080-labs.html
