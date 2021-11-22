@@ -3,6 +3,8 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 
 > [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
 
+* [Some History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
+
 * ["Software Engineering"](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)#Legacy)
 
 * [Technical Leadership Masterclass](https://www.ruthmalan.com/)
