@@ -6,6 +6,7 @@
 
 - API
   - https://graphql.stepzen.com/
+  - https://hopper.wundergraph.com/
 
 - Auth 
   - https://learn.sandcastle.cloud/
