@@ -111,7 +111,7 @@
 ## Catalog
 
 - https://www.sastrify.com/
-- *Search & Browse: https://www.producthunt.com/ | https://saasblocks.io/ | https://welovenocode.com/nocodelist
+- Search & Browse: https://www.producthunt.com/ | https://saasblocks.io/ | https://welovenocode.com/nocodelist
 
 #   
 
