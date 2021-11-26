@@ -7,8 +7,6 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 
 * ["Software Engineering"](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)#Legacy)
 
-* [Technical Leadership Masterclass](https://www.ruthmalan.com/)
-
 * [Wardley Maps + DDD + Team Topologies](https://www.susannekaiser.net/conferences/slides/meetup_ddd_socal_2021.pdf)
   * https://medium.com/nick-tune-tech-strategy-blog/domain-driven-design-ddd-vs-domain-driven-design-ddd-10ec1d5ca6c7
     * [Video - Domain-Driven Design & Team Topologies for Product-led Organizations](https://www.youtube.com/watch?v=O99tUeatJ8M)
