@@ -1,12 +1,6 @@
 > 1. Get the beat.
 Before you disturb the system in any way, watch how it behaves. If it’s a piece of music or a whitewater rapid or a fluctuation in a commodity price, study its beat. If it’s a social system, watch it work. [Donella Meadows Dancing With Systems](https://donellameadows.org/archives/dancing-with-systems/) 
 
-**Technical Systems:**
-
-> [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
-  * [Naming "Software Engineering"](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)#Legacy)
-  * [More History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
-
 **Social & Technical Systems:**
 
 * [Wardley Maps + DDD + Team Topologies:](https://www.susannekaiser.net/conferences/slides/meetup_ddd_socal_2021.pdf)
@@ -19,6 +13,12 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
     * [Video - Sociotechnical systems design for the “digital coal mines” - Trond Hjorteland](https://vimeo.com/637912782)
 
 * [Choose Boring Technology](http://boringtechnology.club/)
+
+**Technical Systems:**
+
+> [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
+  * [Naming "Software Engineering"](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)#Legacy)
+  * [More History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
 
 [![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
  
