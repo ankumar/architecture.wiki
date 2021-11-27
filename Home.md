@@ -4,8 +4,7 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 > [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
 
 * [More History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
-
-* ["Software Engineering"](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)#Legacy)
+  * [Technical System - coining term "Software Engineering"](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)#Legacy)
 
 * [Wardley Maps + DDD + Team Topologies](https://www.susannekaiser.net/conferences/slides/meetup_ddd_socal_2021.pdf)
   * https://medium.com/nick-tune-tech-strategy-blog/domain-driven-design-ddd-vs-domain-driven-design-ddd-10ec1d5ca6c7
