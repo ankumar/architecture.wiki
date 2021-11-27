@@ -13,6 +13,11 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
   * [Naming "Software Engineering"](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)#Legacy)
   * [More History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
 
+* [Wardley Maps + DDD + Team Topologies:](https://www.susannekaiser.net/conferences/slides/meetup_ddd_socal_2021.pdf)
+  * https://medium.com/nick-tune-tech-strategy-blog/domain-driven-design-ddd-vs-domain-driven-design-ddd-10ec1d5ca6c7
+    * [Video - Domain-Driven Design & Team Topologies for Product-led Organizations](https://www.youtube.com/watch?v=O99tUeatJ8M)
+  * [Analysis of the strategy and business side of technology and media, and the impact of technology on society](https://stratechery.com)
+
 * ["Boring Technology"](http://boringtechnology.club/)
 
 [![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
