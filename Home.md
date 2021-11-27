@@ -7,8 +7,6 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
     * [Video - Open Sociotechnical Systems Thinking with Trond Hjorteland](https://www.youtube.com/watch?v=f9ywr8Mo9k4)
     * [Video - Sociotechnical systems design for the “digital coal mines” - Trond Hjorteland](https://vimeo.com/637912782)
 
-<iframe src="https://open.spotify.com/embed/show/12gkbhPfgfqgOd8F6KNv9y?utm_source=generator" width="100%" height="232" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-
 ## Technical Systems
 
 > [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
