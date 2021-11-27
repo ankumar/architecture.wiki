@@ -1,7 +1,7 @@
 > 1. Get the beat.
 Before you disturb the system in any way, watch how it behaves. If it’s a piece of music or a whitewater rapid or a fluctuation in a commodity price, study its beat. If it’s a social system, watch it work. [Donella Meadows Dancing With Systems](https://donellameadows.org/archives/dancing-with-systems/) 
 
-> [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
+> [Technical Systems: Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
   * [Naming "Software Engineering"](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)#Legacy)
   * [More History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
 
