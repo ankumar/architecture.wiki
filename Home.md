@@ -11,7 +11,7 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 ## Technical Systems
 
 > [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
-  * [Naming "Software Engineering"](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)#Legacy)
+  
   * [More History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
 
 * [Wardley Maps + DDD + Team Topologies:](https://www.susannekaiser.net/conferences/slides/meetup_ddd_socal_2021.pdf)
