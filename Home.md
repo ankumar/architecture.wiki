@@ -1,7 +1,7 @@
 ## Systems in general
 
 > Get the beat.
-Before you disturb the system in any way, watch how it behaves. If it’s a piece of music or a whitewater rapid or a fluctuation in a commodity price, study its beat. If it’s a social system, watch it work. [Donella Meadows Dancing With Systems](https://donellameadows.org/archives/dancing-with-systems/) 
+Before you disturb the system in any way, watch how it behaves. If it’s a piece of music or a whitewater rapid or a fluctuation in a commodity price, study its beat. If it’s a social system, watch it work. - [Donella Meadows Dancing With Systems](https://donellameadows.org/archives/dancing-with-systems/) 
     
 ## Sociotechnical Systems
 * [Thriving in the Complexity of Software Development Using Open Sociotechnical Systems Design](https://www.infoq.com/articles/open-sociotechnical-systems-design)
