@@ -16,8 +16,7 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 
 * [Analysis of the strategy and business side of technology and media, and the impact of technology on society](https://stratechery.com)
 
-> ""the second generation system solves this" -- I'm sure it does, in fact it's going to solve so many problems that it's going to fail. --[Second-system effect]
-(https://twitter.com/fchollet/status/1468640389523517449)
+> ""the second generation system solves this" -- I'm sure it does, in fact it's going to solve so many problems that it's going to fail. --[Second-system effect](https://twitter.com/fchollet/status/1468640389523517449)
 
 * ["Boring Technology"](http://boringtechnology.club/)
 
