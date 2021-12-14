@@ -10,6 +10,8 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
     * [Video 1 - Open Sociotechnical Systems Thinking with Trond Hjorteland](https://www.youtube.com/watch?v=f9ywr8Mo9k4)
     * [Video 2 - Sociotechnical systems design for the “digital coal mines” - Trond Hjorteland](https://vimeo.com/637912782)
 
+* [SCARS](https://www.linkedin.com/pulse/architecture-clues-heuristics-part-i-scars-ruth-malan/)
+
 * [Wardley Maps + DDD + Team Topologies:](https://www.susannekaiser.net/conferences/slides/meetup_ddd_socal_2021.pdf)
   * https://medium.com/nick-tune-tech-strategy-blog/domain-driven-design-ddd-vs-domain-driven-design-ddd-10ec1d5ca6c7
     * [Video - Domain-Driven Design & Team Topologies for Product-led Organizations](https://www.youtube.com/watch?v=O99tUeatJ8M)
