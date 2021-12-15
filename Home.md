@@ -25,7 +25,8 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 * [Technical Leadership Masterclass](https://www.ruthmalan.com/)
 
 > [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
-  
+   
+  * ["The Mess We're In" by Joe Armstrong](https://www.youtube.com/watch?v=lKXe3HUG2l4)
   * [More History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
 
 [![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
