@@ -6,6 +6,8 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 > products and communications follow a design process centered on the user. Based on research to understand people’s needs and motivations, we explore solutions that meet those needs. - [Design at Wikimedia](https://design.wikimedia.org/)
     
 ## Sociotechnical Systems
+* [Physical limits to computation, "The Mess We're In" by Joe Armstrong](https://www.youtube.com/watch?v=lKXe3HUG2l4)
+
 * [Thriving in the Complexity of Software Development Using Open Sociotechnical Systems Design](https://www.infoq.com/articles/open-sociotechnical-systems-design)
     * [Video 1 - Open Sociotechnical Systems Thinking with Trond Hjorteland](https://www.youtube.com/watch?v=f9ywr8Mo9k4)
     * [Video 2 - Sociotechnical systems design for the “digital coal mines” - Trond Hjorteland](https://vimeo.com/637912782)
@@ -26,8 +28,6 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 
 > [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
    
-  * [Physical limits to computation, "The Mess We're In" by Joe Armstrong](https://www.youtube.com/watch?v=lKXe3HUG2l4)
-  
   * [More History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
 
 [![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
