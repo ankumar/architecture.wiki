@@ -26,6 +26,8 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 
 * [Technical Leadership Masterclass](https://www.ruthmalan.com/)
 
+* [Scaling the Practice of Architecture, Conversationally](https://martinfowler.com/articles/scaling-architecture-conversationally.html)
+
 > [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
    
   * [More History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
