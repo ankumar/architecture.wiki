@@ -8,6 +8,8 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 ## Sociotechnical Systems
 * [Physical limits to computation, "The Mess We're In" by Joe Armstrong](https://www.youtube.com/watch?v=lKXe3HUG2l4)
 
+* [Review of Socio-technical Considerations to Ensure Successful Implementation of Industry 4.0](https://www.sciencedirect.com/science/article/pii/S235197891730464X)
+
 * [Thriving in the Complexity of Software Development Using Open Sociotechnical Systems Design](https://www.infoq.com/articles/open-sociotechnical-systems-design)
     * [Video 1 - Open Sociotechnical Systems Thinking with Trond Hjorteland](https://www.youtube.com/watch?v=f9ywr8Mo9k4)
     * [Video 2 - Sociotechnical systems design for the “digital coal mines” - Trond Hjorteland](https://vimeo.com/637912782)
