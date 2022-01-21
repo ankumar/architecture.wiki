@@ -3,6 +3,10 @@
 > Get the beat.
 Before you disturb the system in any way, watch how it behaves. If it’s a piece of music or a whitewater rapid or a fluctuation in a commodity price, study its beat. If it’s a social system, watch it work. - [Donella Meadows Dancing With Systems](https://donellameadows.org/archives/dancing-with-systems/) 
 
+> The real skill isn’t in writing clean code – it’s in cleaning up the mess we made the week before.
+> 
+> The big thing I learned in 10 years is that the act of stabilizing the mess is, itself, also messy. - https://twitter.com/lunivore/status/1482833853320503296
+
 > products and communications follow a design process centered on the user. Based on research to understand people’s needs and motivations, we explore solutions that meet those needs. - [Design at Wikimedia](https://design.wikimedia.org/)
     
 ## Sociotechnical Systems
