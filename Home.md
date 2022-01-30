@@ -10,6 +10,8 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 > products and communications follow a design process centered on the user. Based on research to understand people’s needs and motivations, we explore solutions that meet those needs. - [Design at Wikimedia](https://design.wikimedia.org/)
     
 ## Sociotechnical Systems
+* [A Maturing of Systems Thinking? Evidence from Three Perspectives](https://www.academia.edu/10146409/A_Maturing_of_Systems_Thinking_Evidence_from_Three_Perspectives)
+
 * [Physical limits to computation, "The Mess We're In" by Joe Armstrong](https://www.youtube.com/watch?v=lKXe3HUG2l4)
 
 * [Review of Socio-technical Considerations to Ensure Successful Implementation of Industry 4.0](https://www.sciencedirect.com/science/article/pii/S235197891730464X)
