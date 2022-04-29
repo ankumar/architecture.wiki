@@ -2,6 +2,23 @@
 
 The physicist Hermann von Helmholtz on being successful at problem-solving
 
+Some companies that are more than 100 years old: Boeing: 106 years,
+Safeway: 107 years,
+IBM: 110 years,
+UPS: 115 years,
+Honeywell, Kellogg’s: 116 years,
+Harley-Davidson: 119 years,
+Ford: 119 years,
+JCPenney: 119 years,
+Target: 120 years,
+Walgreens: 121 years,
+Hershey’s: 128 years,
+Coca-Cola: 130 years,
+Nintendo: 133 years,
+Nokia: 157 years,
+Macy’s: 164 years,
+P&G: 185 years,
+
 1. **MANUFACTURING / LIGHTING**: [ACUITY BRANDS - 130 years](https://www.acuitybrands.com/), SMART Spaces **&** More Things
 
 ⬇️: A Thread inside a company **experimenting, learning & changing**, an instance of organic influence from public domain & open source. The **cognitive load distributed & context specific startegies** is how we should think about acceleration of 10+ years and 100s of man years of work involved driving changes across organizations.
