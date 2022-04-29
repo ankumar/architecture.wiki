@@ -1,7 +1,3 @@
-![image](https://user-images.githubusercontent.com/658791/159974461-0cf027f9-2ee7-4a4f-a6a4-ed13b45c2eca.png)
-
-The physicist Hermann von Helmholtz on being successful at problem-solving
-
 **CLIMATE, HEALTHCARE, ENERGY**, MANUFACTURING, FINANCE, RETAIL, ENTERTAINMENT, SPACE, 
 
 - [Climate - IPCC report ](https://www.ipcc.ch/report/sixth-assessment-report-working-group-3/)
