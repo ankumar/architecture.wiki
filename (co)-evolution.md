@@ -1,3 +1,7 @@
+![image](https://user-images.githubusercontent.com/658791/159974461-0cf027f9-2ee7-4a4f-a6a4-ed13b45c2eca.png)
+
+The physicist Hermann von Helmholtz on being successful at problem-solving
+
 1. **MANUFACTURING / LIGHTING**: [ACUITY BRANDS - 130 years](https://www.acuitybrands.com/), SMART Spaces **&** More Things
 
 ⬇️: A Thread inside a company **experimenting, learning & changing**, an instance of organic influence from public domain & open source. The **cognitive load distributed & context specific startegies** is how we should think about acceleration of 10+ years and 100s of man years of work involved driving changes across organizations.
