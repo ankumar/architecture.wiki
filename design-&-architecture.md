@@ -1,7 +1,3 @@
-![image](https://user-images.githubusercontent.com/658791/159974461-0cf027f9-2ee7-4a4f-a6a4-ed13b45c2eca.png)
-
-The physicist Hermann von Helmholtz on being successful at problem-solving
-
 Some companies that are more than 100 years old: Boeing: 106 years,
 Safeway: 107 years,
 IBM: 110 years,
