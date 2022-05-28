@@ -1,3 +1,7 @@
+> I hereby invite you to take part in scientific research that attempts to check the health of the ICT industry, with a specific focus on how organizational change affects productivity and staff well-being and exploring the sources of resistance. Please RT.
+
+-- https://twitter.com/trondhjort/status/1469209982541381634
+
 [Here We Go Again: Why Is It Difficult for Developers to Learn Another Programming Language?](https://conf.researchr.org/details/icse-2020/icse-2020-papers/61/Here-We-Go-Again-Why-Is-It-Difficult-for-Developers-to-Learn-Another-Programming-Lan)
 
 > Over the past year and a half, I've been collaborating with [Dark](https://darklang.com/) (a new programming language startup) to research programming languages and tools. Today we are sharing these reviews publicly.
