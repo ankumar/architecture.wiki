@@ -9,4 +9,8 @@
 
 -- https://www.blacktulip.se/research
 
-[(Free) ebook on Decisions and Technical Leadership](https://ruthmalan.com/Journal/2019/20190629SlideDocTechnicalLeadershipDecisions.pdf)
+> We're co-evolving complex sociotechnical systems, working in complex sociotechnical systems, which is demanding and hard. This remote class is a great opportunity to work with others who are facing the challenges this raises for leadership.
+
+-- https://twitter.com/ruthmalan/status/1529917298412245028 
+
+- [(Free) ebook on Decisions and Technical Leadership](https://ruthmalan.com/Journal/2019/20190629SlideDocTechnicalLeadershipDecisions.pdf)
