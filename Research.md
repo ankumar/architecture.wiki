@@ -8,3 +8,5 @@
 > The growth in complexity in modern Enterprise Software brings great advantages - but it is not easy to do. Black Tulip Technology exists to define new ways to deliver software - methodologies that are born in the cloud rather than adapted versions of earlier, outdated paradigms. 
 
 -- https://www.blacktulip.se/research
+
+[(Free) ebook on Decisions and Technical Leadership](https://ruthmalan.com/Journal/2019/20190629SlideDocTechnicalLeadershipDecisions.pdf)
