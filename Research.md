@@ -1,3 +1,7 @@
+> Fred Brooks was apparently the first to use “architecture” in a computing setting in a published work, saying: “Computer architecture, like other architecture”
+
+-- https://twitter.com/ruthmalan/status/1515927192781340677
+
 > I hereby invite you to take part in scientific research that attempts to check the health of the ICT industry, with a specific focus on how organizational change affects productivity and staff well-being and exploring the sources of resistance. Please RT.
 
 -- https://twitter.com/trondhjort/status/1469209982541381634
