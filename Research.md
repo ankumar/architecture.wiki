@@ -1,3 +1,5 @@
+* [Wardley Mapping - 2022](https://github.com/swardley/Research2022)
+
 > Fred Brooks was apparently the first to use “architecture” in a computing setting in a published work, saying: “Computer architecture, like other architecture”
 
 -- https://twitter.com/ruthmalan/status/1515927192781340677
@@ -28,4 +30,3 @@
 ![](images/Unix%20A%20History%20and%20a%20Memoir.jpg)
 -- [Brian Kernighan Unix: History and Memoir](https://youtu.be/nS-0Vrmok6Y?t=2010), [Chapter 9](https://www.amazon.com/UNIX-History-Memoir-Brian-Kernighan/dp/1695978552) is pure gem **Legacy -> Technical, Organization, Recognition, Could history repeat?**
 
-* [Wardley Mapping - 2022](https://github.com/swardley/Research2022)
