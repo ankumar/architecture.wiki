@@ -2,6 +2,12 @@
 
 -- https://twitter.com/ruthmalan/status/1515927192781340677
 
+> We're co-evolving complex sociotechnical systems, working in complex sociotechnical systems, which is demanding and hard. This remote class is a great opportunity to work with others who are facing the challenges this raises for leadership.
+
+-- https://twitter.com/ruthmalan/status/1529917298412245028 
+
+- [(Free) ebook on Decisions and Technical Leadership](https://ruthmalan.com/Journal/2019/20190629SlideDocTechnicalLeadershipDecisions.pdf)
+
 > I hereby invite you to take part in scientific research that attempts to check the health of the ICT industry, with a specific focus on how organizational change affects productivity and staff well-being and exploring the sources of resistance. Please RT.
 
 -- https://twitter.com/trondhjort/status/1469209982541381634
@@ -16,9 +22,3 @@
 > The growth in complexity in modern Enterprise Software brings great advantages - but it is not easy to do. Black Tulip Technology exists to define new ways to deliver software - methodologies that are born in the cloud rather than adapted versions of earlier, outdated paradigms. 
 
 -- https://www.blacktulip.se/research
-
-> We're co-evolving complex sociotechnical systems, working in complex sociotechnical systems, which is demanding and hard. This remote class is a great opportunity to work with others who are facing the challenges this raises for leadership.
-
--- https://twitter.com/ruthmalan/status/1529917298412245028 
-
-- [(Free) ebook on Decisions and Technical Leadership](https://ruthmalan.com/Journal/2019/20190629SlideDocTechnicalLeadershipDecisions.pdf)
