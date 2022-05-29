@@ -12,8 +12,6 @@
 
 -- https://twitter.com/trondhjort/status/1469209982541381634
 
-* [Wardley Mapping - 2022](https://github.com/swardley/Research2022)
-
 > Black Tulip Technology is a specialist company working with Complex Systems Engineering for software. Our goal is to redefine Software Architecture using approaches from Systems Engineering and Complexity Science.
 > The growth in complexity in modern Enterprise Software brings great advantages - but it is not easy to do. Black Tulip Technology exists to define new ways to deliver software - methodologies that are born in the cloud rather than adapted versions of earlier, outdated paradigms. 
 
@@ -30,3 +28,4 @@
 ![](images/Unix%20A%20History%20and%20a%20Memoir.jpg)
 -- [Brian Kernighan Unix: History and Memoir](https://youtu.be/nS-0Vrmok6Y?t=2010), [Chapter 9](https://www.amazon.com/UNIX-History-Memoir-Brian-Kernighan/dp/1695978552) is pure gem **Legacy -> Technical, Organization, Recognition, Could history repeat?**
 
+* [Wardley Mapping - 2022](https://github.com/swardley/Research2022)
