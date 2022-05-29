@@ -1,5 +1,3 @@
-* [Wardley Mapping - 2022](https://github.com/swardley/Research2022)
-
 [Greenfield and/or Brownfield Software keeps Evolving and is Never Done](https://www.youtube.com/watch?v=4-0fiuKdxmc), (co)evolution are always fascinating from learning perspective, like all over night successes, 10+ years and 100s of man years of work! 
 > - Accepting slow migrations
 > - Accepting legacy subsystems
