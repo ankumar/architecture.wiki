@@ -14,6 +14,8 @@
 
 -- https://twitter.com/trondhjort/status/1469209982541381634
 
+- https://www.socialsciencethatactuallyworks.com/
+
 > Black Tulip Technology is a specialist company working with Complex Systems Engineering for software. Our goal is to redefine Software Architecture using approaches from Systems Engineering and Complexity Science.
 > The growth in complexity in modern Enterprise Software brings great advantages - but it is not easy to do. Black Tulip Technology exists to define new ways to deliver software - methodologies that are born in the cloud rather than adapted versions of earlier, outdated paradigms. 
 
