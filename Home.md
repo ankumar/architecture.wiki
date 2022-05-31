@@ -1,4 +1,4 @@
-## Systems in general
+## Systems in general / Sociotechnical Systems
 
 > Get the beat.
 Before you disturb the system in any way, watch how it behaves. If it’s a piece of music or a whitewater rapid or a fluctuation in a commodity price, study its beat. If it’s a social system, watch it work. - [Donella Meadows Dancing With Systems](https://donellameadows.org/archives/dancing-with-systems/) 
@@ -11,7 +11,6 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 
 [Emergence in Social Systems](https://melconway.com/Home/pdf/social_emergence.pdf)
     
-## Sociotechnical Systems
 * [A Maturing of Systems Thinking? Evidence from Three Perspectives](https://www.academia.edu/10146409/A_Maturing_of_Systems_Thinking_Evidence_from_Three_Perspectives)
 
 * [Physical limits to computation, "The Mess We're In" by Joe Armstrong](https://www.youtube.com/watch?v=lKXe3HUG2l4)
