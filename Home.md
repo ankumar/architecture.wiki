@@ -8,6 +8,8 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 > The big thing I learned in 10 years is that the act of stabilizing the mess is, itself, also messy. - https://twitter.com/lunivore/status/1482833853320503296
 
 > products and communications follow a design process centered on the user. Based on research to understand people’s needs and motivations, we explore solutions that meet those needs. - [Design at Wikimedia](https://design.wikimedia.org/)
+
+[Emergence in Social Systems](https://melconway.com/Home/pdf/social_emergence.pdf)
     
 ## Sociotechnical Systems
 * [A Maturing of Systems Thinking? Evidence from Three Perspectives](https://www.academia.edu/10146409/A_Maturing_of_Systems_Thinking_Evidence_from_Three_Perspectives)
