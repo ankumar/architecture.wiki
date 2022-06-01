@@ -21,6 +21,7 @@
 - https://www.socialsciencethatactuallyworks.com/
 
 
+> Residuality theory is a revolutionary new theory of software design that aims to make it easier to design software systems for complex business environments. Residuality theory models software systems as interconnected residues - an alternative to component and process modeling that uses applied complexity science to make managing uncertainty a fundamental part of the design process.
 
 > Black Tulip Technology is a specialist company working with Complex Systems Engineering for software. Our goal is to redefine Software Architecture using approaches from Systems Engineering and Complexity Science.
 > The growth in complexity in modern Enterprise Software brings great advantages - but it is not easy to do. Black Tulip Technology exists to define new ways to deliver software - methodologies that are born in the cloud rather than adapted versions of earlier, outdated paradigms. 
