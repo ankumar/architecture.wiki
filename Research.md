@@ -8,11 +8,7 @@
 
 -- https://twitter.com/ruthmalan/status/1529917298412245028
 
-> The three architectures: Ecosystemic architecture, 
-Socio-technical architecture, and
-Technical architecture  
-
-in “Tripartite Approach to Enterprise Architecture”, by  Janne Korhonen, Jouko Poutanen, 2013
+> The three architectures: Ecosystemic architecture, Socio-technical architecture, and Technical architecture in “Tripartite Approach to Enterprise Architecture”, by Janne Korhonen, Jouko Poutanen, 2013
  
 -- https://twitter.com/ruthmalan/status/1531945528937926657
 
