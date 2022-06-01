@@ -1,4 +1,4 @@
-* [Wardley Mapping - 2022](https://github.com/swardley/Research2022)
+* [Wardley Mapping - Research2022](https://github.com/swardley/Research2022)
 
 > Fred Brooks was apparently the first to use “architecture” in a computing setting in a published work, saying: “Computer architecture, like other architecture”
 
