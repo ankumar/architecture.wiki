@@ -35,4 +35,5 @@
 Perspectives:
 
 - https://sookocheff.com/post/opinion/progress-is-a-lake-not-a-line/
+- https://event-driven.io/en/small_rant_about_software_design/
 
