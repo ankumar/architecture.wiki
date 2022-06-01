@@ -4,13 +4,13 @@
 
 -- https://twitter.com/ruthmalan/status/1515927192781340677
 
-> We're co-evolving complex sociotechnical systems, working in complex sociotechnical systems, which is demanding and hard. This remote class is a great opportunity to work with others who are facing the challenges this raises for leadership.
-
--- https://twitter.com/ruthmalan/status/1529917298412245028
-
 > The three architectures: Ecosystemic architecture, Socio-technical architecture, and Technical architecture in “Tripartite Approach to Enterprise Architecture”, by Janne Korhonen, Jouko Poutanen, 2013
  
 -- https://twitter.com/ruthmalan/status/1531945528937926657
+
+> We're co-evolving complex sociotechnical systems, working in complex sociotechnical systems, which is demanding and hard. This remote class is a great opportunity to work with others who are facing the challenges this raises for leadership.
+
+-- https://twitter.com/ruthmalan/status/1529917298412245028
 
 - [(Free) ebook on Decisions and Technical Leadership](https://ruthmalan.com/Journal/2019/20190629SlideDocTechnicalLeadershipDecisions.pdf)
 
