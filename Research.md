@@ -32,3 +32,7 @@
 ![](images/Unix%20A%20History%20and%20a%20Memoir.jpg)
 -- [Brian Kernighan Unix: History and Memoir](https://youtu.be/nS-0Vrmok6Y?t=2010), [Chapter 9](https://www.amazon.com/UNIX-History-Memoir-Brian-Kernighan/dp/1695978552) is pure gem **Legacy -> Technical, Organization, Recognition, Could history repeat?**
 
+Perspectives:
+
+- https://sookocheff.com/post/opinion/progress-is-a-lake-not-a-line/
+
