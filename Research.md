@@ -28,20 +28,19 @@
 
 -- https://www.blacktulip.se/research
 
-[Here We Go Again: Why Is It Difficult for Developers to Learn Another Programming Language?](https://conf.researchr.org/details/icse-2020/icse-2020-papers/61/Here-We-Go-Again-Why-Is-It-Difficult-for-Developers-to-Learn-Another-Programming-Lan)
-
-> Over the past year and a half, I've been collaborating with [Dark](https://darklang.com/) (a new programming language startup) to research programming languages and tools. Today we are sharing these reviews publicly.
-
--- https://futureofcoding.org/catalog/
-
 > "Funding was stable, the way that Bell Labs was funded was that a very small tax was applied to any time you made a phone call in the United States a tiny slice of the money involved would go to Bell Labs to improve future telephone service and so that helped that meant that you could count on having revenue to support research for a long time, the organization was very stable, people stayed there for many many years & the **company itself took an exceptionally broad and long-term view** the job was to improve communication systems and that’s going to be a problem for a long time so almost anything you wanted to work on was arguably relevant to building better telephone systems and so that meant the company was not run by the quarter of a year it was run by multi-year period and all of this led to an environment which is also very cooperative and just plain fun. People enjoyed being there.."
 
 ![](images/Unix%20A%20History%20and%20a%20Memoir.jpg)
 -- [Brian Kernighan Unix: History and Memoir](https://youtu.be/nS-0Vrmok6Y?t=2010), [Chapter 9](https://www.amazon.com/UNIX-History-Memoir-Brian-Kernighan/dp/1695978552) is pure gem **Legacy -> Technical, Organization, Recognition, Could history repeat?**
 
-More:
+> Over the past year and a half, I've been collaborating with [Dark](https://darklang.com/) (a new programming language startup) to research programming languages and tools. Today we are sharing these reviews publicly.
+
+-- https://futureofcoding.org/catalog/
+
+More...
 
 - https://designmanifestos.org/
 - https://sookocheff.com/post/opinion/progress-is-a-lake-not-a-line/
 - https://event-driven.io/en/small_rant_about_software_design/
+- [Here We Go Again: Why Is It Difficult for Developers to Learn Another Programming Language?](https://conf.researchr.org/details/icse-2020/icse-2020-papers/61/Here-We-Go-Again-Why-Is-It-Difficult-for-Developers-to-Learn-Another-Programming-Lan)
 
