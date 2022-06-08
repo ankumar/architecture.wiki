@@ -41,7 +41,6 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
    
   * [More History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
 
-[![Bedrock](https://github.com/ankumar/Architecture/blob/main/images/Bedrock.jpg)](https://www.infoq.com/presentations/six-decades-software-engineering/)
  
 
 
