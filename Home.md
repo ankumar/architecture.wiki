@@ -39,7 +39,7 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 
 > [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
    
-  * [More History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
+  * [History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
 
  
 
