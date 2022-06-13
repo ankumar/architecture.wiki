@@ -1,5 +1,7 @@
 ![Lock-in](https://user-images.githubusercontent.com/658791/168171548-95a5d436-ec8d-4b96-9a06-4da7070219a1.jpeg)
 
+http://www.roundcrisis.com/2021/11/17/lifehack-but-for-your-software/
+
 1. Architecture Decision Record
 
 [Scaling the Practice of Architecture, Conversationally](https://martinfowler.com/articles/scaling-architecture-conversationally.html)
