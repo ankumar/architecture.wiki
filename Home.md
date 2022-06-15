@@ -1,5 +1,7 @@
 ## Systems in general / Sociotechnical Systems
 
+![image](https://user-images.githubusercontent.com/658791/173876729-aafb6d52-f845-4cfe-a5bc-3911f4a95248.png)
+
 > Get the beat.
 Before you disturb the system in any way, watch how it behaves. If it’s a piece of music or a whitewater rapid or a fluctuation in a commodity price, study its beat. If it’s a social system, watch it work. - [Donella Meadows Dancing With Systems](https://donellameadows.org/archives/dancing-with-systems/) 
 
