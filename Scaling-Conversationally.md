@@ -33,3 +33,9 @@ http://www.roundcrisis.com/2021/11/17/lifehack-but-for-your-software/
  
   - **Software Bill Of Materials(SBOM)** - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
     - https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
+
+--
+
+![image](https://user-images.githubusercontent.com/658791/173877709-0ea8dfd9-e959-4778-8bd5-d9c94f1c0cfa.png)
+
+
