@@ -3,8 +3,6 @@
 ![image](https://user-images.githubusercontent.com/658791/173874036-dfd2470b-52fc-49e3-ab45-4140ee2a4f89.png)
 Full Article on Scaling the Practice of Architecture, Conversationally: https://martinfowler.com/articles/scaling-architecture-conversationally.html)
 
-http://www.roundcrisis.com/2021/11/17/lifehack-but-for-your-software/
-
 1. Architecture Decision Record
 
 [Scaling Engineering Teams via RFCs: Writing Things Down](https://blog.pragmaticengineer.com/scaling-engineering-teams-via-writing-things-down-rfcs/)
@@ -18,6 +16,8 @@ http://www.roundcrisis.com/2021/11/17/lifehack-but-for-your-software/
 
 3. Tooling & Examples
   
+http://www.roundcrisis.com/2021/11/17/lifehack-but-for-your-software/
+
   - [Architecture Kata](https://github.com/team7katas/sysopsquad)
     - Modeling & Communicating using C4 Model - [UK GOV, Her Majesty's Prisons & Probation Service (HMPPS)](https://github.com/ministryofjustice/hmpps-architecture-as-code)
 
