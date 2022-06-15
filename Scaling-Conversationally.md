@@ -1,3 +1,7 @@
+![image](https://user-images.githubusercontent.com/658791/173874467-c3b5e67d-464b-4780-a55e-01494f29e97f.png)
+
+![image](https://user-images.githubusercontent.com/658791/173874492-1e09cc7c-44a2-463d-ace0-c5aca69dffbc.png)
+
 ![image](https://user-images.githubusercontent.com/658791/173874036-dfd2470b-52fc-49e3-ab45-4140ee2a4f89.png)
 [Scaling the Practice of Architecture, Conversationally](https://martinfowler.com/articles/scaling-architecture-conversationally.html)
 
