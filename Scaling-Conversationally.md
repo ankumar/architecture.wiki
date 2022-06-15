@@ -36,6 +36,5 @@ http://www.roundcrisis.com/2021/11/17/lifehack-but-for-your-software/
 
 --
 
-![image](https://user-images.githubusercontent.com/658791/173877709-0ea8dfd9-e959-4778-8bd5-d9c94f1c0cfa.png)
 
 
