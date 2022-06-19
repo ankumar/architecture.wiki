@@ -5,6 +5,8 @@ Full Article on Scaling the Practice of Architecture, Conversationally: https://
 
 1. Architecture Decision Record
 
+[Nice introduction to ADRs](https://twitter.com/mtnygard/status/1537881445586247683)
+
 [Scaling Engineering Teams via RFCs: Writing Things Down](https://blog.pragmaticengineer.com/scaling-engineering-teams-via-writing-things-down-rfcs/)
 
 ![Lock-in](https://user-images.githubusercontent.com/658791/168171548-95a5d436-ec8d-4b96-9a06-4da7070219a1.jpeg)
