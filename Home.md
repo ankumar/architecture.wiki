@@ -41,13 +41,13 @@ Before you disturb the system in any way, watch how it behaves. If it’s a piec
 
 * [Scaling the Practice of Architecture, Conversationally](https://martinfowler.com/articles/scaling-architecture-conversationally.html)
 
-> [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
-   
-  * [History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
-
 * [The Single Most Important Internal Email in the History of Amazon](https://pulseasync.com/operators/frameworks-for-remote-working/)
 
 ![image](https://user-images.githubusercontent.com/658791/173877709-0ea8dfd9-e959-4778-8bd5-d9c94f1c0cfa.png) 
+
+> [Six Decades of Software Engineering, “Those who cannot remember the past are condemned to repeat it”](https://www.infoq.com/presentations/six-decades-software-engineering/)
+   
+  * [History](https://github.com/ankumar/architecture/blob/main/Patterns/History.md)
 
 
 
