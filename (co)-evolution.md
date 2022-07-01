@@ -1,3 +1,7 @@
+![image](https://user-images.githubusercontent.com/658791/176952698-81d5cd0b-2ec0-4396-93e5-29a4869e9916.png)
+
+Conway's Law: 'Organizations which design systems are constrained to produce designs which are copies of the communication structures of those organizations"
+
 ![image](https://user-images.githubusercontent.com/658791/159974461-0cf027f9-2ee7-4a4f-a6a4-ed13b45c2eca.png)
 
 The physicist Hermann von Helmholtz on being successful at problem-solving
