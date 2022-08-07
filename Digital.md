@@ -28,3 +28,9 @@
 - UK GOVERNMENT, Design Principles: https://www.gov.uk/guidance/government-design-principles, GitHub: https://github.com/alphagov 
  
 -- Credit for above categories [Google Cloud](https://cloud.google.com/)
+
+## Maintenance
+
+https://www.worksinprogress.co/issue/the-maintenance-race/
+
+https://longnow.org/ideas/02021/10/28/stewart-brand-takes-us-on-the-maintenance-race/
