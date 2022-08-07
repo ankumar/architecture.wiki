@@ -1,9 +1,3 @@
-## Maintenance
-
-https://www.worksinprogress.co/issue/the-maintenance-race/
-
-https://longnow.org/ideas/02021/10/28/stewart-brand-takes-us-on-the-maintenance-race/
-
 **CLIMATE, HEALTHCARE, ENERGY**, MANUFACTURING, FINANCE, RETAIL, ENTERTAINMENT, SPACE, 
 
 - [Climate - IPCC report ](https://www.ipcc.ch/report/sixth-assessment-report-working-group-3/)
