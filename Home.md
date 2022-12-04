@@ -1,5 +1,3 @@
-<img width="665" alt="ChatGPT First " src="https://user-images.githubusercontent.com/658791/205517032-72fb0326-5f3a-4f03-9e02-172a29f7e437.png">
-
 ## Systems in general / Sociotechnical Systems
 
 ![image](https://user-images.githubusercontent.com/658791/173876729-aafb6d52-f845-4cfe-a5bc-3911f4a95248.png)
